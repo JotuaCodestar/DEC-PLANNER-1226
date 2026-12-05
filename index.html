@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>December Holiday Plan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@400;500;600;700&family=Josefin+Sans:wght@600;700&display=swap">
+<script>try{const s=JSON.parse(localStorage.getItem('hol1226-state-v1')||'null');if(s&&/^(plum|indigo|jade)$/.test(s.pal))document.documentElement.dataset.pal=s.pal}catch(e){}</script>
+<style>
+/* VOICE   everyday: a student's December plan, set like a dossier
+   IDEA    a filed case document (bands, rules, stamps, monospace lines), with nothing of the case left in the words
+   PICTURE the December calendar itself: 26 day cards with type strips, the hangout blocked out, finished days stamped
+   COLOUR  three palettes, all on paper with one deep band colour: plum with gold (default), indigo with persimmon, jade with coral
+   TYPE    Josefin Sans display, Inter text, Fira Code for times and status lines
+   LAYOUT  laptop: calendar left, sticky day dossier right; 720px and phones: calendar, dossier, then lists */
+:root{color-scheme:light dark;
+--ok:light-dark(#2e7d4f,#6fcf97);--part:light-dark(#a06a0a,#e9b949);--miss:light-dark(#b3263e,#f2899a);--study:light-dark(#1d6f78,#62c6cf);
+--code-bg:light-dark(#1f1a22,#0b090c);--code-ink:light-dark(#f7f3f8,#ece6ee);--shadow:0 1px 3px light-dark(rgb(0 0 0/.18),rgb(0 0 0/.6));
+--bg:light-dark(#f1edf2,#120e14);--bg-top:light-dark(#e3dae6,#1d1521);--paper:light-dark(#fcfafc,#1a141d);--paper-2:light-dark(#f5f0f6,#221a26);--band:light-dark(#e9e1ec,#241b2a);
+--ink:light-dark(#241c27,#ece4ef);--ink-strong:light-dark(#130c16,#fcf8fd);--ink-2:light-dark(#4b4151,#c6bacc);--ink-3:light-dark(#786d7f,#998ca0);
+--rule:light-dark(#e1d8e4,#362b3c);--line:light-dark(#cbbfd1,#4a3c51);--frame:light-dark(#241c27,#cdbfd3);
+--accent:light-dark(#6b2a7b,#d59ce8);--accent-soft:light-dark(rgb(107 42 123/.08),rgb(213 156 232/.12));--band-acc:light-dark(#5c2369,#5b2a6c);--band-ink:light-dark(#fcf7fd,#fcf3fe);
+--hi:light-dark(#8a6309,#e8c25c);--ev:light-dark(#1f5f99,#8cc1f5);--wm:light-dark(rgb(107 42 123/.11),rgb(213 156 232/.08));--lic:light-dark(#2b2230,#0b090c);
+--f-body:Inter,Verdana,Geneva,"Helvetica Neue",Arial,sans-serif;--f-head:"Josefin Sans",Futura,"Century Gothic","Trebuchet MS",sans-serif;
+--f-ui:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;--f-mono:"Fira Code","Andale Mono","Courier New",monospace;--top-h:46px;--ease:cubic-bezier(.2,.7,.2,1)}
+:root[data-pal=indigo]{--bg:light-dark(#edf0f6,#0d1118);--bg-top:light-dark(#dde3ef,#151b28);--paper:light-dark(#fafbfd,#141a25);--paper-2:light-dark(#f2f4f9,#1a2131);--band:light-dark(#e4e8f1,#182032);
+--ink:light-dark(#1b2131,#e3e8f2);--ink-strong:light-dark(#0b101d,#f7f9fe);--ink-2:light-dark(#434b5f,#b6bfd2);--ink-3:light-dark(#6d758a,#8992a8);--rule:light-dark(#d9deea,#283146);--line:light-dark(#c2c9d9,#38425a);--frame:light-dark(#1b2131,#b9c2d6);
+--accent:light-dark(#2f3fa0,#9eacff);--accent-soft:light-dark(rgb(47 63 160/.08),rgb(158 172 255/.12));--band-acc:light-dark(#283590,#2c3a95);--band-ink:light-dark(#f6f7fd,#f1f3ff);
+--hi:light-dark(#b4480f,#ff9f63);--ev:light-dark(#7b3fa8,#c39cf0);--wm:light-dark(rgb(47 63 160/.1),rgb(158 172 255/.08));--lic:light-dark(#1c2333,#090c12)}
+:root[data-pal=jade]{--bg:light-dark(#ebf1ee,#0b1310);--bg-top:light-dark(#d9e6df,#121d18);--paper:light-dark(#f9fcfa,#121b17);--paper-2:light-dark(#f0f6f2,#18231e);--band:light-dark(#e0eae4,#16221c);
+--ink:light-dark(#17231e,#e0ebe5);--ink-strong:light-dark(#09120e,#f5fbf8);--ink-2:light-dark(#3e4d46,#b2c3ba);--ink-3:light-dark(#68786f,#85998e);--rule:light-dark(#d3dfd8,#25342c);--line:light-dark(#bacbc1,#33453b);--frame:light-dark(#17231e,#b5c7bc);
+--accent:light-dark(#0b6b56,#5fd3b6);--accent-soft:light-dark(rgb(11 107 86/.08),rgb(95 211 182/.12));--band-acc:light-dark(#0a5a49,#0d5848);--band-ink:light-dark(#f3fbf8,#effbf6);
+--hi:light-dark(#c24a1d,#ff9c76);--ev:light-dark(#2d58a8,#8db4f5);--study:light-dark(#5a3fa0,#b9a2f2);--wm:light-dark(rgb(11 107 86/.1),rgb(95 211 182/.08));--lic:light-dark(#17231e,#070c0a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:calc(var(--top-h) + 14px);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg) linear-gradient(var(--bg-top),transparent 560px) no-repeat;color:var(--ink);font:400 15.5px/1.6 var(--f-body);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:2px}
+b,strong{color:var(--ink-strong)}
+button{font:inherit;color:inherit}
+[hidden]{display:none!important}
+.nw{white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+:root{--emblem:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cg fill='none' stroke='%23000'%3E%3Ccircle cx='50' cy='50' r='44' stroke-width='7' stroke-dasharray='61.1 8' stroke-dashoffset='-30.6'/%3E%3Ccircle cx='50' cy='50' r='34' stroke-width='1.6'/%3E%3Cellipse cx='50' cy='50' rx='27' ry='13' stroke-width='3.2' transform='rotate(-28 50 50)'/%3E%3C/g%3E%3Ccircle cx='70.3' cy='39.2' r='5.2'/%3E%3Ccircle cx='31' cy='64' r='3.2'/%3E%3C/svg%3E")}
+.site-hd{position:relative;isolation:isolate;overflow:hidden;text-align:center;padding:22px 16px 14px;color:var(--accent)}
+.site-hd::before{content:"";position:absolute;z-index:-1;left:50%;top:54%;width:128px;aspect-ratio:1;transform:translate(-50%,-50%);background:var(--wm);-webkit-mask:var(--emblem) center/contain no-repeat;mask:var(--emblem) center/contain no-repeat}
+.site-hd .t1{display:block;font:700 clamp(28px,6vw,44px)/1 var(--f-head);letter-spacing:.015em;text-transform:uppercase;padding-top:.12em}
+.site-hd .t2{display:block;margin-top:6px;font:700 clamp(11px,1.8vw,13.5px)/1.25 var(--f-head);letter-spacing:.06em;text-transform:uppercase}
+.topbar{position:sticky;top:0;z-index:50;height:var(--top-h);background:var(--band);border-block:1px solid var(--rule)}
+.topbar-in{max-width:1240px;height:100%;margin:0 auto;padding:0 max(10px,env(safe-area-inset-right)) 0 max(10px,env(safe-area-inset-left));display:flex;align-items:center;gap:6px}
+.menu{display:flex;flex:1;justify-content:space-evenly;overflow-x:auto;scrollbar-width:none}
+.menu a{flex:none;font:800 13px var(--f-ui);letter-spacing:1px;text-transform:uppercase;color:var(--ink-strong);text-decoration:none;padding:12px 8px;white-space:nowrap}
+.menu a:hover{color:var(--accent);box-shadow:inset 0 -2px 0 var(--accent)}
+#to-today{all:unset;box-sizing:border-box;cursor:pointer;flex:none;font:800 12px var(--f-ui);letter-spacing:1px;text-transform:uppercase;color:var(--ink-strong);border:1.6px solid var(--frame);padding:7px 12px}
+#to-today:hover{background:var(--band-acc);border-color:var(--band-acc);color:var(--band-ink)}
+#to-today:focus-visible,.menu a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.menu .sm{display:none}
+@media(max-width:560px){.site-hd{padding:14px 12px 10px}.menu{justify-content:space-between}.menu a{font-size:12px;letter-spacing:.3px;padding:12px 5px}.menu .lg{display:none}.menu .sm{display:inline}#to-today{padding:7px 8px;font-size:11px;letter-spacing:.5px}}
+</style>
+<header class="site-hd"><span class="t1">Holiday Plan</span><span class="t2">Winter break · December 2026</span></header>
+<nav class="topbar" aria-label="Sections"><div class="topbar-in"><div class="menu"><a href="#board">Calendar</a><a href="#how"><span class="lg">How it works</span><span class="sm">How</span></a><a href="#lists">Lists</a><a href="#later"><span class="lg">For later</span><span class="sm">Later</span></a><a href="#notes">Notes</a></div><button type="button" id="to-today">Today</button></div></nav>
+
+<style>
+main{max-width:1240px;margin:0 auto;padding:18px max(16px,env(safe-area-inset-right)) 40px max(16px,env(safe-area-inset-left))}
+.pg-title{display:flex;align-items:center;gap:18px;margin:2px 0 6px;font:700 clamp(22px,3.2vw,28px)/1.2 var(--f-head);color:var(--ink-strong);text-align:center;text-wrap:balance}
+.pg-title::before,.pg-title::after{content:"";flex:1 1 30px;min-width:18px;height:2px;background:var(--accent)}
+.crumbs{font:400 12px/1.6 var(--f-ui);color:var(--ink-2)}
+.crumbs .sep{color:var(--ink-3);padding:0 5px;font-style:italic}
+.tabbar{position:relative;height:6px;background:var(--accent);margin:10px 0 8px}
+.tabbar span{position:absolute;left:50%;top:0;transform:translateX(-50%);background:var(--band-acc);color:var(--band-ink);font:700 12.5px/1 var(--f-ui);letter-spacing:.08em;padding:6px 30px 7px;white-space:nowrap;clip-path:polygon(0 0,100% 0,90% 100%,10% 100%)}
+.ratebox{display:flex;justify-content:flex-end;margin:10px 0 0}
+.ratebox span{display:inline-flex;align-items:baseline;gap:8px;background:var(--bg);box-shadow:0 2px 0 var(--accent);padding:3px 8px;font:600 12px var(--f-ui);color:var(--ink-strong)}
+.term{text-align:center;font:400 13px/1.65 var(--f-mono);margin:2px 0}
+.dots{display:block;width:6px;height:18px;margin:0 auto;background:radial-gradient(circle,var(--ink) .9px,transparent 1.5px) 50% 3px/6px 9px repeat-y;opacity:.75}
+.typed{display:inline-block;clip-path:inset(0 100% 0 0);animation:typed 1s steps(32,end) forwards}
+@keyframes typed{to{clip-path:inset(0 0 0 0)}}
+.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:2px 24px;margin:10px 0 0;padding:8px 0;border-top:1.6px solid var(--rule);font-size:14.5px}
+.fields p{margin:2px 0}
+.lbl{font-weight:700;color:var(--ink-strong)}
+.prefs{display:flex;flex-wrap:wrap;gap:8px 26px;align-items:center;padding:8px 0 10px;margin-bottom:16px;border-bottom:1.6px solid var(--rule);font:600 12.5px var(--f-ui);color:var(--ink-2)}
+.pref{display:inline-flex;flex-wrap:wrap;align-items:center;gap:8px}
+.seg{display:inline-flex;border:1.6px solid var(--frame)}
+.seg button{all:unset;box-sizing:border-box;cursor:pointer;min-width:44px;height:36px;padding:0 9px;display:inline-flex;align-items:center;justify-content:center;gap:6px;font:600 12.5px var(--f-mono);color:var(--ink-2)}
+.seg button+button{border-left:1.6px solid var(--frame)}
+.seg button[aria-pressed=true]{background:var(--band-acc);color:var(--band-ink)}
+.seg button:hover{color:var(--accent)}.seg button[aria-pressed=true]:hover{color:var(--band-ink)}
+.seg button:focus-visible{outline:2px solid var(--accent);outline-offset:-4px}
+.sw3{display:inline-block;flex:none;width:10px;height:10px}
+.acct .btn{min-height:36px;padding:4px 12px;font-size:11.5px}
+.acct-t{font:500 12.5px var(--f-mono);color:var(--ink-2);overflow-wrap:anywhere}
+.acct-s{font:700 11px var(--f-ui);letter-spacing:.06em;text-transform:uppercase;color:var(--ok)}
+.acct-s.warn{color:var(--part)}.acct-s.bad{color:var(--miss)}
+@media(max-width:640px){.fields{grid-template-columns:1fr 1fr;gap:4px 14px;font-size:13px;line-height:1.45}.fields .lbl{display:block;font:600 11px var(--f-ui);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}.term{font-size:12px}.term .dots{display:none}.pg-title{gap:12px}.ratebox{margin-top:26px}.seg button{min-width:40px;padding:0 7px}}
+</style>
+<main id="main">
+<h1 class="pg-title">December, day by day</h1>
+<div class="crumbs">Winter break<span class="sep">//</span>December 2026<span class="sep">//</span>Daily plan</div>
+<div class="tabbar" aria-hidden="true"><span>DEC 2026</span></div>
+<div class="ratebox"><span>Days done: <b id="rate">…</b></span></div>
+<div class="term"><span class="dots"></span><span class="typed" id="statusline">6–31 DECEMBER · 26 DAYS</span><span class="dots"></span></div>
+<div class="fields">
+ <p><span class="lbl">Window:</span> 6–31 December 2026 · 26 days</p>
+ <p><span class="lbl">Daily load:</span> 3–5 h entertainment · 1–2 h study</p>
+ <p><span class="lbl">Status:</span> <span id="cstat">…</span></p>
+ <p><span class="lbl">Reading pace:</span> <span id="pace-txt">…</span></p>
+</div>
+<div class="prefs">
+ <span class="pref">Palette <span class="seg" role="group" aria-label="Palette"><button type="button" data-pal="plum"><i class="sw3" style="background:#6b2a7b"></i>Plum</button><button type="button" data-pal="indigo"><i class="sw3" style="background:#2f3fa0"></i>Indigo</button><button type="button" data-pal="jade"><i class="sw3" style="background:#0b6b56"></i>Jade</button></span></span>
+ <span class="pref">Reading pace, words a minute <span class="seg" role="group" aria-label="Reading pace in words a minute"><button type="button" data-wpm="300">300</button><button type="button" data-wpm="450">450</button><button type="button" data-wpm="600">600</button><button type="button" data-wpm="800">800</button><button type="button" data-wpm="1000">1000</button></span></span>
+ <span class="pref acct" id="acct" hidden></span>
+</div>
+
+<style>
+.board{display:grid;gap:18px;grid-template-columns:minmax(0,1fr);align-items:start}
+@media(min-width:1060px){.board{grid-template-columns:minmax(0,1.62fr) minmax(360px,1fr)}.dos{position:sticky;top:calc(var(--top-h) + 12px);max-height:calc(100vh - var(--top-h) - 24px);overflow:auto;overscroll-behavior:contain;scrollbar-width:thin}}
+.cal{border:1.6px solid var(--frame);background:var(--paper);box-shadow:var(--shadow)}
+.cal-hd{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 12px;padding:10px 14px 8px}
+.cal-hd h2{margin:0;font:700 22px/1.1 var(--f-head);color:var(--accent);text-transform:uppercase;letter-spacing:.02em}
+.cal-hd small{font:500 12px var(--f-mono);color:var(--ink-3)}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:1px;background:var(--rule);border-top:1.6px solid var(--frame)}
+.wd{background:var(--band-acc);color:var(--band-ink);font:700 11px/1 var(--f-ui);letter-spacing:.1em;text-transform:uppercase;padding:7px 8px}
+.day{all:unset;box-sizing:border-box;position:relative;display:flex;flex-direction:column;gap:1px;min-height:122px;padding:6px 6px 8px 10px;background:var(--paper);overflow:hidden;--cls:var(--line)}
+button.day{cursor:pointer}
+.day::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--cls)}
+.c-light{--cls:var(--ok)}.c-reg{--cls:var(--line)}.c-film{--cls:var(--accent)}.c-hang{--cls:var(--ev)}.c-offd{--cls:var(--ink-3)}
+button.day:hover{background:var(--paper-2)}
+.day[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--accent);background:var(--accent-soft)}
+.day:focus-visible{outline:2px solid var(--accent);outline-offset:-4px}
+.day .top{display:flex;align-items:baseline;gap:5px;margin-bottom:3px}
+.day .dn{font:700 22px/1 var(--f-head);color:var(--ink-strong)}
+.day .cls{margin-left:auto;font:700 10px/1 var(--f-ui);letter-spacing:.08em;text-transform:uppercase;color:var(--cls)}
+.day .now{align-self:center;font:700 9px/1 var(--f-ui);letter-spacing:.08em;text-transform:uppercase;background:var(--band-acc);color:var(--band-ink);padding:3px 5px}
+.day .ln{display:block;font:500 12px/1.35 var(--f-ui);color:var(--ink-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.day .ln.w{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.day .ln i{font-style:normal;margin-right:4px}
+.ln.w i{color:var(--accent)}.ln.r i{color:var(--hi)}.ln.e i{color:var(--study)}
+.day .ev{margin-top:auto;padding-top:3px;font:600 11px/1.3 var(--f-ui);color:var(--ev);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.day .stp{position:absolute;right:4px;top:7px;transform:rotate(-6deg);font:700 9px/1 var(--f-ui);letter-spacing:.08em;text-transform:uppercase;border:3px double currentColor;padding:2px 4px;color:var(--ok);background:var(--paper)}
+.day .stp.part{color:var(--part)}.day .stp.miss{color:var(--miss)}
+.day.stamped .cls,.day .now~.cls,.day.isnow .stp{display:none}
+.blk{display:block;margin-top:6px;background:var(--ink-strong);color:var(--paper);font:700 11px/1.7 var(--f-mono);letter-spacing:.06em;text-align:center}
+.xp{display:block;margin-top:6px;font:600 10.5px/1.35 var(--f-mono);color:var(--ink-3)}
+.day.out{background:var(--paper-2)}
+.day.out .dn{color:var(--ink-3);opacity:.6}
+.day.pre{background:repeating-linear-gradient(135deg,var(--paper-2) 0 6px,var(--paper) 6px 12px)}
+.day.pre .dn{color:var(--ink-3)}
+.ticks{display:none}
+@media(max-width:640px){
+ .wd{padding:6px 2px;text-align:center;font-size:10px;letter-spacing:.04em}
+ .day{min-height:66px;padding:5px 3px 5px 7px}.day::before{width:3px}.day .dn{font-size:17px}.day .top{flex-wrap:wrap;gap:2px}
+ .day .cls,.day .ln,.day .ln.w,.day .ev{display:none}
+ .day .now{font-size:7.5px;padding:2px 3px;letter-spacing:.02em}
+ .ticks{display:flex;gap:2px;margin-top:auto}.ticks b{height:4px;flex:1;background:var(--rule)}
+ .ticks b.w{background:var(--accent)}.ticks b.r{background:var(--hi)}.ticks b.e{background:var(--study)}
+ .day .stp{font-size:7px;right:2px;top:auto;bottom:13px;border-width:2px;padding:1px 2px;letter-spacing:.02em}
+ .blk{font-size:7.5px;letter-spacing:0;margin-top:4px}.xp{font-size:8px}
+}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;padding:10px 14px;border-top:1.6px solid var(--frame);font:500 12px var(--f-ui);color:var(--ink-2)}
+.legend span{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.legend .sw{width:10px;height:10px;background:var(--c)}
+.legend i{font-style:normal}
+.meters{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;padding:12px 14px 14px;border-top:1.6px solid var(--rule)}
+.meter b{display:flex;justify-content:space-between;gap:8px;font:700 11.5px var(--f-ui);letter-spacing:.06em;text-transform:uppercase}
+.meter b span{font:600 13px var(--f-mono);letter-spacing:0;text-transform:none;color:var(--accent)}
+.bar{height:6px;background:var(--rule);margin-top:6px}
+.bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .5s var(--ease)}
+.meter small{display:block;color:var(--ink-3);font-size:12px;margin-top:3px}
+</style>
+<section class="board" id="board" aria-label="Calendar and day plan">
+ <div class="cal">
+  <div class="cal-hd"><h2>December 2026</h2><small>Tap a day to open its plan</small></div>
+  <div class="grid" id="grid" role="group" aria-label="December 2026"></div>
+  <div class="legend">
+   <span><i class="sw" style="--c:var(--ok)"></i>Light day</span>
+   <span><i class="sw" style="--c:var(--line)"></i>Regular day</span>
+   <span><i class="sw" style="--c:var(--accent)"></i>Film night</span>
+   <span><i class="sw" style="--c:var(--ev)"></i>Hangout</span>
+   <span><i style="color:var(--accent)">▶</i>watch <i style="color:var(--accent)">★</i>film</span>
+   <span><i style="color:var(--hi)">■</i>read <i style="color:var(--hi)">✎</i>write</span>
+   <span><i style="color:var(--study)">◆</i>study</span>
+   <span><i style="color:var(--ev)">✦</i>event</span>
+  </div>
+  <div class="meters">
+   <div class="meter"><b>Days done <span id="m-days-v">0 / 26</span></b><div class="bar"><i id="m-days"></i></div><small>A day counts once 3 h of entertainment and 1 h of study are ticked.</small></div>
+   <div class="meter"><b>Entertainment <span id="m-ent-v">0 h</span></b><div class="bar"><i id="m-ent"></i></div><small id="m-ent-s">logged so far</small></div>
+   <div class="meter"><b>Study <span id="m-edu-v">0 h</span></b><div class="bar"><i id="m-edu"></i></div><small id="m-edu-s">logged so far</small></div>
+  </div>
+ </div>
+
+<style>
+.dos{border:1.6px solid var(--frame);background:var(--paper);box-shadow:var(--shadow)}
+.dos-hd{background:var(--band-acc);color:var(--band-ink);padding:10px 14px 10px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.dos-hd .code{font:500 11.5px var(--f-mono);letter-spacing:.04em;opacity:.9}
+.dos-hd .tag{margin-left:auto;font:700 11px/1 var(--f-ui);letter-spacing:.1em;text-transform:uppercase;padding:4px 8px 3px;border:1.6px solid currentColor}
+.dos-hd h3{flex:1 1 100%;margin:0;font:700 22px/1.15 var(--f-head);text-transform:uppercase;letter-spacing:.02em;color:var(--band-ink)}
+.dos-meta{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;padding:9px 14px;border-bottom:1.6px solid var(--rule);font:500 12.5px var(--f-ui);color:var(--ink-2)}
+.dos-meta .wake{display:inline-flex;align-items:center;gap:8px}
+.dos-meta .seg button{min-width:36px;height:32px}
+.stat{font-weight:700}.stat.ok{color:var(--ok)}.stat.part{color:var(--part)}.stat.no{color:var(--miss)}.stat.off{color:var(--ev)}.stat.sched{color:var(--ink-strong)}
+.note{margin:10px 14px 0;padding:8px 12px;background:var(--paper-2);box-shadow:inset 3px 0 0 var(--ev);font-size:13.5px;line-height:1.45}
+.tl{list-style:none;margin:4px 0 0;padding:0 14px}
+.tl>li{display:grid;grid-template-columns:3.6em minmax(0,1fr) auto;gap:2px 10px;align-items:start;padding:10px 0;border-bottom:1px dashed var(--rule)}
+.tl .tm{font:500 18px/1.15 var(--f-mono);color:var(--ink-strong);white-space:nowrap}
+.tl .tm small{display:block;font:500 10px/1.3 var(--f-ui);color:var(--ink-3);white-space:normal}
+.tl .ln1{display:flex;flex-wrap:wrap;gap:2px 8px;align-items:baseline}
+.tl .lane{font:700 10.5px var(--f-ui);letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.tl .dur{font:500 11.5px var(--f-mono);color:var(--ink-3);white-space:nowrap}
+.tl .what{display:block;font-weight:600;color:var(--ink-strong);line-height:1.35;margin-top:2px}
+.tl .sub{display:block;font-size:13px;color:var(--ink-2);line-height:1.4}
+.tl li.bonus .tm{font-size:14px;color:var(--ink-3)}
+.tl li.bonus .lane{color:var(--ink-3)}
+.tl li.bonus .what{font-weight:500;color:var(--ink-2)}
+.tl li.ev .lane{color:var(--ev)}
+.tl li.done .what{text-decoration:line-through;text-decoration-color:var(--ok);text-decoration-thickness:2px}
+.chk{all:unset;box-sizing:border-box;cursor:pointer;width:44px;height:44px;display:grid;place-content:center;margin:-10px -10px 0 0}
+.chk i{width:22px;height:22px;border:1.6px solid var(--ink-3);display:grid;place-content:center;background:var(--paper)}
+.chk i::after{content:"";width:10px;height:5px;border-left:2px solid var(--band-ink);border-bottom:2px solid var(--band-ink);transform:rotate(-45deg) scale(0);margin-top:-2px;transition:transform .2s var(--ease)}
+.chk[aria-checked=true] i{background:var(--ok);border-color:var(--ok)}
+.chk[aria-checked=true] i::after{transform:rotate(-45deg) scale(1)}
+.chk[aria-checked=mixed] i{border-color:var(--part);background:linear-gradient(90deg,var(--part) 50%,var(--paper) 50%)}
+.chk:hover i{border-color:var(--accent)}
+.chk:focus-visible{outline:2px solid var(--accent);outline-offset:-6px}
+.pips{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0 2px}
+.pip{all:unset;box-sizing:border-box;cursor:pointer;min-width:32px;height:30px;padding:0 6px;display:grid;place-content:center;font:500 11.5px var(--f-mono);color:var(--ink-2);border:1.4px solid var(--line);background:var(--paper)}
+.pip:hover{border-color:var(--accent)}
+.pip[aria-pressed=true]{background:var(--ok);border-color:var(--ok);color:var(--band-ink)}
+.pip:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.later{all:unset;box-sizing:border-box;cursor:pointer;display:inline-block;margin:4px 0 0;padding:3px 8px;font:600 11px var(--f-ui);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);border:1.2px dashed var(--line)}
+.later:hover{color:var(--accent);border-color:var(--accent)}
+.later:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.tot{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px 14px}
+.tot div{background:var(--paper-2);padding:8px 10px}
+.tot span{display:block;font:600 11px var(--f-ui);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
+.tot b{font:500 18px var(--f-mono)}
+.tot small{font:500 12px var(--f-mono);color:var(--ink-3);white-space:nowrap}
+.acts{display:flex;flex-wrap:wrap;gap:8px;padding:0 14px 12px}
+.btn{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:6px 14px;border:1.6px solid var(--frame);background:var(--paper);font:700 12px var(--f-ui);letter-spacing:.05em;text-transform:uppercase;color:var(--ink-strong)}
+.btn:hover,.btn[aria-pressed=true]{background:var(--band-acc);border-color:var(--band-acc);color:var(--band-ink)}
+.btn.ghost{border-color:var(--line);color:var(--ink-2)}
+.btn[disabled]{opacity:.4;cursor:default;pointer-events:none}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.sync{margin:0;padding:0 14px 12px;font:500 11.5px/1.5 var(--f-mono);color:var(--ink-3)}
+.log-empty{margin:12px 14px;font:500 13px/1.5 var(--f-mono);color:var(--ink-2)}
+.log-empty .blk{margin:0 0 8px}
+</style>
+ <aside class="dos" id="dos" aria-live="polite" aria-label="Day plan"></aside>
+</section>
+
+<style>
+.sec{margin:38px 0 0}
+.sec-h{display:flex;align-items:baseline;gap:12px;padding-bottom:6px;border-bottom:1.6px solid var(--rule);margin:0 0 10px;font:700 clamp(18px,2.4vw,21px)/1.3 var(--f-head);color:var(--accent)}
+.sec-h .sid{flex:none;font:500 12px var(--f-mono);color:var(--ink-3);min-width:3.8em;letter-spacing:.02em}
+.sec p{max-width:80ch}
+.cols{display:grid;gap:6px 32px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.cols{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}}
+.proc{margin:0;padding:0;list-style:none}
+.proc li{position:relative;padding:8px 0 8px 28px;border-bottom:1px dashed var(--rule);font-size:15px}
+.proc li::before{content:"▣";position:absolute;left:4px;top:8px;color:var(--accent);font-size:13px}
+.box{margin:14px 0;background:var(--paper);border:1.6px solid var(--bg);border-left:3px solid var(--accent);padding:10px 16px}
+.box .k{display:block;font:700 11px/1.4 var(--f-ui);letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.box p{margin:6px 0}
+.band{background:var(--code-bg);color:var(--code-ink);font:400 12.5px/1.5 var(--f-mono);text-align:center;padding:10px 12px;margin:16px 0}
+.memo{font-style:italic;color:var(--ink-2)}
+</style>
+<section class="sec" id="how">
+ <h2 class="sec-h"><span class="sid">HOW</span>How it works</h2>
+ <div class="cols">
+  <ul class="proc">
+   <li><b>Daily load.</b> Each day has a minimum of 3 h entertainment and 1 h study. Bonus blocks raise it to the ceiling of 5 h and 2 h. Anything past that is free time.</li>
+   <li><b>Times follow your wake-up.</b> Set it in the day's plan (9 to 13). Study starts about an hour after waking, reading in the afternoon, watching after dinner. Swap blocks freely: only the totals matter.</li>
+   <li><b>Tick what you finish.</b> Unticked work moves to the next free slot, because episodes and chapters have to stay in order. Work done early pulls the plan forward. Bonus blocks marked <i>gets ahead</i> are tomorrow's work taken early.</li>
+   <li><b>Not in the mood for something?</b> Press <i>Later</i> on it. It leaves the plan, the next thing moves up, and it waits under <a href="#later">For later</a> until you bring it back.</li>
+   <li><b>Film nights</b> are 6, 12, 19 and 26 December. The first two hold your 10/10 films; the later two stay regular days unless a film slips. <b>Documentaries</b> run on Sundays 20 and 27 December and count as study.</li>
+   <li><b>Chrono Fate</b> takes the reading hour on Mondays and Thursdays.</li>
+   <li><b>7 December is a light day:</b> survey at 11:30, short episodes only, night travel with something downloaded to read.</li>
+   <li><b>Hangout:</b> when you know the date, open that day and press <i>Hangout</i>. The day is cleared and every later block moves back one slot. <i>Day off</i> does the same for any day that gets lost.</li>
+   <li><b>The plan ends on 31 December.</b> Whatever isn't done by then is listed under <a href="#later">For later</a>, with the exact point to pick up from.</li>
+   <li><b>Progress</b> <span id="how-sync">saves in this browser straight away and syncs across your devices.</span></li>
+  </ul>
+  <div>
+   <p><span class="lbl">The numbers:</span> your watch list runs to about <b id="d-wl">…</b> h and the reading list to about <b id="d-rl">…</b> h at your reading pace. December holds about <b id="d-cw">…</b> h of minimum watching and <b id="d-cr">…</b> h of minimum reading, before any bonus time. So the watch queue follows your ratings (ties go to the shorter title) and reading follows your list order, with manga in the bonus reading hour.</p>
+   <p><span class="lbl">Day types:</span> <b>light</b> (7 December), <b>regular</b>, <b>film night</b>, <b>hangout</b> and <b>day off</b>. The strip on each calendar card shows which.</p>
+   <p><span class="lbl">Reading pace:</span> book times follow the pace you pick above. Manga uses a fixed time per chapter.</p>
+   <div class="band">STUDY: PYTHON FROM ZERO, THEN RUST THROUGH HYPER VIEWER · ASTRONOMY NOTES ON ODD DATES</div>
+  </div>
+ </div>
+</section>
+
+<style>
+.tbl{overflow-x:auto;margin:8px 0 22px;scrollbar-width:thin}
+.tbl table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.45}
+.tbl th{background:var(--band-acc);color:var(--band-ink);font:700 11px/1.3 var(--f-ui);letter-spacing:.06em;text-transform:uppercase;text-align:left;padding:8px 10px;vertical-align:bottom;white-space:nowrap}
+.tbl th.n{text-align:right}
+.tbl td{background:var(--paper);border-bottom:1px solid var(--rule);padding:7px 10px;vertical-align:top}
+.tbl td.n{text-align:right;white-space:nowrap;font:500 13px var(--f-mono)}
+.tbl .t{display:block;font-weight:600;color:var(--ink-strong)}
+.tbl .nt{display:block;color:var(--ink-2);font-size:12.5px;line-height:1.4;margin-top:1px}
+.plan{font:500 12.5px var(--f-mono);color:var(--ink-2);white-space:nowrap}
+.plan.full{color:var(--ok)}.plan.part{color:var(--part)}.plan.none{color:var(--ink-3)}.plan.park{color:var(--ev)}
+.h4{font:700 15px var(--f-head);color:var(--ink-strong);margin:18px 0 0;text-transform:uppercase;letter-spacing:.03em}
+.tbl .btn{min-height:36px;padding:4px 10px;font-size:11px}
+@media(max-width:640px){
+ .stack thead{display:none}.stack tr{display:grid;padding:8px 0;border-bottom:1px solid var(--rule)}
+ .stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:2px 0;background:none;text-align:right}
+ .stack td::before{content:attr(data-l);font:600 11px var(--f-ui);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);text-align:left;flex:none}
+ .stack td.first{display:block;text-align:left}.stack td.first::before{display:none}
+ .plan{white-space:normal}
+}
+</style>
+<section class="sec" id="lists">
+ <h2 class="sec-h"><span class="sid">LISTS</span>Your lists</h2>
+ <p>Everything on your lists, checked against current runtimes and release status. <i>In this plan</i> shows when each item comes up and how far it gets by 31 December. It updates as you tick, skip and move days.</p>
+ <h3 class="h4">Watch list</h3>
+ <div class="tbl" id="reg-watch"></div>
+ <h3 class="h4">Reading list</h3>
+ <div class="tbl" id="reg-read"></div>
+ <h3 class="h4">Study and writing</h3>
+ <div class="tbl" id="reg-learn"></div>
+</section>
+
+<section class="sec" id="later">
+ <h2 class="sec-h"><span class="sid">LATER</span>For later</h2>
+ <p>Everything that won't be finished by 31 December at the current pace, and everything you parked, with the point to pick up from. Come back to it whenever you like.</p>
+ <p id="missed" class="memo"></p>
+ <div class="tbl" id="later-tbl"></div>
+</section>
+
+<section class="sec" id="notes">
+ <h2 class="sec-h"><span class="sid">NOTES</span>Notes</h2>
+ <div class="cols">
+  <div>
+   <h3 class="h4">Sky events</h3>
+   <ul class="proc">
+    <li><b>13→14 Dec · Geminids peak.</b> The year's best meteor shower, up to about 120 an hour under a dark sky. The crescent moon sets early this year. Look after midnight, when the radiant in Gemini is high.</li>
+    <li><b>21→22 Dec · Ursids peak.</b> A small shower (5 to 10 an hour), mostly hidden by a bright moon this year.</li>
+    <li><b>24 Dec · Full moon.</b> A poor night for faint targets, a good one for the Moon itself.</li>
+   </ul>
+   <div class="band">ASTRONOMY NOTES FOLLOW THESE DATES</div>
+  </div>
+  <div>
+   <h3 class="h4">Assumptions and corrections</h3>
+   <div class="box"><b class="k">Assumptions</b>
+    <p><b>Full Metal Alchemist</b> is taken as <i>Brotherhood</i> (64 episodes). <b>Dante | Devil May Cry</b> is taken as the 2025 animated series, not the 2007 anime. <b>SPY x FAMILY</b> restarts from S1 E1.</p>
+   </div>
+   <div class="box"><b class="k">Corrections</b>
+    <p><b>The Laundromat</b> is a dramatised film about the Panama Papers, not a documentary, so it counts as entertainment. <b>Inside Job</b> and <b>Get Smart With Money</b> are documentaries and count as study. <b>Dragon Ball Kakumei</b> is a fan-made doujinshi, not an official manga.</p>
+   </div>
+   <div class="box"><b class="k">Coding from zero</b>
+    <p>Eight Python sessions take you from your first line of code to a small tracker program. Four Rust sessions then rebuild small pieces of Hyper Viewer so you learn how it works. CS50P, Harvard's free Python course for complete beginners, covers the same ground if you want lectures. The Rust Book is the standard guide for Rust.</p>
+   </div>
+   <div class="box"><b class="k">Unrated</b>
+    <p><b>Attack on Titan</b> and <b>Steel Ball Run</b> (Tamil dubs) have no rating yet, so they wait at the back of the watch queue.</p>
+   </div>
+  </div>
+ </div>
+ <h3 class="h4">Sources</h3>
+ <ul class="proc">
+  <li>Kaiju No. 8: <a href="https://www.animefillerguide.com/?p=71">episode-to-chapter guide</a> (anime ends at ch. 82) · <a href="https://www.animenewsnetwork.com/.232291">final season in production</a></li>
+  <li>Devil May Cry: <a href="https://www.comingsoon.net/?p=2120481">S2, 8 episodes</a> · Slugterra: <a href="https://en.wikipedia.org/wiki/Slugterra">63 episodes</a> · SPY x FAMILY: <a href="https://myanimelist.net/anime/59027">S3, 13 episodes</a> · Dandadan: <a href="https://times.abema.tv/en/articles/-/10215773">S3 in 2027</a></li>
+  <li>Demon Slayer: <a href="https://respawn.outlookindia.com/pop-culture/pop-culture-news/demon-slayer-infinity-castle-part-2-delayed-2027">Infinity Castle Part 2 not in 2026</a> · Baki-Dou: <a href="https://animenewsnetwork.com/news/2026-05-27/baki-dou-the-invincible-samurai-anime-debuts-part-2-on-netflix-on-june-18/.237881">Part 2</a> · <a href="https://en.wikipedia.org/wiki/Inside_Job_(2010_film)">Inside Job runtime</a></li>
+  <li>Steel Ball Run: <a href="https://www.animenewsnetwork.com/news/2026-07-03/jojo-bizarre-adventure-part-7-steel-ball-run-anime-2nd-stage-begins-on-september-25/.239196">47-min 1st Stage, then 11 episodes</a> · Attack on Titan: <a href="https://www.animenewsnetwork.com/news/2026-07-06/attack-on-titan-finale-compilation-film-releases-in-indian-theaters-on-july-24/.239320">Tamil dub, all seasons</a></li>
+  <li>The JOJOLands: <a href="https://www.thepopverse.com/comics-manga-jojos-bizarre-adventure-release-date-jojolands-steel-ball-run">chapter schedule</a> · Dragon Ball Kakumei: <a href="https://www.sportskeeda.com/anime/what-dragon-ball-kakumei-anime-adaptation-original-doujinshi-explained">fan doujinshi</a></li>
+  <li>Word counts: <a href="https://ora.it.com/book-word-counts/how-many-words-are-in-the-lord-of-the-rings">The Two Towers</a> · <a href="https://bookroo.com/books/dune-messiah-frank-herbert">Dune Messiah</a> · <a href="https://test.readinglength.com/work/WNaQflN">Children of Dune</a> · <a href="https://bookroo.com/books/chapterhouse-dune">Chapterhouse</a> · <a href="https://TeachingBooks.net/tb.cgi?tid=37536">Red Rising</a> · <a href="https://test.readinglength.com/work/WnEuvoW">Girl with All the Gifts</a> · <a href="https://myreadshelf.com/books/451">The Dispossessed</a>. Dune, God Emperor, Heretics, Piranesi and Tokyo Zodiac are estimated from page counts.</li>
+  <li>Sky: <a href="https://earthsky.org/astronomy-essentials/everything-you-need-to-know-geminid-meteor-shower/">Geminids 2026</a> · <a href="https://www.fox5ny.com/news/december-2026-meteor-showers-when-watch-geminids-ursids-more">Ursids and moonlight</a> · <a href="https://starwalk.space/ay/en/ms-dec">full moon 24 Dec</a> · Coding: <a href="https://cs50.harvard.edu/python">CS50P</a></li>
+ </ul>
+ <p class="memo">Runtimes, release status and word counts checked 5 December 2026.</p>
+</section>
+</main>
+
+<style>
+.site-ft{margin-top:34px}
+.ft-a{background:var(--band-acc);color:var(--band-ink);font:400 12px/1.6 var(--f-ui);text-align:center;padding:9px 16px}
+.ft-b{background:var(--lic);color:#ece6ee;font:400 12px/1.6 var(--f-ui);text-align:center;padding:10px 16px calc(12px + env(safe-area-inset-bottom,0px))}
+.toast{position:fixed;z-index:95;left:50%;bottom:calc(18px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:max-content;max-width:min(560px,calc(100vw - 32px));background:var(--code-bg);color:var(--code-ink);font:500 12.5px/1.45 var(--f-mono);padding:10px 16px;border:2px solid var(--bg);box-shadow:0 8px 24px rgba(0,0,0,.3)}
+.toast[hidden]{display:none}
+</style>
+<footer class="site-ft">
+ <div class="ft-a">Holiday plan · 6–31 December 2026</div>
+ <div class="ft-b" id="ft-sync">Progress saves in this browser and syncs across your devices.</div>
+</footer>
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pad=n=>String(n).padStart(2,'0');
+const K=d=>'2026-12-'+pad(d);
+const FIRST=6,LAST=31,LIGHT=7,GEM=13;
+const MOVIE=[6,12,19,26],DOCDAY=[20,27],WPMS=[300,450,600,800,1000],PALS=['plum','indigo','jade'];
+const WDN=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const dow=d=>new Date(2026,11,d).getDay();
+const dur=m=>{m=Math.round(m);const h=Math.floor(m/60),r=m%60;return h?(r?h+' h '+r+' m':h+' h'):r+' m'};
+const hrs=m=>m>=600?Math.round(m/60)+' h':dur(m);
+const hm=m=>{m=Math.round(m);const x=((m%1440)+1440)%1440;return pad(Math.floor(x/60))+':'+pad(x%60)};
+const motionOK=()=>!matchMedia('(prefers-reduced-motion: reduce)').matches;
+function realDay(){const n=new Date(),y=n.getFullYear(),mo=n.getMonth();if(y<2026||(y===2026&&mo<11))return 0;if(y>2026)return 99;return n.getDate()}
+
+/* ---------------- the lists (ratings are yours; ties go to the shorter title) ---------------- */
+const WATCH=[
+ {id:'kaiju',t:'Kaiju No. 8',s:'Kaiju',r:9,parts:[['S1',12,24],['S2',11,24]],note:'S1 adapts manga ch. 1–38 and S2 ch. 39–82. The final season has no date yet.'},
+ {id:'dn',t:'Death Note',s:'Death Note',r:9,parts:[['',37,23]],note:'Complete series.'},
+ {id:'fmab',t:'Fullmetal Alchemist: Brotherhood',s:'FMA:B',r:9,parts:[['',64,24]],note:'Assumed Brotherhood; the 2003 series has 51 episodes.'},
+ {id:'dmc',t:'Devil May Cry (2025 series)',s:'DMC',r:8,parts:[['S1',8,27],['S2',8,27]],note:'Two seasons of 8 episodes; a final season is announced.'},
+ {id:'slug',t:'Slugterra',s:'Slugterra',r:8,parts:[['',63,22]],note:'63 episodes, about 23 h in all.'},
+ {id:'ddd',t:'Dandadan',s:'Dandadan',r:7,parts:[['S1',12,24],['S2',12,24]],note:'S3 is due in 2027.'},
+ {id:'spy',t:'SPY x FAMILY (restart)',s:'SPY×FAMILY',r:7,parts:[['S1',25,24],['S2',12,24],['Code: White',[110]],['S3',13,24]],note:'From S1 E1, with the Code: White film before S3.'},
+ {id:'ds',t:'Demon Slayer',s:'Demon Slayer',r:7,parts:[['S1',26,24],['Mugen Train arc',7,24],['Entertainment District',11,25],['Swordsmith Village',11,25],['Hashira Training',8,25],['Infinity Castle Pt 1',[155]]],note:'Through Infinity Castle Part 1; Part 2 is not due before 2027.'},
+ {id:'laund',t:'The Laundromat',s:'Laundromat',r:6,film:1,parts:[['Film',[96]]],note:'A dramatised film about the Panama Papers, so it counts as entertainment.'},
+ {id:'baki',t:'Baki',s:'Baki',r:6,parts:[['Baki (2018)',39,24],['Baki Hanma',39,24],['Baki-Dou',25,25]],note:'Baki (2018), then Baki Hanma, then Baki-Dou (2026).'},
+ {id:'aot',t:'Attack on Titan (Tamil dub)',s:'AoT Tamil',r:0,parts:[['S1',25,24],['S2',12,24],['S3',22,24],['Final Season',16,24],['Final Season Pt 2',12,24],['Final Chapters',[61,85]]],note:'Unrated. A Tamil dub exists for every season.'},
+ {id:'sbr',t:'Steel Ball Run (Tamil dub)',s:'SBR Tamil',r:0,parts:[['1st Stage',[47]],['2nd–3rd Stage',11,24]],note:'Unrated. 12 episodes so far, with Tamil audio.'}
+];
+const FILMS=[
+ {id:'fotr',t:'The Fellowship of the Ring',s:'Fellowship',r:10,m:178,note:'Theatrical cut; the Extended Edition adds about 30 min. Its ending covers the first chapter of The Two Towers.'},
+ {id:'dune2',t:'Dune: Part Two',s:'Dune: Part Two',r:10,m:166,note:'Covers the second half of the novel.'}
+];
+const DOCS=[
+ {id:'ij',t:'Inside Job',s:'Inside Job',r:6,m:109,note:'Documentary on the 2008 crash. Counts as study.'},
+ {id:'gs',t:'Get Smart With Money',s:'Get Smart',r:6,m:81,note:'Documentary on personal finance, about 1 h 20 m. Counts as study.'}
+];
+const TT=['III.1 The Departure of Boromir','III.2 The Riders of Rohan','III.3 The Uruk-hai','III.4 Treebeard','III.5 The White Rider','III.6 The King of the Golden Hall','III.7 Helm’s Deep','III.8 The Road to Isengard','III.9 Flotsam and Jetsam','III.10 The Voice of Saruman','III.11 The Palantír','IV.1 The Taming of Sméagol','IV.2 The Passage of the Marshes','IV.3 The Black Gate Is Closed','IV.4 Of Herbs and Stewed Rabbit','IV.5 The Window on the West','IV.6 The Forbidden Pool','IV.7 Journey to the Cross-roads','IV.8 The Stairs of Cirith Ungol','IV.9 Shelob’s Lair','IV.10 The Choices of Master Samwise'];
+const NOVELS=[
+ {id:'tt',t:'The Two Towers',s:'Two Towers',ch:TT,w:156000,note:'21 chapters; it starts where the film ends.'},
+ {id:'dune',t:'Dune',s:'Dune',w:188000,note:'Book 1 of 6; it covers both films.'},
+ {id:'dune2b',t:'Dune Messiah',s:'Dune Messiah',w:78000,note:'Book 2.'},
+ {id:'dune3',t:'Children of Dune',s:'Children of Dune',w:152000,note:'Book 3.'},
+ {id:'dune4',t:'God Emperor of Dune',s:'God Emperor',w:145000,note:'Book 4.'},
+ {id:'dune5',t:'Heretics of Dune',s:'Heretics',w:165000,note:'Book 5.'},
+ {id:'dune6',t:'Chapterhouse: Dune',s:'Chapterhouse',w:149000,note:'Book 6.'},
+ {id:'rr',t:'Red Rising',s:'Red Rising',w:125000},
+ {id:'girl',t:'The Girl with All the Gifts',s:'Girl w/ Gifts',w:112000},
+ {id:'tzm',t:'The Tokyo Zodiac Murders',s:'Tokyo Zodiac',w:85000},
+ {id:'pir',t:'Piranesi',s:'Piranesi',w:85000},
+ {id:'disp',t:'The Dispossessed',s:'Dispossessed',w:95000}
+];
+const MANGA=[
+ {id:'jjl',t:'The JOJOLands',s:'JOJOLands',n:40,from:1,m:8,len:'about 40 chapters',note:'About 40 chapters so far; a new one most months.'},
+ {id:'dbk',t:'Dragon Ball Kakumei',s:'DB Kakumei',blocks:2,m:45,len:'fan series',note:'Fan-made doujinshi, not official. Length varies; 1.5 h budgeted.'},
+ {id:'k8m',t:'Kaiju No. 8 (manga)',s:'Kaiju manga',n:47,from:83,m:3,len:'ch. 83–129',note:'Picks up where the anime stops; the manga is complete.'}
+];
+const CODE=[
+ ['P1','Python','First steps','Install Python and a code editor. Print a line, keep your name in a variable, read input and greet yourself. Check: what type does input() hand back?'],
+ ['P2','Python','Decisions','Ask how many free hours you have tonight, then use if, elif and else to suggest a film, two episodes or one chapter.'],
+ ['P3','Python','Loops','Count the days from 6 to 31 December with for and range; keep asking a question in a while loop until you type quit. Check: what is the last number range(6, 32) gives?'],
+ ['P4','Python','Functions','Write fmt(minutes) that returns text like "2 h 30 m", then use it on a list of runtimes.'],
+ ['P5','Python','Lists and dictionaries','Store your watch list as dictionaries (title, rating, episodes) and print it sorted by rating.'],
+ ['P6','Python','Files','Save what you watched to a CSV file, read it back and total the hours. Check: why open files with "with"?'],
+ ['P7','Python','Errors and libraries','Catch bad input with try and except; use datetime for the days left in December and random to pick tonight’s episode.'],
+ ['P8','Python','Mini project','A small command-line tracker for this holiday: add, list, tick and save. It uses everything so far.'],
+ ['R1','Rust','Hello, Rust','Install Rust with rustup, make a project with cargo new, run it, then make it print the days left in December (Rust Book ch. 1).'],
+ ['R2','Rust','Variables and functions','let, mut, types and functions (Rust Book ch. 3); rewrite your Python fmt(minutes) in Rust. Check: why are Rust variables fixed unless you write mut?'],
+ ['R3','Rust','Reading Hyper Viewer','Open its src/main.rs beside the Rust Book’s chapter on ownership; write a comment above each block saying what it does, and list the words you don’t know yet.'],
+ ['R4','Rust','Rebuild a small piece','Hyper Viewer\u2019s first job, in miniature: take an .html file path from the command line, check the file exists and ends in .html, read it and print its <title>.']
+];
+const ASTRO=[
+ ['A1','Set up astro-notes/','Folders for fundamentals, observing and processing, a note template and 00-index.md.',30],
+ ['A2','celestial-sphere.md','RA/Dec against alt-az, the meridian and why the sky turns. Polaris sits at an altitude equal to your latitude.'],
+ ['A3','magnitudes.md','Apparent and absolute magnitude; 5 magnitudes is a factor of 100 in brightness; surface brightness of nebulae.'],
+ ['A5','optics.md','Aperture, focal length, f-ratio and field of view. Image scale in ″/px = 206.265 × pixel size (µm) ÷ focal length (mm).'],
+ ['A6','sensors-and-noise.md','Photons to electrons: gain, read noise, dark current and shot noise, and why SNR grows with the square root of total exposure.'],
+ ['A7','calibration-frames.md','Lights, darks, flats and biases or dark-flats: what each one removes.'],
+ ['A8','siril-workflow.md','Your earlier processing attempt, step by step: the settings you used and what you would change.'],
+ ['A9','post-processing.md','Background extraction, photometric colour calibration, stretching and noise reduction.'],
+ ['A10','winter-targets.md','M42, M45, M31, the Rosette and the Horsehead: where they sit on December evenings from India and what each needs.'],
+ ['A11','moon-and-planning.md','Lunar phases (full moon 24 Dec), twilight and the Bortle scale: planning a night around them.'],
+ ['A12','month-review.md','Link every note from 00-index.md and list open questions.']
+];
+const GEMU=['A4','meteor-showers.md','Radiants, ZHR and parent bodies (the Geminids come from asteroid 3200 Phaethon). Plan tonight’s watch.'];
+const OBSU=['OBS','Geminids watch','A dark spot, 20 min for your eyes to adjust, meteors counted in 15-min blocks into tonight’s note. Best after midnight.',45];
+const CF=[
+ ['CF1','Recap','Reread where the story stands; write a one-page synopsis and a list of loose threads.'],
+ ['CF2','Outline','Outline the next arc in 5 to 8 beats and pick its central Stand battle.'],
+ ['CF3','Stand sheets','Abilities, limits and A–E stat grades for this arc’s Stand users.'],
+ ['CF4','Draft I','Draft the next chapter, part 1 (about 1,200 words).'],
+ ['CF5','Draft II','Draft part 2 and end it on a hook.'],
+ ['CF6','Battle logic','Every turn of the fight should follow from a rule set up earlier; fix the ones that do not.'],
+ ['CF7','Revise and post','Revise, post the chapter and note ideas for the next one.']
+];
+const EVENTS={
+ 6:[{t:'Day 1'}],
+ 7:[{t:'Survey',at:690,s:'Set an alarm for 10:30.'},{t:'Night travel',at:1260,s:'Download the bonus read below before you leave.'}],
+ 13:[{t:'Geminids',s:'Geminids peak tonight (13→14 Dec). The crescent moon sets early, and the best hours are after midnight.'}],
+ 21:[{t:'Ursids',s:'Ursids peak tonight; a bright moon will hide most of them.'}],
+ 24:[{t:'Full moon',s:'Full moon: a poor night for faint targets.'}],
+ 25:[{t:'Christmas'}],
+ 31:[{t:'Last day',s:'Last day of the plan. New Year’s Eve.'}]
+};
+const NOTES={
+ 6:['Start the film by 15:00 so Monday’s 11:30 survey stays easy. The film ends where The Two Towers begins, so tonight’s chapter follows straight on.'],
+ 7:['Short pieces only. Download something to read on the journey before you leave.']
+};
+
+/* ---------------- units ---------------- */
+const U={},IT={},L={watch:[],film:[],doc:[],dnote:[],read:[],manga:[],write:[],code:[],astro:[],gem:[],obs:[]};
+const ENT=new Set(['watch','film','read','manga','write']);
+function add(lane,it,u){u.lane=lane;u.item=it.id;U[u.id]=u;L[lane].push(u);(it.units||(it.units=[])).push(u)}
+WATCH.forEach(it=>{IT[it.id]=it;it.kind='series';let k=0;it.parts.forEach(([p,n,m])=>{const named=Array.isArray(n),arr=named?n:Array(n).fill(m);arr.forEach((mins,j)=>add('watch',it,{id:it.id+'.'+k++,mins,part:p,ep:j+1,named,multi:arr.length>1}))})});
+FILMS.forEach(it=>{IT[it.id]=it;it.kind='film';add('film',it,{id:it.id,mins:it.m})});
+DOCS.forEach(it=>{IT[it.id]=it;it.kind='doc';add('doc',it,{id:it.id,mins:it.m});const nt={id:it.id+'-notes',t:it.t+': three takeaways',d:'Three takeaways into finance-notes.md.',kind:'session',cs:'Notes'};IT[nt.id]=nt;add('dnote',nt,{id:it.id+'.n',mins:10})});
+NOVELS.forEach(it=>{IT[it.id]=it;if(it.ch){it.kind='tt';it.ch.forEach((c,j)=>add('read',it,{id:it.id+'.'+j,words:it.w/it.ch.length,mins:30,ch:c}))}else{it.kind='pct';for(let j=0;j<20;j++)add('read',it,{id:it.id+'.'+j,words:it.w/20,mins:30,p0:j*5,p1:j*5+5})}});
+MANGA.forEach(it=>{IT[it.id]=it;if(it.blocks){it.kind='blocks';for(let j=0;j<it.blocks;j++)add('manga',it,{id:it.id+'.'+j,mins:it.m,ep:j+1})}else{it.kind='ch';for(let j=0;j<it.n;j++)add('manga',it,{id:it.id+'.'+j,mins:it.m,ch:it.from+j})}});
+function sess(lane,rows,mk){rows.forEach(r=>{const it=mk(r);it.kind='session';IT[it.id]=it;add(lane,it,{id:it.id,mins:(typeof r[r.length-1]==='number'?r[r.length-1]:60)})})}
+sess('code',CODE,([id,lang,ti,d])=>({id,t:lang+' '+id.slice(1)+' · '+ti,d,cs:lang}));
+sess('astro',ASTRO,([id,c,d])=>({id,t:c,d,cs:'Astro notes'}));
+sess('gem',[GEMU],([id,c,d])=>({id,t:c,d,cs:'Astro notes'}));
+sess('obs',[OBSU],([id,c,d])=>({id,t:c,d,cs:'Geminids'}));
+sess('write',CF,([id,c,d])=>({id,t:'Chrono Fate · '+c,d,cs:'Chrono Fate'}));
+const sum=us=>us.reduce((s,u)=>s+u.mins,0);
+function split(us){let e=0,s=0;us.forEach(u=>{if(ENT.has(u.lane))e+=u.mins;else s+=u.mins});return[e,s]}
+let paceNow=0;function applyPace(w){if(w===paceNow)return;paceNow=w;L.read.forEach(u=>{u.mins=u.words/w})}
+
+/* ---------------- planner: the past is a log, today onward is a forecast ---------------- */
+function plan(done,off,park,RD){
+ const T=Math.min(LAST,Math.max(FIRST,RD)),dd=id=>{const v=done[id];return v?+v.slice(8,10):0};
+ const P={RD,T,days:[],left:[]};
+ for(let d=FIRST;d<=LAST;d++)P.days[d]={d,k:K(d),w:dow(d),off:off[K(d)]||'',type:d===LIGHT?'light':'std',blocks:[],log:[]};
+ for(const id in done){const u=U[id],x=dd(id);if(u&&x>=FIRST&&x<T)P.days[x].log.push(u)}
+ const Q={};for(const ln in L)Q[ln]=L[ln].filter(u=>{const x=dd(u.id);if(!x&&park[u.item])return false;return !x||x>=T});
+ if(T>GEM){Q.astro=Q.gem.concat(Q.astro);Q.gem=[];Q.obs=[]}
+ const placed=new Set(),isTo=u=>dd(u.id)>=T,free=ln=>Q[ln].filter(u=>!placed.has(u.id));
+ function take(ln,cap,o){o=o||{};if(cap<=0)return[];const out=[],tol=Math.max(8,cap*.1);let used=0;
+  for(const u of Q[ln]){if(placed.has(u.id))continue;
+   if(!out.length&&u.mins>cap+tol){if(!o.strict)out.push(u);break}
+   if(used+u.mins<=cap+tol){out.push(u);used+=u.mins}else break}
+  if(!o.peek)out.forEach(u=>placed.add(u.id));return out}
+ const B=(slot,units,x)=>Object.assign({slot,units},x||{});
+ for(let d=T;d<=LAST;d++){const D=P.days[d];if(D.off)continue;const bl=[];let eLane='',eb=null;
+  if(d===LIGHT)bl.push(B('watch',take('watch',72,{strict:true})));
+  else if(MOVIE.includes(d)&&free('film').length){D.type='movie';const f=free('film')[0];placed.add(f.id);bl.push(B('film',[f]))}
+  else bl.push(B('watch',take('watch',120)));
+  if(D.type==='movie')bl.push(B('read',take('read',30)));
+  else if(D.type==='std'){if((D.w===1||D.w===4)&&free('write').length)bl.push(B('write',take('write',60)));else bl.push(B('read',take('read',60)))}
+  if(D.type==='light')bl.push(B('edu',take('astro',30,{strict:true})));
+  else if(DOCDAY.includes(d)&&free('doc').length){const x=free('doc')[0];placed.add(x.id);bl.push(B('doc',[x]));const n=U[x.id+'.n'];if(Q.dnote.includes(n)&&!placed.has(n.id)){placed.add(n.id);eb=B('edu',[n],{bonus:true})}}
+  else if(d===GEM&&free('gem').length){bl.push(B('edu',take('gem',60)));eLane='gem'}
+  else{const p=d%2?'astro':'code',o=d%2?'code':'astro';let e=take(p,60);eLane=p;if(!e.length){e=take(o,60);eLane=e.length?o:''}bl.push(B('edu',e))}
+  if(D.type==='std')bl.push(B('watch',take('watch',60,{peek:true}),{bonus:true,ahead:true}));
+  const mg=take('manga',60);
+  if(mg.length)bl.push(B('read',mg,{bonus:true,manga:true}));
+  else if(D.type!=='light')bl.push(B('read',take('read',60,{peek:true}),{bonus:true,ahead:true}));
+  if(eLane==='gem')bl.push(B('edu',take('obs',45),{bonus:true,obs:true}));
+  else if(eb)bl.push(eb);
+  else if(eLane==='code'||eLane==='astro')bl.push(B('edu',take(eLane==='code'?'astro':'code',60,{peek:true}),{bonus:true,ahead:true}));
+  D.blocks=bl.filter(b=>b.units.length);
+  if(d===T){D.blocks.forEach(b=>{if(b.ahead)b.units.forEach(u=>{if(isTo(u))placed.add(u.id)})});
+   const ex=[];for(const ln in Q)for(const u of Q[ln])if(!placed.has(u.id)&&isTo(u)){ex.push(u);placed.add(u.id)}
+   if(ex.length)D.blocks.push(B('extra',ex,{bonus:true}))}
+ }
+ for(const ln in Q)for(const u of Q[ln])if(!placed.has(u.id)&&!done[u.id])P.left.push(u);
+ return P}
+function dayMins(D){let ce=0,cs=0,be=0,bs=0;D.blocks.forEach(b=>{const[e,s]=split(b.units);if(b.bonus){be+=e;bs+=s}else{ce+=e;cs+=s}});return{ce,cs,be,bs}}
+function stat(D,P){if(D.off)return D.off;const d=D.d;if(d>P.RD)return'sched';
+ const us=d<P.T?D.log:D.blocks.flatMap(b=>b.units).filter(u=>S.done[u.id]);
+ const[e,s]=split(us),mE=d===LIGHT?72:170,mS=d===LIGHT?30:60;
+ if(e>=mE&&s>=mS)return'ok';if(e+s>0)return'part';return d<P.RD?'exp':'open'}
+function typeOf(D,P){if(D.off==='hangout')return['Hangout','hang'];if(D.off)return['Day off','offd'];
+ let t=D.type;if(D.d<P.T)t=D.log.some(u=>u.lane==='film')?'movie':D.d===LIGHT?'light':'std';
+ return t==='light'?['Light day','light']:t==='movie'?['Film night','film']:['Regular day','reg']}
+
+/* ---------------- labels ---------------- */
+function groups(us){const g=[];us.forEach(u=>{const l=g[g.length-1];if(l&&l.item===u.item)l.us.push(u);else g.push({item:u.item,us:[u]})});return g}
+function epLabel(us){const gs=[];us.forEach(u=>{const l=gs[gs.length-1];if(l&&l.p===u.part)l.us.push(u);else gs.push({p:u.part,us:[u]})});
+ return gs.map(g=>{const a=g.us[0],z=g.us[g.us.length-1],r=a.ep+(z!==a?'–'+z.ep:'');return a.named?(a.multi?g.p+' '+r:g.p):(g.p?g.p+' ':'')+'E'+r}).join(' · ')}
+function subLabel(it,us){const a=us[0],z=us[us.length-1];switch(it.kind){
+ case'series':return epLabel(us);
+ case'film':case'doc':return dur(a.mins)+' · '+it.note;
+ case'tt':{const an=a.ch.split(' ')[0],zn=z.ch.split(' ')[0],at=a.ch.slice(an.length+1),zt=z.ch.slice(zn.length+1);return a===z?'Book '+an.replace('.',' ch. ')+' · '+at:an+' → '+zn+' · '+at+' → '+zt}
+ case'pct':return a.p0+'% → '+z.p1+'%';
+ case'ch':return a===z?'ch. '+a.ch:'ch. '+a.ch+'–'+z.ch;
+ case'blocks':return 'part '+a.ep+(z!==a?'–'+z.ep:'')+' of '+it.blocks+' · '+it.note;
+ default:return it.d||''}}
+function resume(it,u){switch(it.kind){case'series':return u.named?(u.multi?u.part+' '+u.ep:u.part):(u.part?u.part+' ':'')+'E'+u.ep;case'tt':return u.ch;case'pct':return u.p0+'%';case'ch':return 'ch. '+u.ch;case'blocks':return 'part '+u.ep;default:return''}}
+const pipLbl=u=>u.ch!=null?(typeof u.ch==='string'?u.ch.split(' ')[0]:u.ch):u.p1!=null?u.p1+'%':u.ep||'·';
+const PARKABLE=new Set(['series','film','doc','tt','pct','ch','blocks']);
+const LANE={watch:'Watch',film:'Film night',read:'Read',write:'Write',edu:'Study',doc:'Documentary',extra:'Logged extra'};
+
+/* ---------------- state ---------------- */
+const LSK='hol1226-state-v1',DRX=/^2026-12-(0[6-9]|[12]\d|3[01])$/;
+function norm(x){const o={v:2,done:{},off:{},wake:{},park:{},wpm:600,pal:'plum',ts:0};if(!x||typeof x!=='object')return o;
+ if(x.done&&typeof x.done==='object')for(const id in x.done){const v=x.done[id];if(U[id]&&typeof v==='string'&&DRX.test(v))o.done[id]=v}
+ if(x.off&&typeof x.off==='object')for(const k in x.off){const v=x.off[k];if(DRX.test(k)&&(v==='hangout'||v==='off'))o.off[k]=v}
+ if(x.wake&&typeof x.wake==='object')for(const k in x.wake){const v=+x.wake[k];if(DRX.test(k)&&v>=9&&v<=13)o.wake[k]=v}
+ if(x.park&&typeof x.park==='object')for(const k in x.park)if(IT[k]&&x.park[k])o.park[k]=1;
+ if(WPMS.includes(+x.wpm))o.wpm=+x.wpm;
+ if(PALS.includes(x.pal))o.pal=x.pal;
+ if(typeof x.ts==='number')o.ts=x.ts;return o}
+let S=norm((()=>{try{return JSON.parse(localStorage.getItem(LSK)||'null')}catch(e){return null}})());
+const save=()=>{try{localStorage.setItem(LSK,JSON.stringify(S))}catch(e){}};
+let P=null,SEL=0,mode='local';
+const SYNC={local:'Saved in this browser.',saving:'Saving…',synced:'Saved to your account · follows you across devices.',slow:'Can’t reach your account yet · changes are kept in this browser.',ro:'View-only copy · changes stay in this browser.',
+ file:'Opened as a file · saved in this browser only. Open the online copy to sync your devices.',fbload:'Loading sync… · saved in this browser.',fberr:'Couldn’t load sync · saved in this browser for now.',
+ out:'Saved in this browser only · sign in with Google at the top of the page to sync your phone and laptop.',fbconn:'Connecting… · saved in this browser.',fbsynced:'Synced · your phone and laptop stay in step.',
+ fbslow:'Offline · changes are kept here and sync when you’re back online.',denied:'Firebase refused access · check the database rules. Saved in this browser for now.',nodb:'No database found · create the Firestore database in Firebase. Saved in this browser for now.'};
+const SHORT={saving:['Saving…',''],fbsynced:['Synced',''],fbconn:['Connecting…','warn'],fbslow:['Offline','warn'],denied:['Blocked by rules','bad'],nodb:['No database yet','bad'],fberr:['Sync error','bad'],local:['Not syncing','warn']};
+
+/* ---------------- render ---------------- */
+const ln=(c,g,t)=>'<span class="ln '+c+'"><i>'+g+'</i>'+t+'</span>';
+const nwj=s=>s.split(' · ').map(x=>'<span class="nw">'+esc(x)+'</span>').join(' · ');
+function cellLines(D){let h='';const has={w:0,r:0,e:0};
+ D.blocks.filter(b=>!b.bonus).forEach(b=>{const g=groups(b.units),it=IT[g[0].item];
+  if(b.slot==='film'){h+=ln('w','★',esc(it.s).replace(/ (\S+ \S+)$/,' <span class="nw">$1</span>'));has.w=1}
+  else if(b.slot==='watch'){h+=ln('w','▶',esc(it.s)+' '+nwj(epLabel(g[0].us))+(g.length>1?' +':''));has.w=1}
+  else if(b.slot==='read'){h+=ln('r','■',esc(it.s));has.r=1}
+  else if(b.slot==='write'){h+=ln('r','✎','Chrono Fate');has.r=1}
+  else{h+=ln('e','◆',esc(b.slot==='doc'?'Doc: '+it.s:it.cs||it.s||it.t));has.e=1}});
+ return[h,has]}
+function renderCal(P){
+ let h=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].map(w=>'<span class="wd">'+w+'</span>').join('');
+ h+='<span class="day out" aria-hidden="true"></span>';
+ for(let d=1;d<FIRST;d++)h+='<span class="day pre" aria-hidden="true"><span class="top"><span class="dn">'+d+'</span>'+(d===P.RD?'<span class="now">Today</span>':'')+'</span></span>';
+ for(let d=FIRST;d<=LAST;d++){const D=P.days[d],st=stat(D,P),[tn,tc]=typeOf(D,P),ev=(EVENTS[d]||[])[0];let body='',has={w:0,r:0,e:0},aria=WDN[D.w]+' '+d+' December, '+tn;
+  if(D.off==='hangout'){body='<span class="blk">HANGOUT</span>'}
+  else if(D.off){body='<span class="blk">DAY OFF</span>'}
+  else if(d<P.T){const[e,s]=split(D.log);if(D.log.length){body=ln('w','▶',esc(dur(e)+' logged'))+ln('e','◆',esc(dur(s)+' study'));has={w:e>0,r:0,e:s>0}}else body='<span class="xp">Nothing ticked</span>'}
+  else{[body,has]=cellLines(D);aria+=', '+D.blocks.filter(b=>!b.bonus).map(b=>IT[b.units[0].item].t).join(', ')}
+  const stp=st==='ok'?'<span class="stp">Done</span>':st==='part'?'<span class="stp part">Partial</span>':st==='exp'?'<span class="stp miss">Missed</span>':'';
+  h+='<button type="button" class="day c-'+tc+(stp&&d!==P.RD?' stamped':'')+(d===P.RD?' isnow':'')+'" data-d="'+d+'" aria-pressed="'+(d===SEL)+'" aria-label="'+esc(aria)+'"><span class="top"><span class="dn">'+d+'</span>'+(d===P.RD?'<span class="now">Today</span>':'')+(tc!=='reg'&&!D.off?'<span class="cls">'+(tc==='film'?'Film':'Light')+'</span>':'')+'</span>'+body+(ev?'<span class="ev">✦ '+esc(ev.t+(ev.at!=null?' '+hm(ev.at):''))+'</span>':'')+'<span class="ticks"><b class="'+(has.w?'w':'')+'"></b><b class="'+(has.r?'r':'')+'"></b><b class="'+(has.e?'e':'')+'"></b></span>'+stp+'</button>'}
+ h+='<span class="day out" aria-hidden="true"></span>'.repeat(3);
+ $('#grid').innerHTML=h}
+function slotTimes(D,W){if(D.type==='light')return{watch:840,edu:990};
+ if(D.type==='movie')return D.d===6?{edu:W+60,film:W+300,read:W+660}:{edu:W+60,read:W+300,film:Math.max(1170,W+540)};
+ return{edu:W+60,doc:W+60,read:W+300,write:W+300,watch:Math.max(1200,W+570)}}
+function entries(D){const W=(S.wake[D.k]||10)*60,tm=slotTimes(D,W),end={},E=[];
+ D.blocks.forEach(b=>{if(b.bonus)return;const t=tm[b.slot]??W+60,m=sum(b.units);end[b.slot]=t+m;E.push({t,b,m})});
+ D.blocks.forEach(b=>{if(!b.bonus)return;const m=sum(b.units);let t=null;
+  if(b.slot==='extra')t=null;else if(b.obs)t=1410;else if(D.type==='light'&&b.slot==='read')t=1290;
+  else if(b.slot==='read')t=end.read??end.write??end.film??W+360;
+  else if(b.slot==='watch')t=end.watch??end.film??1260;
+  else t=end.edu??end.doc??W+120;
+  E.push({t,b,m})});
+ (EVENTS[D.d]||[]).forEach(ev=>{if(ev.at!=null)E.push({t:ev.at,ev})});
+ return E.sort((x,y)=>(x.t??1e4)-(y.t??1e4))}
+function entryHTML(x){
+ if(x.ev)return '<li class="ev"><span class="tm">'+hm(x.t)+'</span><span><span class="ln1"><span class="lane">Event</span></span><span class="what">'+esc(x.ev.t)+'</span>'+(x.ev.s?'<span class="sub">'+esc(x.ev.s)+'</span>':'')+'</span><span></span></li>';
+ const b=x.b,ids=b.units.map(u=>u.id),n=ids.filter(i=>S.done[i]).length,st=n===0?'false':n===ids.length?'true':'mixed',lane=LANE[b.slot]||'Study';
+ const head=x.log?'Logged · '+lane:b.slot==='extra'?lane:b.bonus?'Bonus · '+lane:lane;
+ const canPark=!x.log&&b.slot!=='extra';
+ const body=groups(b.units).map(g=>{const it=IT[g.item],sub=subLabel(it,g.us);
+  const pips=g.us.length>1&&g.us.length<=24?'<span class="pips">'+g.us.map(u=>'<button type="button" class="pip" data-p="'+u.id+'" aria-pressed="'+!!S.done[u.id]+'" aria-label="'+esc(it.t+' '+pipLbl(u))+'">'+esc(pipLbl(u))+'</button>').join('')+'</span>':'';
+  return '<span class="what">'+esc(it.t)+'</span>'+(sub?'<span class="sub">'+esc(sub)+'</span>':'')+pips+(canPark&&PARKABLE.has(it.kind)?'<button type="button" class="later" data-park="'+g.item+'" aria-label="'+esc('Move '+it.t+' to For later')+'">Later</button>':'')}).join('');
+ const t=x.t==null?'<span class="tm">—</span>':'<span class="tm">'+hm(x.t)+(x.t>=1440?'<small>after midnight</small>':'')+'</span>';
+ return '<li class="'+(b.bonus?'bonus':'')+(st==='true'?' done':'')+'">'+t+'<span><span class="ln1"><span class="lane">'+head+'</span><span class="dur">'+dur(x.m)+'</span>'+(b.ahead?'<span class="dur">· gets ahead</span>':'')+'</span>'+body+'</span><button type="button" class="chk" role="checkbox" aria-checked="'+st+'" data-u="'+ids.join(',')+'" aria-label="'+esc('Done: '+head)+'"><i></i></button></li>'}
+const STAT={ok:['Done','ok'],part:['Partly done','part'],exp:['Missed · nothing ticked','no'],open:['Not started','no'],sched:['Planned','sched'],hangout:['Hangout','off'],off:['Day off','off']};
+function renderDos(P){const D=P.days[SEL],[tn]=typeOf(D,P),st=stat(D,P),past=D.d<P.T;
+ let h='<div class="dos-hd"><span class="code">DAY '+pad(D.d-5)+' OF 26</span><span class="tag">'+tn+'</span><h3>'+WDN[D.w]+' '+D.d+' December</h3></div>';
+ h+='<div class="dos-meta"><span>Status: <b class="stat '+STAT[st][1]+'">'+STAT[st][0]+'</b></span>';
+ if(!past&&!D.off&&D.type!=='light')h+='<span class="wake">Woke at <span class="seg" role="group" aria-label="Wake-up hour">'+[9,10,11,12,13].map(w=>'<button type="button" data-w="'+w+'" aria-pressed="'+((S.wake[D.k]||10)===w)+'">'+w+'</button>').join('')+'</span></span>';
+ h+='</div>';
+ const notes=(EVENTS[D.d]||[]).filter(e=>e.at==null&&e.s).map(e=>e.s).concat(!past&&!D.off?NOTES[D.d]||[]:[]);
+ notes.forEach(t=>h+='<p class="note">'+esc(t)+'</p>');
+ if(D.off)h+='<p class="log-empty"><span class="blk">'+(D.off==='hangout'?'HANGOUT':'DAY OFF')+'</span>'+(D.off==='hangout'?'Cleared for the hangout.':'Marked as a day off.')+' Every block from here moved back one slot.</p>';
+ else if(past){if(!D.log.length)h+='<p class="log-empty">Nothing was ticked on this day, so its blocks moved to the days ahead.</p>';
+  else{const by={};D.log.forEach(u=>{const k=u.lane==='film'?'film':u.lane==='manga'?'read':ENT.has(u.lane)?u.lane:'edu';(by[k]||(by[k]=[])).push(u)});
+   h+='<ol class="tl">'+Object.keys(by).map(k=>entryHTML({t:null,log:true,b:{slot:k,units:by[k]},m:sum(by[k])})).join('')+'</ol>'}}
+ else h+='<ol class="tl">'+entries(D).map(entryHTML).join('')+'</ol>';
+ let ce=0,cs=0,be=0,bs=0;if(past)[ce,cs]=split(D.log);else if(!D.off)({ce,cs,be,bs}=dayMins(D));
+ const lim=(a,b)=>past||D.off?'':' <small>up to '+dur(a+b)+'</small>';
+ h+='<div class="tot"><div><span>'+(past?'Entertainment logged':'Entertainment')+'</span><b>'+dur(ce)+'</b>'+lim(ce,be)+'</div><div><span>'+(past?'Study logged':'Study')+'</span><b>'+dur(cs)+'</b>'+lim(cs,bs)+'</div></div>';
+ h+='<div class="acts"><button type="button" class="btn ghost" data-nav="-1"'+(D.d===FIRST?' disabled':'')+'>◀ Prev</button><button type="button" class="btn ghost" data-nav="1"'+(D.d===LAST?' disabled':'')+'>Next ▶</button><button type="button" class="btn" id="b-hang" aria-pressed="'+(D.off==='hangout')+'">'+(D.off==='hangout'?'Cancel hangout':'Hangout')+'</button><button type="button" class="btn" id="b-off" aria-pressed="'+(D.off==='off')+'">'+(D.off==='off'?'Restore day':'Day off')+'</button></div>';
+ h+='<p class="sync" id="sync">'+SYNC[mode]+'</p>';
+ $('#dos').innerHTML=h}
+function coverage(P){const C={};const hit=(u,d,bon)=>{const c=C[u.item]||(C[u.item]={f:99,l:0,n:0,b:0});c.f=Math.min(c.f,d);c.l=Math.max(c.l,d);if(bon)c.b++;else c.n++};
+ for(let d=FIRST;d<=LAST;d++){const D=P.days[d];D.log.forEach(u=>hit(u,d));D.blocks.forEach(b=>{if(!b.ahead)b.units.forEach(u=>hit(u,d,b.manga))})}
+ return C}
+function covText(it,C){if(S.park[it.id])return['park','Parked · see For later'];const c=C[it.id],tot=it.units.length;
+ if(!c)return['none',it.r===0?'Unrated · back of the queue':'Not reached by 31 Dec'];
+ const got=c.n+c.b,rng=c.f===c.l?c.f+' Dec':c.f+'–'+c.l+' Dec',pre=c.b&&!c.n?'Bonus · ':'';
+ return got>=tot?['full',pre+rng+' · complete']:['part',pre+rng+' · '+(it.kind==='pct'?'to '+Math.round(got/tot*100)+'%':got+' of '+tot)]}
+const td=(l,v,c)=>'<td data-l="'+l+'"'+(c?' class="'+c+'"':'')+'>'+v+'</td>';
+const tcell=it=>td('Title','<span class="t">'+esc(it.t)+'</span>'+(it.note?'<span class="nt">'+esc(it.note)+'</span>':''),'first');
+function renderReg(P,B0){const C=coverage(P);
+ const pcell=it=>{const[k,txt]=covText(it,C);return td('In this plan','<span class="plan '+k+'">'+esc(txt)+'</span>')};
+ const W=[...FILMS,...WATCH.filter(i=>i.r),...DOCS,...WATCH.filter(i=>!i.r)];
+ $('#reg-watch').innerHTML='<table class="stack"><thead><tr><th>Title</th><th class="n">Rating</th><th class="n">Length</th><th class="n">Time</th><th>In this plan</th></tr></thead><tbody>'+W.map(it=>'<tr>'+tcell(it)+td('Rating',it.r?it.r+'/10':'—','n')+td('Length',it.kind==='film'||it.film?'Film':it.kind==='doc'?'Documentary':it.units.length+' eps','n')+td('Time',hrs(sum(it.units)),'n')+pcell(it)+'</tr>').join('')+'</tbody></table>';
+ const R=[...NOVELS.slice(0,7),...MANGA,...NOVELS.slice(7)];
+ $('#reg-read').innerHTML='<table class="stack"><thead><tr><th>Title</th><th class="n">Length</th><th class="n">Time at '+S.wpm+' wpm</th><th>In this plan</th></tr></thead><tbody>'+R.map(it=>'<tr>'+tcell(it)+td('Length',esc(it.w?'≈ '+Math.round(it.w/1000)+'k words':it.len),'n')+td('Time',hrs(sum(it.units)),'n')+pcell(it)+'</tr>').join('')+'</tbody></table>';
+ const TR=[['Coding · Python, then Rust',['code'],'Even dates. Eight Python sessions from zero, then four Rust sessions that rebuild small pieces of Hyper Viewer.'],['Astronomy and astrophotography notes',['astro','gem'],'Odd dates, one Markdown file per session; the Geminids note is pinned to 13 Dec.'],['Documentaries',['doc'],'Sundays 20 and 27 Dec.'],['Chrono Fate',['write'],'Mondays and Thursdays, in place of the reading hour.']];
+ $('#reg-learn').innerHTML='<table class="stack"><thead><tr><th>Track</th><th class="n">Sessions</th><th class="n">Time</th><th>In this plan</th></tr></thead><tbody>'+TR.map(([t,lanes,nt])=>{const us=lanes.flatMap(l=>L[l]);let f=99,l=0,n=0;us.forEach(u=>{const c=C[u.item];if(c){n+=c.n;f=Math.min(f,c.f);l=Math.max(l,c.l)}});
+  const txt=n?(f===l?f+' Dec':f+'–'+l+' Dec')+' · '+(n>=us.length?'all '+us.length:n+' of '+us.length):'Not reached by 31 Dec';
+  return '<tr>'+td('Track','<span class="t">'+esc(t)+'</span><span class="nt">'+esc(nt)+'</span>','first')+td('Sessions',us.length,'n')+td('Time',hrs(sum(us)),'n')+td('In this plan','<span class="plan '+(n>=us.length?'full':n?'part':'none')+'">'+esc(txt)+'</span>')+'</tr>'}).join('')+'</tbody></table>';
+ let cw=0,cr=0;for(let d=FIRST;d<=LAST;d++)B0.days[d].blocks.forEach(b=>{if(b.bonus)return;if(b.slot==='watch'||b.slot==='film')cw+=sum(b.units);if(b.slot==='read')cr+=sum(b.units)});
+ $('#d-wl').textContent=Math.round(sum([...L.watch,...L.film,...L.doc])/60);$('#d-rl').textContent=Math.round(sum([...L.read,...L.manga])/60);
+ $('#d-cw').textContent=Math.round(cw/60);$('#d-cr').textContent=Math.round(cr/60)}
+function renderLater(P){
+ const ORDER=[...FILMS,...WATCH,...DOCS,...NOVELS,...MANGA].map(i=>i.id).concat(L.code.map(u=>u.item),L.gem.map(u=>u.item),L.astro.map(u=>u.item),L.write.map(u=>u.item));
+ const left={};P.left.forEach(u=>{if(u.lane==='obs'||u.lane==='dnote')return;(left[u.item]||(left[u.item]=[])).push(u)});
+ Object.keys(S.park).forEach(id=>{if(IT[id])left[id]=IT[id].units.filter(u=>!S.done[u.id])});
+ const rows=ORDER.filter(id=>left[id]&&left[id].length).map(id=>{const it=IT[id],us=left[id],started=it.units.some(u=>S.done[u.id]||!us.includes(u)),pk=!!S.park[id];
+  const from=it.kind==='session'?'Not reached':it.kind==='film'||it.kind==='doc'?'Not started':started?'From '+resume(it,us[0]):'Not started';
+  return '<tr>'+td('Item','<span class="t">'+esc(it.t)+'</span>','first')+td('Pick up',esc(from))+td('Time left',hrs(sum(us)),'n')+td('Why',pk?'<span class="plan park">Parked</span> <button type="button" class="btn ghost" data-unpark="'+id+'" aria-label="'+esc('Bring '+it.t+' back into the plan')+'">Bring back</button>':'<span class="plan none">Doesn\u2019t fit in December</span>')+'</tr>'});
+ $('#later-tbl').innerHTML=rows.length?'<table class="stack"><thead><tr><th>Item</th><th>Pick up</th><th class="n">Time left</th><th>Why</th></tr></thead><tbody>'+rows.join('')+'</tbody></table>':'<p class="memo">Nothing left over: everything fits in December.</p>';
+ const miss=[];for(let d=FIRST;d<=LAST;d++)if(stat(P.days[d],P)==='exp')miss.push(d);
+ $('#missed').textContent=miss.length?'Days with nothing ticked: '+miss.map(d=>d+' Dec').join(', ')+'.':''}
+function renderTop(P,B0){let ok=0,e=0,s=0;for(let d=FIRST;d<=LAST;d++)if(stat(P.days[d],P)==='ok')ok++;
+ for(const id in S.done){const u=U[id];if(!u)continue;if(ENT.has(u.lane))e+=u.mins;else s+=u.mins}
+ let pe=0,ps=0;for(let d=FIRST;d<=LAST;d++){const m=dayMins(B0.days[d]);pe+=m.ce;ps+=m.cs}
+ const RD=P.RD;$('#rate').textContent=ok+' / 26';
+ $('#cstat').textContent=RD<FIRST?'Starts '+(RD===5?'tomorrow':'on 6 December'):RD>LAST?'Finished · '+ok+' of 26 days done':'Day '+(RD-5)+' of 26';
+ $('#statusline').textContent=RD<FIRST?'STARTS '+(RD===5?'TOMORROW':'6 DEC')+' · 26 DAYS · 3–5 H WATCH AND READ · 1–2 H STUDY':RD>LAST?'DECEMBER IS DONE · SEE FOR LATER':'DAY '+(RD-5)+' OF 26 · '+(LAST-RD+1)+' DAYS LEFT';
+ $('#pace-txt').textContent=S.wpm+' words a minute, about '+Math.round(S.wpm/5)+' pages an hour';
+ $('#m-days').style.width=ok/26*100+'%';$('#m-days-v').textContent=ok+' / 26';
+ $('#m-ent').style.width=Math.min(100,e/(pe||1)*100)+'%';$('#m-ent-v').textContent=dur(e);$('#m-ent-s').textContent='of about '+Math.round(pe/60)+' h planned at the minimum';
+ $('#m-edu').style.width=Math.min(100,s/(ps||1)*100)+'%';$('#m-edu-v').textContent=dur(s);$('#m-edu-s').textContent='of about '+Math.round(ps/60)+' h planned at the minimum';
+ document.querySelectorAll('button[data-pal]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.pal===S.pal));
+ document.querySelectorAll('button[data-wpm]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.wpm===S.wpm))}
+function render(){applyPace(S.wpm);document.documentElement.dataset.pal=S.pal;P=plan(S.done,S.off,S.park,realDay());if(!SEL)SEL=P.T;const B0=plan({},S.off,S.park,0);renderCal(P);renderDos(P);renderReg(P,B0);renderLater(P);renderTop(P,B0)}
+
+/* ---------------- actions ---------------- */
+let tt=0;function toast(m){const t=$('#toast');t.textContent=m;t.hidden=false;clearTimeout(tt);tt=setTimeout(()=>{t.hidden=true},3400)}
+function toggle(ids){const T=P.T,all=ids.every(i=>S.done[i]);ids.forEach(i=>{if(all)delete S.done[i];else if(!S.done[i])S.done[i]=K(T)});
+ changed();if(!all&&SEL!==T)toast('Logged to '+T+' December'+(P.RD<FIRST?' (day 1)':'')+'. The plan adjusts around it.')}
+function setOff(kind){const k=K(SEL);
+ if(S.off[k]===kind){delete S.off[k];toast(kind==='hangout'?'Hangout cancelled. The plan closes the gap.':'Day restored.')}
+ else{if(kind==='hangout')for(const x in S.off)if(S.off[x]==='hangout')delete S.off[x];S.off[k]=kind;toast((kind==='hangout'?'Hangout set for ':'Day off set for ')+SEL+' December. Every later block moved back one slot.')}
+ changed()}
+document.addEventListener('click',e=>{const el=e.target.closest('button,[data-d]');if(!el)return;
+ if(el.matches('.day[data-d]')){SEL=+el.dataset.d;render();if(!matchMedia('(min-width:1060px)').matches)$('#dos').scrollIntoView({behavior:motionOK()?'smooth':'auto',block:'start'});return}
+ if(el.matches('[data-sync]')){const a=el.dataset.sync;if(a==='in')signIn();else if(a==='out')signOutNow();else location.reload();return}
+ if(el.matches('.chk[data-u]')){toggle(el.dataset.u.split(','));return}
+ if(el.matches('.pip[data-p]')){toggle([el.dataset.p]);return}
+ if(el.matches('[data-park]')){const id=el.dataset.park;S.park[id]=1;changed();toast('“'+IT[id].t+'” moved to For later. The next thing moves up.');return}
+ if(el.matches('[data-unpark]')){const id=el.dataset.unpark;delete S.park[id];changed();toast('“'+IT[id].t+'” is back in the plan.');return}
+ if(el.matches('[data-pal]')){S.pal=el.dataset.pal;changed();return}
+ if(el.matches('[data-wpm]')){S.wpm=+el.dataset.wpm;changed();toast('Reading pace set to '+S.wpm+' words a minute. Book times and the plan updated.');return}
+ if(el.matches('[data-w]')){const k=K(SEL),w=+el.dataset.w;if(w===10)delete S.wake[k];else S.wake[k]=w;changed();return}
+ if(el.matches('[data-nav]')){SEL=Math.min(LAST,Math.max(FIRST,SEL+ +el.dataset.nav));render();return}
+ if(el.id==='b-hang'){setOff('hangout');return}
+ if(el.id==='b-off'){setOff('off');return}
+ if(el.id==='to-today'){SEL=P.T;render();$('#board').scrollIntoView({behavior:motionOK()?'smooth':'auto',block:'start'})}});
+$('#grid').addEventListener('keydown',e=>{const k={ArrowLeft:-1,ArrowRight:1,ArrowUp:-7,ArrowDown:7}[e.key];if(!k)return;e.preventDefault();SEL=Math.min(LAST,Math.max(FIRST,SEL+k));render();const b=$('.day[data-d="'+SEL+'"]');if(b)b.focus()});
+
+/* ---------------- saving: this browser at once; across devices through claude.ai, or through Google sign-in (Firebase) on the online copy ---------------- */
+const FB_CONFIG={apiKey:"AIzaSyBH6JtI22D0HbXze2iwzgwfG7Q20T3Y24U",authDomain:"dec-planner-1226.firebaseapp.com",projectId:"dec-planner-1226",storageBucket:"dec-planner-1226.firebasestorage.app",messagingSenderId:"514431906295",appId:"1:514431906295:web:cfec502727f3bb3c15fef2"};
+const FB_SDK='https://www.gstatic.com/firebasejs/13.4.0/',FB_COL='holiday',UIDK='hol1226-fb-uid';
+let backend=null,writing=false,dirty=false,sv=0,t10=0,via='',fb=null,firstMerge=false;const TAB=Math.random().toString(36).slice(2,9);
+const errCode=e=>String(e&&e.code||'').replace(/^firestore\//,'').replace(/_/g,'-');
+/* Firestore treats dots in keys as paths in some calls, so unit ids travel with ~ instead of . */
+const encDone=b=>{const d={};for(const k in b.done)d[k.replace(/\./g,'~')]=b.done[k];return Object.assign({},b,{done:d})};
+const decDone=x=>{if(!x||!x.done||typeof x.done!=='object')return x;const d={};for(const k in x.done)d[k.replace(/~/g,'.')]=x.done[k];return Object.assign({},x,{done:d})};
+function setSync(m){mode=m;const el=$('#sync');if(el)el.textContent=SYNC[m]||'';renderAcct()}
+function changed(){S.ts=Date.now();save();render();if(backend){dirty=true;clearTimeout(sv);sv=setTimeout(flush,700);setSync('saving')}}
+async function flush(){if(!backend||writing||!dirty)return;writing=true;dirty=false;const body=JSON.parse(JSON.stringify(S));body.by=TAB;
+ try{await backend.write(body);if(!dirty)setSync(backend.ok)}
+ catch(err){const c=errCode(err);
+  if(c==='invalid-argument'){backend=null;setSync('ro')}
+  else if(c==='permission-denied'){backend=null;setSync('denied')}
+  else if(c==='unavailable'||c==='resource-exhausted'||c==='deadline-exceeded'){dirty=true;setTimeout(flush,1500+Math.random()*1500)}
+  else{backend=null;setSync(via==='fb'?'fberr':'local')}}
+ writing=false;if(dirty&&backend)flush()}
+/* first sign-in on a device: keep every tick from both sides; afterwards the newest save wins, so un-ticks stick */
+function mergeStates(r,l){const nw=r.ts>=l.ts?r:l,ol=nw===r?l:r,o=norm(nw);
+ for(const id in ol.done)if(!o.done[id])o.done[id]=ol.done[id];
+ for(const k in ol.wake)if(o.wake[k]==null)o.wake[k]=ol.wake[k];
+ for(const k in ol.park)o.park[k]=1;
+ const hang=()=>Object.values(o.off).includes('hangout');
+ for(const k in ol.off)if(!o.off[k]&&!(ol.off[k]==='hangout'&&hang()))o.off[k]=ol.off[k];
+ return o}
+function markUid(){try{if(fb&&fb.user)localStorage.setItem(UIDK,fb.user.uid)}catch(e){}}
+function onRemote(snap){const md=snap.metadata||{},fc=!!md.fromCache;if(!fc)clearTimeout(t10);
+ if(md.hasPendingWrites||dirty||writing)return;
+ const ex=typeof snap.exists==='function'?snap.exists():!!snap.exists,raw=()=>via==='fb'?decDone(snap.data()):snap.data();
+ if(firstMerge&&!fc){firstMerge=false;markUid();
+  if(ex&&S.ts){const r=norm(raw());S=mergeStates(r,S);S.ts=Math.max(Date.now(),r.ts+1);save();render();dirty=true;flush();return}}
+ if(!ex){if(!fc){if(S.ts){dirty=true;flush()}else setSync(backend.ok)}return}
+ const r=norm(raw());
+ if(r.ts>S.ts){S=r;save();render()}else if(r.ts<S.ts&&!fc){dirty=true;flush();return}
+ if(!fc)setSync(backend.ok)}
+function connectClaude(){const c=window.claude;via='claude';
+ c.use('db').then(db=>{if(!db){setSync('local');return}let ref;try{ref=db.doc('hol1226/state')}catch(err){setSync('local');return}
+  backend={write:b=>ref.set(b),ok:'synced'};
+  t10=setTimeout(()=>{if(mode!=='synced')setSync('slow')},10000);
+  ref.onSnapshot(onRemote,()=>{clearTimeout(t10);backend=null;setSync('local')})
+ }).catch(()=>setSync('local'))}
+async function connectFirebase(){via='fb';
+ if(!/^https?:$/.test(location.protocol)){setSync('file');return}
+ setSync('fbload');
+ try{const[A,U,F]=await Promise.all(['app','auth','firestore'].map(n=>import(FB_SDK+'firebase-'+n+'.js')));
+  const app=A.initializeApp(FB_CONFIG);fb={U,F,auth:U.getAuth(app),db:F.getFirestore(app),user:null,unsub:null};
+  U.onAuthStateChanged(fb.auth,user=>{
+   if(fb.unsub){fb.unsub();fb.unsub=null}backend=null;dirty=false;clearTimeout(t10);fb.user=user||null;
+   if(!user){setSync('out');return}
+   let last='';try{last=localStorage.getItem(UIDK)||''}catch(e){}
+   firstMerge=last!==user.uid;
+   const ref=F.doc(fb.db,FB_COL,user.uid);
+   backend={write:b=>F.setDoc(ref,encDone(b)),ok:'fbsynced'};setSync('fbconn');
+   t10=setTimeout(()=>{if(mode==='fbconn'||mode==='saving')setSync('fbslow')},10000);
+   fb.unsub=F.onSnapshot(ref,{includeMetadataChanges:true},onRemote,err=>{clearTimeout(t10);backend=null;fb.unsub=null;const c=errCode(err);
+    setSync(c==='permission-denied'?'denied':c==='not-found'||c==='failed-precondition'?'nodb':'fberr')})
+  },()=>setSync('fberr'))
+ }catch(err){fb=null;setSync('fberr')}}
+const AUTHMSG={'auth/unauthorized-domain':'Firebase doesn’t recognise this web address yet. Add it under Authentication → Settings → Authorized domains, then try again.',
+ 'auth/popup-blocked':'Your browser blocked the sign-in window. Allow pop-ups for this page and tap Sign in again.',
+ 'auth/operation-not-allowed':'Google sign-in is switched off. Turn it on in Firebase under Authentication → Sign-in method.',
+ 'auth/network-request-failed':'Couldn’t reach Google. Check your connection and try again.',
+ 'auth/operation-not-supported-in-this-environment':'Sign-in doesn’t work here. Open the page from its web address, not as a file.',
+ 'auth/web-storage-unsupported':'This browser is blocking the storage sign-in needs. Try a normal (not private) window.'};
+function signIn(){if(!fb)return;fb.U.signInWithPopup(fb.auth,new fb.U.GoogleAuthProvider()).catch(e=>{const c=String(e&&e.code||'');
+ if(/popup-closed-by-user|cancelled-popup-request/.test(c))return;toast(AUTHMSG[c]||'Sign-in didn’t work ('+(c||'unknown error')+'). Your progress is still saved in this browser.')})}
+function signOutNow(){if(!fb)return;fb.U.signOut(fb.auth).then(()=>toast('Signed out. Your progress stays in this browser; sign in again to sync.'),()=>{})}
+function renderAcct(){const el=$('#acct');if(!el)return;if(via!=='fb'){el.hidden=true;return}el.hidden=false;let h='Sync ';
+ if(mode==='file')h+='<span class="acct-t">Works on the online copy</span>';
+ else if(mode==='fbload')h+='<span class="acct-t">Loading…</span>';
+ else if(!fb)h+='<span class="acct-s bad">Can’t load</span> <button type="button" class="btn ghost" data-sync="retry">Retry</button>';
+ else if(!fb.user)h+='<button type="button" class="btn" data-sync="in">Sign in with Google</button>';
+ else{const sh=SHORT[mode]||['',''];h+=(sh[0]?'<span class="acct-s '+sh[1]+'">'+sh[0]+'</span> ':'')+'<span class="acct-t">'+esc(fb.user.email||fb.user.displayName||'Signed in')+'</span> <button type="button" class="btn ghost" data-sync="out">Sign out</button>'}
+ el.innerHTML=h}
+function renderSyncText(){const c=via==='claude';
+ $('#how-sync').textContent=c?'saves to your claude.ai account and follows you across devices. If the connection drops it stays in this browser until it returns.':'saves in this browser straight away. Sign in with Google at the top of the page and it also syncs through your own Firebase project, so your phone and laptop stay in step, even after time offline.';
+ $('#ft-sync').textContent=c?'Progress saves to your account and follows you across devices.':'Progress saves in this browser · sign in with Google to sync your devices.'}
+
+if(window.__HOL_TEST__)window.__hol={plan,U,L,IT,dayMins,split,applyPace,mergeStates,state:()=>S};
+render();
+if(window.claude&&typeof window.claude.use==='function')connectClaude();else connectFirebase();
+renderSyncText();
+}
+</script>
+</body>
+</html>
