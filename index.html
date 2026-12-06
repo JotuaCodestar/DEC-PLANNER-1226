@@ -22,7 +22,7 @@
 --ink:light-dark(#241c27,#ece4ef);--ink-strong:light-dark(#130c16,#fcf8fd);--ink-2:light-dark(#4b4151,#c6bacc);--ink-3:light-dark(#786d7f,#998ca0);
 --rule:light-dark(#e1d8e4,#362b3c);--line:light-dark(#cbbfd1,#4a3c51);--frame:light-dark(#241c27,#cdbfd3);
 --accent:light-dark(#6b2a7b,#d59ce8);--accent-soft:light-dark(rgb(107 42 123/.08),rgb(213 156 232/.12));--band-acc:light-dark(#5c2369,#5b2a6c);--band-ink:light-dark(#fcf7fd,#fcf3fe);
---hi:light-dark(#8a6309,#e8c25c);--ev:light-dark(#1f5f99,#8cc1f5);--wm:light-dark(rgb(107 42 123/.11),rgb(213 156 232/.08));--lic:light-dark(#2b2230,#0b090c);
+--hi:light-dark(#8a6309,#e8c25c);--ev:light-dark(#1f5f99,#8cc1f5);--write:light-dark(#a3305a,#f28bb0);--wm:light-dark(rgb(107 42 123/.11),rgb(213 156 232/.08));--lic:light-dark(#2b2230,#0b090c);
 --f-body:Inter,Verdana,Geneva,"Helvetica Neue",Arial,sans-serif;--f-head:"Josefin Sans",Futura,"Century Gothic","Trebuchet MS",sans-serif;
 --f-ui:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;--f-mono:"Fira Code","Andale Mono","Courier New",monospace;--top-h:46px;--ease:cubic-bezier(.2,.7,.2,1)}
 :root[data-pal=indigo]{--bg:light-dark(#edf0f6,#0d1118);--bg-top:light-dark(#dde3ef,#151b28);--paper:light-dark(#fafbfd,#141a25);--paper-2:light-dark(#f2f4f9,#1a2131);--band:light-dark(#e4e8f1,#182032);
@@ -32,7 +32,7 @@
 :root[data-pal=jade]{--bg:light-dark(#ebf1ee,#0b1310);--bg-top:light-dark(#d9e6df,#121d18);--paper:light-dark(#f9fcfa,#121b17);--paper-2:light-dark(#f0f6f2,#18231e);--band:light-dark(#e0eae4,#16221c);
 --ink:light-dark(#17231e,#e0ebe5);--ink-strong:light-dark(#09120e,#f5fbf8);--ink-2:light-dark(#3e4d46,#b2c3ba);--ink-3:light-dark(#68786f,#85998e);--rule:light-dark(#d3dfd8,#25342c);--line:light-dark(#bacbc1,#33453b);--frame:light-dark(#17231e,#b5c7bc);
 --accent:light-dark(#0b6b56,#5fd3b6);--accent-soft:light-dark(rgb(11 107 86/.08),rgb(95 211 182/.12));--band-acc:light-dark(#0a5a49,#0d5848);--band-ink:light-dark(#f3fbf8,#effbf6);
---hi:light-dark(#c24a1d,#ff9c76);--ev:light-dark(#2d58a8,#8db4f5);--study:light-dark(#5a3fa0,#b9a2f2);--wm:light-dark(rgb(11 107 86/.1),rgb(95 211 182/.08));--lic:light-dark(#17231e,#070c0a)}
+--hi:light-dark(#c24a1d,#ff9c76);--ev:light-dark(#2d58a8,#8db4f5);--study:light-dark(#5a3fa0,#b9a2f2);--write:light-dark(#8a6309,#e8c25c);--wm:light-dark(rgb(11 107 86/.1),rgb(95 211 182/.08));--lic:light-dark(#17231e,#070c0a)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:calc(var(--top-h) + 14px);-webkit-text-size-adjust:100%}
@@ -94,6 +94,9 @@ main{max-width:1240px;margin:0 auto;padding:18px max(16px,env(safe-area-inset-ri
 .seg button:focus-visible{outline:2px solid var(--accent);outline-offset:-4px}
 .sw3{display:inline-block;flex:none;width:10px;height:10px}
 .acct .btn{min-height:36px;padding:4px 12px;font-size:11.5px}
+.cont{margin:6px 0 0;padding-left:32px;max-width:86ch}
+.cont li{padding:6px 0;border-bottom:1px dashed var(--rule);font-size:14.5px}
+.cont li .vid{margin-top:2px}
 .acct-t{font:500 12.5px var(--f-mono);color:var(--ink-2);overflow-wrap:anywhere}
 .acct-s{font:700 11px var(--f-ui);letter-spacing:.06em;text-transform:uppercase;color:var(--ok)}
 .acct-s.warn{color:var(--part)}.acct-s.bad{color:var(--miss)}
@@ -104,9 +107,9 @@ main{max-width:1240px;margin:0 auto;padding:18px max(16px,env(safe-area-inset-ri
 <div class="crumbs">Winter break<span class="sep">//</span>December 2026<span class="sep">//</span>Daily plan</div>
 <div class="tabbar" aria-hidden="true"><span>DEC 2026</span></div>
 <div class="ratebox"><span>Days done: <b id="rate">…</b></span></div>
-<div class="term"><span class="dots"></span><span class="typed" id="statusline">6–31 DECEMBER · 26 DAYS</span><span class="dots"></span></div>
+<div class="term"><span class="dots"></span><span class="typed" id="statusline">7–31 DECEMBER · 25 DAYS</span><span class="dots"></span></div>
 <div class="fields">
- <p><span class="lbl">Window:</span> 6–31 December 2026 · 26 days</p>
+ <p><span class="lbl">Window:</span> 7–31 December 2026 · 25 days</p>
  <p><span class="lbl">Daily load:</span> 3–5 h entertainment · 1–2 h study</p>
  <p><span class="lbl">Status:</span> <span id="cstat">…</span></p>
  <p><span class="lbl">Reading pace:</span> <span id="pace-txt">…</span></p>
@@ -114,6 +117,7 @@ main{max-width:1240px;margin:0 auto;padding:18px max(16px,env(safe-area-inset-ri
 <div class="prefs">
  <span class="pref">Palette <span class="seg" role="group" aria-label="Palette"><button type="button" data-pal="plum"><i class="sw3" style="background:#6b2a7b"></i>Plum</button><button type="button" data-pal="indigo"><i class="sw3" style="background:#2f3fa0"></i>Indigo</button><button type="button" data-pal="jade"><i class="sw3" style="background:#0b6b56"></i>Jade</button></span></span>
  <span class="pref">Reading pace, words a minute <span class="seg" role="group" aria-label="Reading pace in words a minute"><button type="button" data-wpm="300">300</button><button type="button" data-wpm="450">450</button><button type="button" data-wpm="600">600</button><button type="button" data-wpm="800">800</button><button type="button" data-wpm="1000">1000</button></span></span>
+ <span class="pref">Usual wake-up <span class="seg" role="group" aria-label="Usual wake-up hour"><button type="button" data-wd="9">9</button><button type="button" data-wd="10">10</button><button type="button" data-wd="11">11</button><button type="button" data-wd="12">12</button><button type="button" data-wd="13">13</button></span></span>
  <span class="pref acct" id="acct" hidden></span>
 </div>
 
@@ -140,7 +144,7 @@ button.day:hover{background:var(--paper-2)}
 .day .ln{display:block;font:500 12px/1.35 var(--f-ui);color:var(--ink-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .day .ln.w{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
 .day .ln i{font-style:normal;margin-right:4px}
-.ln.w i{color:var(--accent)}.ln.r i{color:var(--hi)}.ln.e i{color:var(--study)}
+.ln.w i{color:var(--accent)}.ln.r i{color:var(--hi)}.ln.x i{color:var(--write)}.ln.e i{color:var(--study)}
 .day .ev{margin-top:auto;padding-top:3px;font:600 11px/1.3 var(--f-ui);color:var(--ev);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .day .stp{position:absolute;right:4px;top:7px;transform:rotate(-6deg);font:700 9px/1 var(--f-ui);letter-spacing:.08em;text-transform:uppercase;border:3px double currentColor;padding:2px 4px;color:var(--ok);background:var(--paper)}
 .day .stp.part{color:var(--part)}.day .stp.miss{color:var(--miss)}
@@ -158,7 +162,7 @@ button.day:hover{background:var(--paper-2)}
  .day .cls,.day .ln,.day .ln.w,.day .ev{display:none}
  .day .now{font-size:7.5px;padding:2px 3px;letter-spacing:.02em}
  .ticks{display:flex;gap:2px;margin-top:auto}.ticks b{height:4px;flex:1;background:var(--rule)}
- .ticks b.w{background:var(--accent)}.ticks b.r{background:var(--hi)}.ticks b.e{background:var(--study)}
+ .ticks b.w{background:var(--accent)}.ticks b.r{background:var(--hi)}.ticks b.x{background:var(--write)}.ticks b.e{background:var(--study)}
  .day .stp{font-size:7px;right:2px;top:auto;bottom:13px;border-width:2px;padding:1px 2px;letter-spacing:.02em}
  .blk{font-size:7.5px;letter-spacing:0;margin-top:4px}.xp{font-size:8px}
 }
@@ -183,12 +187,13 @@ button.day:hover{background:var(--paper-2)}
    <span><i class="sw" style="--c:var(--accent)"></i>Film night</span>
    <span><i class="sw" style="--c:var(--ev)"></i>Hangout</span>
    <span><i style="color:var(--accent)">▶</i>watch <i style="color:var(--accent)">★</i>film</span>
-   <span><i style="color:var(--hi)">■</i>read <i style="color:var(--hi)">✎</i>write</span>
+   <span><i style="color:var(--hi)">■</i>read</span>
+   <span><i style="color:var(--write)">✎</i>writing</span>
    <span><i style="color:var(--study)">◆</i>study</span>
    <span><i style="color:var(--ev)">✦</i>event</span>
   </div>
   <div class="meters">
-   <div class="meter"><b>Days done <span id="m-days-v">0 / 26</span></b><div class="bar"><i id="m-days"></i></div><small>A day counts once 3 h of entertainment and 1 h of study are ticked.</small></div>
+   <div class="meter"><b>Days done <span id="m-days-v">0 / 25</span></b><div class="bar"><i id="m-days"></i></div><small>A day counts once 3 h of entertainment and 1 h of study are ticked.</small></div>
    <div class="meter"><b>Entertainment <span id="m-ent-v">0 h</span></b><div class="bar"><i id="m-ent"></i></div><small id="m-ent-s">logged so far</small></div>
    <div class="meter"><b>Study <span id="m-edu-v">0 h</span></b><div class="bar"><i id="m-edu"></i></div><small id="m-edu-s">logged so far</small></div>
   </div>
@@ -235,6 +240,12 @@ button.day:hover{background:var(--paper-2)}
 .later{all:unset;box-sizing:border-box;cursor:pointer;display:inline-block;margin:4px 0 0;padding:3px 8px;font:600 11px var(--f-ui);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);border:1.2px dashed var(--line)}
 .later:hover{color:var(--accent);border-color:var(--accent)}
 .later:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.vid{display:inline-block;margin:5px 12px 0 0;font:600 12.5px var(--f-ui);color:var(--accent)}
+.steps{list-style:none;margin:5px 0 2px;padding:0}
+.steps li{font-size:13px;line-height:1.45;color:var(--ink-2);margin:3px 0}
+.steps b{display:block;font:700 10.5px/1.5 var(--f-ui);letter-spacing:.08em;text-transform:uppercase;color:var(--study)}
+.tl li.bonus .steps b{color:var(--ink-3)}
+.vid:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .tot{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px 14px}
 .tot div{background:var(--paper-2);padding:8px 10px}
 .tot span{display:block;font:600 11px var(--f-ui);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
@@ -274,11 +285,11 @@ button.day:hover{background:var(--paper-2)}
  <div class="cols">
   <ul class="proc">
    <li><b>Daily load.</b> Each day has a minimum of 3 h entertainment and 1 h study. Bonus blocks raise it to the ceiling of 5 h and 2 h. Anything past that is free time.</li>
-   <li><b>Times follow your wake-up.</b> Set it in the day's plan (9 to 13). Study starts about an hour after waking, reading in the afternoon, watching after dinner. Swap blocks freely: only the totals matter.</li>
+   <li><b>Times follow your wake-up.</b> Set your usual time at the top of the page (9 to 13; 12 is noon), and change any single day in its own plan. Study starts about an hour after waking, writing after lunch on Mondays and Thursdays, reading in the afternoon, watching after dinner. Swap blocks freely: only the totals matter.</li>
    <li><b>Tick what you finish.</b> Unticked work moves to the next free slot, because episodes and chapters have to stay in order. Work done early pulls the plan forward. Bonus blocks marked <i>gets ahead</i> are tomorrow's work taken early.</li>
    <li><b>Not in the mood for something?</b> Press <i>Later</i> on it. It leaves the plan, the next thing moves up, and it waits under <a href="#later">For later</a> until you bring it back.</li>
-   <li><b>Film nights</b> are 6, 12, 19 and 26 December. The first two hold your 10/10 films; the later two stay regular days unless a film slips. <b>Documentaries</b> run on Sundays 20 and 27 December and count as study.</li>
-   <li><b>Chrono Fate</b> takes the reading hour on Mondays and Thursdays.</li>
+   <li><b>Film nights</b> are 12, 19 and 26 December. The first two hold your 10/10 films; 26 December stays a regular day unless a film slips. <b>Documentaries</b> run on Sundays 20 and 27 December and count as study.</li>
+   <li><b>Chrono Fate</b>, your fanfiction, gets its own writing hour on Mondays and Thursdays. Reading carries on as usual on those days; the bonus watch hour is skipped so the day stays within 5 h.</li>
    <li><b>7 December is a light day:</b> survey at 11:30, short episodes only, night travel with something downloaded to read.</li>
    <li><b>Hangout:</b> when you know the date, open that day and press <i>Hangout</i>. The day is cleared and every later block moves back one slot. <i>Day off</i> does the same for any day that gets lost.</li>
    <li><b>The plan ends on 31 December.</b> Whatever isn't done by then is listed under <a href="#later">For later</a>, with the exact point to pick up from.</li>
@@ -288,7 +299,7 @@ button.day:hover{background:var(--paper-2)}
    <p><span class="lbl">The numbers:</span> your watch list runs to about <b id="d-wl">…</b> h and the reading list to about <b id="d-rl">…</b> h at your reading pace. December holds about <b id="d-cw">…</b> h of minimum watching and <b id="d-cr">…</b> h of minimum reading, before any bonus time. So the watch queue follows your ratings (ties go to the shorter title) and reading follows your list order, with manga in the bonus reading hour.</p>
    <p><span class="lbl">Day types:</span> <b>light</b> (7 December), <b>regular</b>, <b>film night</b>, <b>hangout</b> and <b>day off</b>. The strip on each calendar card shows which.</p>
    <p><span class="lbl">Reading pace:</span> book times follow the pace you pick above. Manga uses a fixed time per chapter.</p>
-   <div class="band">STUDY: PYTHON FROM ZERO, THEN RUST THROUGH HYPER VIEWER · ASTRONOMY NOTES ON ODD DATES</div>
+   <div class="band">STUDY: PYTHON WITH YOUR COURSE VIDEO, THEN RUST THROUGH HYPER VIEWER · ASTRONOMY AT MIT FIRST-YEAR LEVEL ON ODD DATES</div>
   </div>
  </div>
 </section>
@@ -330,6 +341,9 @@ button.day:hover{background:var(--paper-2)}
  <p>Everything that won't be finished by 31 December at the current pace, and everything you parked, with the point to pick up from. Come back to it whenever you like.</p>
  <p id="missed" class="memo"></p>
  <div class="tbl" id="later-tbl"></div>
+ <h3 class="h4">The astronomy course, after December</h3>
+ <p>By 31 December you’ll have covered the core of MIT 8.282J. These steps, in order, finish it and lead on to IISc’s PH 217.</p>
+ <ol class="cont" id="acont"></ol>
 </section>
 
 <section class="sec" id="notes">
@@ -338,11 +352,11 @@ button.day:hover{background:var(--paper-2)}
   <div>
    <h3 class="h4">Sky events</h3>
    <ul class="proc">
-    <li><b>13→14 Dec · Geminids peak.</b> The year's best meteor shower, up to about 120 an hour under a dark sky. The crescent moon sets early this year. Look after midnight, when the radiant in Gemini is high.</li>
-    <li><b>21→22 Dec · Ursids peak.</b> A small shower (5 to 10 an hour), mostly hidden by a bright moon this year.</li>
-    <li><b>24 Dec · Full moon.</b> A poor night for faint targets, a good one for the Moon itself.</li>
+    <li><b>13→14 Dec · Geminids.</b> The year’s best meteor shower. From India the best window is about 02:30–03:15 IST on Monday 14 Dec, when the radiant in Gemini is high and the Moon is down. Backup: the night of 14→15 Dec after 22:00.</li>
+    <li><b>22→23 Dec · Ursids.</b> A small shower peaking at 03:30 IST on 23 Dec, under a 96%-lit Moon and with the radiant low from India. Not worth staying up for.</li>
+    <li><b>24 Dec · Full moon (a supermoon).</b> A poor night for faint targets, a good one for the Moon itself.</li>
    </ul>
-   <div class="band">ASTRONOMY NOTES FOLLOW THESE DATES</div>
+   <div class="band">THE ASTRONOMY SESSIONS FOLLOW THESE DATES</div>
   </div>
   <div>
    <h3 class="h4">Assumptions and corrections</h3>
@@ -352,8 +366,12 @@ button.day:hover{background:var(--paper-2)}
    <div class="box"><b class="k">Corrections</b>
     <p><b>The Laundromat</b> is a dramatised film about the Panama Papers, not a documentary, so it counts as entertainment. <b>Inside Job</b> and <b>Get Smart With Money</b> are documentaries and count as study. <b>Dragon Ball Kakumei</b> is a fan-made doujinshi, not an official manga.</p>
    </div>
-   <div class="box"><b class="k">Coding from zero</b>
-    <p>Eight Python sessions take you from your first line of code to a small tracker program. Four Rust sessions then rebuild small pieces of Hyper Viewer so you learn how it works. CS50P, Harvard's free Python course for complete beginners, covers the same ground if you want lectures. The Rust Book is the standard guide for Rust.</p>
+   <div class="box"><b class="k">Coding</b>
+    <p><b>Python</b> follows Bro Code’s <i>Python Full Course</i>, the video you liked. Sessions 1 and 2 revise lists, sets, tuples and dictionaries; sessions 3 to 8 carry on from random numbers to the hangman game. Each session links to its point in the video: pause before each program and try it yourself first. <b>Rust</b> comes next, in four sessions that rebuild small pieces of Hyper Viewer, starting with the guessing game you’ll have written in Python. The rest of the course, from classes and objects onwards, waits under For later. The Rust Book is the standard guide for Rust.</p>
+   </div>
+   <div class="box"><b class="k">Astronomy course</b>
+    <p>The astronomy sessions follow <b>MIT 8.282J Introduction to Astronomy</b>, the free MIT OpenCourseWare course for students with calculus and first-year mechanics. Its problem sets and quizzes set the level. Since it has no videos, the lectures come from <b>NPTEL’s Astrophysics &amp; Cosmology</b> (IIT Kharagpur, the course IISc’s PH 217 lists as similar), <b>Prof. G. Srinivasan’s</b> lecture series and <b>Yale’s ASTR 160</b>. The Siril labs turn your dataset into a physics lab: read noise, gain, signal-to-noise, image scale and photometry.</p>
+    <p>Each session runs: watch → read → solve → measure → write the note → answer the check. Problems from 8.282J have no posted solutions, so each is paired with one you can check (Indian National Astronomy Olympiad solutions, OpenStax answers or MIT quiz solutions). Bonus hours on coding days add problem sets, fuller labs and two timed MIT quizzes. Some OpenStax links follow the site’s address pattern; if one doesn’t open, find the section in the book’s contents. The full syllabus is in the research report.</p>
    </div>
    <div class="box"><b class="k">Unrated</b>
     <p><b>Attack on Titan</b> and <b>Steel Ball Run</b> (Tamil dubs) have no rating yet, so they wait at the back of the watch queue.</p>
@@ -368,7 +386,9 @@ button.day:hover{background:var(--paper-2)}
   <li>Steel Ball Run: <a href="https://www.animenewsnetwork.com/news/2026-07-03/jojo-bizarre-adventure-part-7-steel-ball-run-anime-2nd-stage-begins-on-september-25/.239196">47-min 1st Stage, then 11 episodes</a> · Attack on Titan: <a href="https://www.animenewsnetwork.com/news/2026-07-06/attack-on-titan-finale-compilation-film-releases-in-indian-theaters-on-july-24/.239320">Tamil dub, all seasons</a></li>
   <li>The JOJOLands: <a href="https://www.thepopverse.com/comics-manga-jojos-bizarre-adventure-release-date-jojolands-steel-ball-run">chapter schedule</a> · Dragon Ball Kakumei: <a href="https://www.sportskeeda.com/anime/what-dragon-ball-kakumei-anime-adaptation-original-doujinshi-explained">fan doujinshi</a></li>
   <li>Word counts: <a href="https://ora.it.com/book-word-counts/how-many-words-are-in-the-lord-of-the-rings">The Two Towers</a> · <a href="https://bookroo.com/books/dune-messiah-frank-herbert">Dune Messiah</a> · <a href="https://test.readinglength.com/work/WNaQflN">Children of Dune</a> · <a href="https://bookroo.com/books/chapterhouse-dune">Chapterhouse</a> · <a href="https://TeachingBooks.net/tb.cgi?tid=37536">Red Rising</a> · <a href="https://test.readinglength.com/work/WnEuvoW">Girl with All the Gifts</a> · <a href="https://myreadshelf.com/books/451">The Dispossessed</a>. Dune, God Emperor, Heretics, Piranesi and Tokyo Zodiac are estimated from page counts.</li>
-  <li>Sky: <a href="https://earthsky.org/astronomy-essentials/everything-you-need-to-know-geminid-meteor-shower/">Geminids 2026</a> · <a href="https://www.fox5ny.com/news/december-2026-meteor-showers-when-watch-geminids-ursids-more">Ursids and moonlight</a> · <a href="https://starwalk.space/ay/en/ms-dec">full moon 24 Dec</a> · Coding: <a href="https://cs50.harvard.edu/python">CS50P</a></li>
+  <li>Sky: <a href="https://earthsky.org/astronomy-essentials/everything-you-need-to-know-geminid-meteor-shower/">Geminids 2026</a> · <a href="https://www.fox5ny.com/news/december-2026-meteor-showers-when-watch-geminids-ursids-more">Ursids and moonlight</a> · <a href="https://starwalk.space/ay/en/ms-dec">full moon 24 Dec</a> · Python: <a href="https://www.youtube.com/watch?v=ix9cRaBkVe0">Bro Code, Python Full Course</a></li>
+  <li>Astronomy: <a href="https://openstax.org/books/astronomy-2e/pages/6-1-telescopes">OpenStax Astronomy 2e</a> · <a href="https://stellarium-web.org/">Stellarium Web</a> · <a href="https://siril.org/tutorials/">Siril tutorials</a> · <a href="https://astrobackyard.com/image-scale-astrophotography/">image scale</a> · <a href="https://imo.net/observations/methods/visual-observation/">IMO meteor observing</a> · <a href="https://lightpollutionmap.app/">light pollution map</a></li>
+  <li>Astronomy course: <a href="https://ocw.mit.edu/courses/8-282j-introduction-to-astronomy-spring-2006/">MIT 8.282J</a> · <a href="https://archive.nptel.ac.in/courses/115/105/115105046">NPTEL 115105046</a> · <a href="https://www.astron-soc.in/srini-ana/lecture-series">Srinivasan lecture series</a> · <a href="https://oyc.yale.edu/astronomy/astr-160">Yale ASTR 160</a> · <a href="https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2025/02/INAO2025-Solution-20250219.pdf">INAO 2025 solutions</a> · <a href="https://vikdhillon.staff.shef.ac.uk/teaching/phy217/detectors/phy217_det_course.html">Sheffield detectors</a> · <a href="https://www.imo.net/files/meteor-shower/cal2026.pdf">IMO 2026 calendar</a></li>
  </ul>
  <p class="memo">Runtimes, release status and word counts checked 5 December 2026.</p>
 </section>
@@ -382,7 +402,7 @@ button.day:hover{background:var(--paper-2)}
 .toast[hidden]{display:none}
 </style>
 <footer class="site-ft">
- <div class="ft-a">Holiday plan · 6–31 December 2026</div>
+ <div class="ft-a">Holiday plan · 7–31 December 2026</div>
  <div class="ft-b" id="ft-sync">Progress saves in this browser and syncs across your devices.</div>
 </footer>
 <div class="toast" id="toast" role="status" hidden></div>
@@ -393,8 +413,9 @@ const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pad=n=>String(n).padStart(2,'0');
 const K=d=>'2026-12-'+pad(d);
-const FIRST=6,LAST=31,LIGHT=7,GEM=13;
-const MOVIE=[6,12,19,26],DOCDAY=[20,27],WPMS=[300,450,600,800,1000],PALS=['plum','indigo','jade'];
+const ND=()=>LAST-FIRST+1;
+const FIRST=7,LAST=31,LIGHT=7,GEM=13;
+const MOVIE=[12,19,26],DOCDAY=[20,27],WPMS=[300,450,600,800,1000],PALS=['plum','indigo','jade'];
 const WDN=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
 const dow=d=>new Date(2026,11,d).getDay();
 const dur=m=>{m=Math.round(m);const h=Math.floor(m/60),r=m%60;return h?(r?h+' h '+r+' m':h+' h'):r+' m'};
@@ -446,60 +467,57 @@ const MANGA=[
  {id:'dbk',t:'Dragon Ball Kakumei',s:'DB Kakumei',blocks:2,m:45,len:'fan series',note:'Fan-made doujinshi, not official. Length varies; 1.5 h budgeted.'},
  {id:'k8m',t:'Kaiju No. 8 (manga)',s:'Kaiju manga',n:47,from:83,m:3,len:'ch. 83–129',note:'Picks up where the anime stops; the manga is complete.'}
 ];
+const VID='https://www.youtube.com/watch?v=ix9cRaBkVe0',secs=t=>t.split(':').reduce((a,x)=>a*60+ +x,0);
 const CODE=[
- ['P1','Python','First steps','Install Python and a code editor. Print a line, keep your name in a variable, read input and greet yourself. Check: what type does input() hand back?'],
- ['P2','Python','Decisions','Ask how many free hours you have tonight, then use if, elif and else to suggest a film, two episodes or one chapter.'],
- ['P3','Python','Loops','Count the days from 6 to 31 December with for and range; keep asking a question in a while loop until you type quit. Check: what is the last number range(6, 32) gives?'],
- ['P4','Python','Functions','Write fmt(minutes) that returns text like "2 h 30 m", then use it on a list of runtimes.'],
- ['P5','Python','Lists and dictionaries','Store your watch list as dictionaries (title, rating, episodes) and print it sorted by rating.'],
- ['P6','Python','Files','Save what you watched to a CSV file, read it back and total the hours. Check: why open files with "with"?'],
- ['P7','Python','Errors and libraries','Catch bad input with try and except; use datetime for the days left in December and random to pick tonight’s episode.'],
- ['P8','Python','Mini project','A small command-line tracker for this holiday: add, list, tick and save. It uses everything so far.'],
+ ['PY1','Python','Revise lists, sets and tuples','Rewatch 2:23:03–2:53:59 (lists, sets and tuples, the shopping cart, 2D collections) at 1.5× speed, then rebuild the shopping cart without looking. Check: which of the three can’t hold duplicates, and which can’t be changed?','2:23:03'],
+ ['PY2','Python','Revise dictionaries','Rewatch 2:53:59–3:19:42 (quiz game, dictionaries, concession stand), then rebuild the concession stand from memory with your own menu. Check: what does .get() give back when a key is missing?','2:53:59'],
+ ['PY3','Python','Random numbers and three games','3:19:42–3:52:12: random numbers, then the number guessing game, rock, paper, scissors and the dice roller. Before each game, pause and try writing it yourself first.','3:19:42'],
+ ['PY4','Python','Functions','3:52:12–4:30:33: functions, default and keyword arguments, *args and **kwargs. Then turn one of your games into functions. Check: what is the difference between return and print?','3:52:12'],
+ ['PY5','Python','Loops, done neatly','4:30:33–5:02:13: iterables, membership operators, list comprehensions and match-case. Then rewrite a for loop from an earlier program as a list comprehension.','4:30:33'],
+ ['PY6','Python','Modules and the banking program','5:02:13–5:38:34: modules, scope, if __name__ == "__main__", then the banking program.','5:02:13'],
+ ['PY7','Python','Slot machine and encryption','5:38:34–6:07:26: the slot machine and the encryption program. Check: why does decoding need the same key that encoded the message?','5:38:34'],
+ ['PY8','Python','Hangman','6:07:26–6:32:32: build hangman along with the video, then add one feature of your own, like a hint or a score.','6:07:26'],
  ['R1','Rust','Hello, Rust','Install Rust with rustup, make a project with cargo new, run it, then make it print the days left in December (Rust Book ch. 1).'],
- ['R2','Rust','Variables and functions','let, mut, types and functions (Rust Book ch. 3); rewrite your Python fmt(minutes) in Rust. Check: why are Rust variables fixed unless you write mut?'],
+ ['R2','Rust','The guessing game, in Rust','Rust Book ch. 2 builds the same number guessing game you wrote in Python in session 3. Build it, then compare the two side by side. Check: what does Rust make you deal with that Python didn’t?'],
  ['R3','Rust','Reading Hyper Viewer','Open its src/main.rs beside the Rust Book’s chapter on ownership; write a comment above each block saying what it does, and list the words you don’t know yet.'],
- ['R4','Rust','Rebuild a small piece','Hyper Viewer\u2019s first job, in miniature: take an .html file path from the command line, check the file exists and ends in .html, read it and print its <title>.']
+ ['R4','Rust','Rebuild a small piece','Hyper Viewer’s first job, in miniature: take an .html file path from the command line, check the file exists and ends in .html, read it and print its <title>.'],
+ ['PY9','Python','Classes and objects','6:32:32–7:08:04: object oriented programming, class variables, inheritance and multiple inheritance.','6:32:32'],
+ ['PY10','Python','More on classes','7:08:04–7:46:16: super(), polymorphism, duck typing, static methods and class methods.','7:08:04'],
+ ['PY11','Python','Magic methods to exceptions','7:46:16–8:20:46: magic methods, @property, decorators and exception handling.','7:46:16'],
+ ['PY12','Python','Files and time','8:20:46–9:05:03: file detection, writing and reading files, dates and times, and the alarm clock.','8:20:46'],
+ ['PY13','Python','Threads, APIs and a first window','9:05:03–9:53:07: multithreading, requesting API data, then PyQt5: intro, labels, images and layouts.','9:05:03'],
+ ['PY14','Python','PyQt5 widgets','9:53:07–10:32:48: buttons, checkboxes, radio buttons, line edits and CSS styles.','9:53:07'],
+ ['PY15','Python','Clock and stopwatch','10:32:48–11:06:05: the digital clock and stopwatch programs.','10:32:48'],
+ ['PY16','Python','Weather app','11:06:05 to the end: the weather API app.','11:06:05']
 ];
-const ASTRO=[
- ['A1','Set up astro-notes/','Folders for fundamentals, observing and processing, a note template and 00-index.md.',30],
- ['A2','celestial-sphere.md','RA/Dec against alt-az, the meridian and why the sky turns. Polaris sits at an altitude equal to your latitude.'],
- ['A3','magnitudes.md','Apparent and absolute magnitude; 5 magnitudes is a factor of 100 in brightness; surface brightness of nebulae.'],
- ['A5','optics.md','Aperture, focal length, f-ratio and field of view. Image scale in ″/px = 206.265 × pixel size (µm) ÷ focal length (mm).'],
- ['A6','sensors-and-noise.md','Photons to electrons: gain, read noise, dark current and shot noise, and why SNR grows with the square root of total exposure.'],
- ['A7','calibration-frames.md','Lights, darks, flats and biases or dark-flats: what each one removes.'],
- ['A8','siril-workflow.md','Your earlier processing attempt, step by step: the settings you used and what you would change.'],
- ['A9','post-processing.md','Background extraction, photometric colour calibration, stretching and noise reduction.'],
- ['A10','winter-targets.md','M42, M45, M31, the Rosette and the Horsehead: where they sit on December evenings from India and what each needs.'],
- ['A11','moon-and-planning.md','Lunar phases (full moon 24 Dec), twilight and the Bortle scale: planning a night around them.'],
- ['A12','month-review.md','Link every note from 00-index.md and list open questions.']
-];
-const GEMU=['A4','meteor-showers.md','Radiants, ZHR and parent bodies (the Geminids come from asteroid 3200 Phaethon). Plan tonight’s watch.'];
-const OBSU=['OBS','Geminids watch','A dark spot, 20 min for your eyes to adjust, meteors counted in 15-min blocks into tonight’s note. Best after midnight.',45];
+const ASTRO=[{"id": "AC1", "t": "Astronomy 1 · Orientation and your dataset", "mins": 30, "steps": [["Watch (10 min)", "Yale ASTR 160 Lecture 1 “Introduction”, the first 10 minutes."], ["Read (5 min)", "The MIT 8.282J syllabus. Download the whole course for offline use (Download Course on its home page)."], ["Solve (5 min)", "OpenStax Example 19.2 “Calculating the Diameter of the Sun” and its Check Your Learning (printed answer: 206,265 AU). Start 8.282J PS1 #5 “Practice with Angles”."], ["Do (10 min)", "Siril Lab 0: open one light, bias, dark and flat frame and type dumpheader in the Console for each. Note camera, exposure, gain or ISO, temperature, pixel size (XPIXSZ), focal length (FOCALLEN) and how many frames of each type you have."], ["Write", "2026-12-07_C01_orientation-dataset-inventory.md"], ["Check", "Why does the number of AU in a parsec (206,265) equal the number of arcseconds in a radian? Use it to predict your image scale: about 206 × pixel size (µm) ÷ focal length (mm)."]], "lk": [["Yale ASTR 160 L1: Introduction", "https://oyc.yale.edu/astronomy/astr-160/lecture-1"], ["8.282J syllabus", "https://ocw.mit.edu/courses/8-282j-introduction-to-astronomy-spring-2006/pages/syllabus"], ["OpenStax 19.2", "https://openstax.org/books/astronomy-2e/pages/19-2-surveying-the-stars"], ["8.282J PS1", "https://ocw.mit.edu/courses/8-282j-introduction-to-astronomy-spring-2006/resources/ps1/"], ["Siril: calibration and headers", "https://siril.readthedocs.io/en/stable/preprocessing/calibration.html"]]}, {"id": "AC2", "t": "Astronomy 2 · The celestial sphere and sidereal time", "steps": [["Read (30 min)", "Tatum, Celestial Mechanics, Ch. 6 “The Celestial Sphere” (skim Ch. 7 “Time”), then OpenStax “The Sky Above” and 4.3 “Keeping Time”. No free university lecture covers this at the right level, so the reading replaces the video."], ["Solve (15 min)", "INAO 2025 Q10 (horizon geometry), then check the official solution. Finish 8.282J PS1 #5 “Practice with Angles”."], ["Do (10 min)", "Stellarium Web: set Bengaluru, 21:00 IST on 14 Dec, and turn on the equatorial and azimuthal grids. Find the bright star nearest the meridian and read its RA: it should be close to the local sidereal time, about 2h14m. Add 24 hours: the same star crosses about 3 min 56 s earlier."], ["Write", "2026-12-09_C02_celestial-sphere-sidereal-time.md"], ["Check", "Canopus (dec. about −52.7°) only reaches about 24° above Bengaluru. Derive this from h_max = 90° − (φ − δ), and explain why Canopus never rises from London (51°N)."]], "lk": [["Tatum: Celestial Mechanics", "https://phys.libretexts.org/Bookshelves/Astronomy__Cosmology/Celestial_Mechanics_%28Tatum%29"], ["OpenStax: The Sky Above", "https://phys.libretexts.org/Bookshelves/Astronomy__Cosmology/Astronomy_2e_(OpenStax)/02%3A_Observing_the_Sky_-_The_Birth_of_Astronomy/2.02%3A_The_Sky_Above"], ["OpenStax 4.3", "https://openstax.org/books/astronomy-2e/pages/4-3-keeping-time"], ["INAO 2025 solutions", "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2025/02/INAO2025-Solution-20250219.pdf"], ["Stellarium Web", "https://stellarium-web.org/"]]}, {"id": "AC3", "t": "Astronomy 3 · Telescopes: resolution, image scale and seeing", "steps": [["Read (25 min)", "The 8.282J note “Fraunhofer Diffraction”, the MaxIm DL “Image Scale” page and OpenStax 6.1 “Telescopes”."], ["Solve (15 min)", "INAO 2025 Q1 (telescope optics and diffraction), with solutions. 8.282J PS4 #1 “Short Problems on the Sensitivity and Angular Resolution of Telescopes”."], ["Do (15 min)", "Siril Lab 6: plate-solve one light frame (Tools ‣ Astrometry ‣ Image Plate Solver, Ctrl+Shift+A, or platesolve). Read the arcsec/px and field of view and compare with your prediction from session 1. Then Dynamic PSF (Ctrl+F6): check that the mean FWHM ÷ image scale is at least 2 px."], ["Write", "2026-12-11_C03_telescopes-image-scale-seeing.md"], ["Check", "With 3.76 µm pixels at 400 mm (about 1.94″/px), a 3″ star spans about 1.5 px. Is it properly sampled (Nyquist), and would 2×2 binning help or hurt?"]], "lk": [["8.282J note: Fraunhofer Diffraction", "https://ocw.mit.edu/courses/8-282j-introduction-to-astronomy-spring-2006/resources/fraunhofer/"], ["MaxIm DL: Image Scale", "https://cdn.diffractionlimited.com/help/maximdl/Image_Scale.htm"], ["OpenStax 6.1", "https://openstax.org/books/astronomy-2e/pages/6-1-telescopes"], ["INAO 2025 solutions", "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2025/02/INAO2025-Solution-20250219.pdf"], ["8.282J PS4", "https://ocw.mit.edu/courses/8-282j-introduction-to-astronomy-spring-2006/resources/ps4/"], ["Siril: plate solving", "https://siril.readthedocs.io/en/stable/astrometry/platesolving.html"]]}, {"id": "AC5", "t": "Astronomy 5 · Detectors, noise and calibration", "steps": [["Read (25 min)", "Sheffield PHY217 “Detectors” pages in order (CCDs, Poisson statistics, performance, output), then Siril’s Calibration page. No free university video covers this, so these notes are the lecture."], ["Solve (10 min)", "From L_c = (L − D)/(F − O), show that a dust shadow passing 80% of the light disappears after flat-fielding, while a hot pixel needs the dark."], ["Do (20 min)", "Siril Lab 4: build master bias, dark and flat frames and calibrate the lights (Calibration tab, or calibrate). Compare corner and centre medians with Statistics to measure vignetting in %. Then start registration and stacking (average with rejection) and let it run: every later lab uses this stack."], ["Write", "2026-12-15_C05_detectors-calibration.md"], ["Check", "In L_c = (L − D)/(F − O), what does each of D, F and O remove? Why must darks match the lights’ exposure and temperature, while biases use the shortest exposure?"]], "lk": [["Sheffield PHY217: Detectors", "https://vikdhillon.staff.shef.ac.uk/teaching/phy217/detectors/phy217_det_course.html"], ["Siril: Calibration", "https://siril.readthedocs.io/en/stable/preprocessing/calibration.html"], ["MIT 12.409 handouts", "https://ocw.mit.edu/courses/12-409-hands-on-astronomy-observing-stars-and-planets-spring-2002/pages/lecture-notes/"]]}, {"id": "AC6", "t": "Astronomy 6 · The CCD equation and why stacking works", "steps": [["Read (25 min)", "Sheffield “The CCD Equation”, Siril’s “Signal to noise ratio” tutorial, and the Stacking page on how SNR grows with the number of frames."], ["Solve (15 min)", "From the CCD equation, derive its three limits (source-, sky- and read-noise-limited) and check them against Sheffield’s printed results. Then explain why 1 × 120 s and 12 × 10 s are nearly the same at about 1 e⁻ read noise."], ["Do (15 min)", "Siril Lab 5: stack N = 1, 4, 16 and all registered frames (Stacking tab, or stack with -out=stackN). Run Noise estimation (bgnoise) on each and check that the noise halves for every factor of 4."], ["Write", "2026-12-17_C06_ccd-equation-stacking.md"], ["Check", "Tonight’s first-quarter Moon brightens the sky. In which regime of the CCD equation does that hurt, and how much more total exposure gets the same SNR back if the sky is 4× brighter?"]], "lk": [["Sheffield: The CCD Equation", "https://vikdhillon.staff.shef.ac.uk/teaching/phy217/detectors/phy217_det_ccdeqn.html"], ["Siril: Signal to noise ratio", "https://siril.org/tutorials/signal-to-noise/"], ["Siril: Stacking", "https://siril.readthedocs.io/en/stable/preprocessing/stacking.html"]]}, {"id": "AC7", "t": "Astronomy 7 · Light: blackbodies, spectra and colour", "steps": [["Watch (25 min)", "NPTEL 115105046 Lecture 12 “Thermal Radiation” (open it from the course page), or Srinivasan Lecture 2 “Principles of Radiative Transfer”."], ["Read (10 min)", "OpenStax 5.2 “The Electromagnetic Spectrum” and 17.2 “Colors of Stars”, then Siril’s SPCC page."], ["Solve (15 min)", "8.282J PS5 #1 “Derivation of the Stefan-Boltzmann and Wien Radiation Laws”. Check your end results against OpenStax Ch. 5."], ["Do (10 min)", "Siril Lab 8: plate-solve the stacked image, then run SPCC (Ctrl+Shift+C) with the white reference “Average Spiral Galaxy” (spcc_list oscsensor lists sensors). Record the R/G and B/G coefficients."], ["Write", "2026-12-19_C07_blackbody-spectra-colour.md"], ["Check", "Use Wien’s law to explain why a cool star is brighter in R than in B, and why the choice of white reference shifts the colour balance."]], "lk": [["NPTEL 115105046 (IIT Kharagpur)", "https://archive.nptel.ac.in/courses/115/105/115105046"], ["Srinivasan L2: Radiative Transfer", "https://www.astron-soc.in/srini-ana/lecture2"], ["OpenStax 5.2", "https://openstax.org/books/astronomy-2e/pages/5-2-the-electromagnetic-spectrum"], ["OpenStax 17.2", "https://openstax.org/books/astronomy-2e/pages/17-2-colors-of-stars"], ["8.282J PS5", "https://ocw.mit.edu/courses/8-282j-introduction-to-astronomy-spring-2006/resources/ps5/"], ["Siril: SPCC", "https://siril.readthedocs.io/en/stable/processing/color-calibration/spcc.html"]]}, {"id": "AC8", "t": "Astronomy 8 · Magnitudes, distances and photometry", "steps": [["Watch (25 min)", "NPTEL Lecture 15 “Stars: Magnitudes and the H-R Diagram”, the first 25 minutes (magnitudes)."], ["Read (10 min)", "OpenStax 17.1 and 19.2, the UW ASTR 480 photometry notes, and Siril’s Quick photometry page."], ["Solve (15 min)", "OpenStax Ch. 17 “Figuring for Yourself” Ex. 33 and 34; OpenStax 19.2 Example 19.1 and its Check Your Learning (answer printed); 8.282J PS1 #3 “Accuracy of Parallax Measurements of Stars”."], ["Do (10 min)", "Siril Lab 7: on the plate-solved, unstretched stack, use Quick photometry on 5 unsaturated stars of different brightness. Get their catalogue magnitudes (Dynamic PSF “More details…”) and work out m_inst − m_cat for each: the near-constant offset is your zero point."], ["Write", "2026-12-21_C08_magnitudes-distances-photometry.md"], ["Check", "The offsets are nearly constant but scatter more for faint stars. What sets the constant, and which term of the CCD equation drives the scatter?"]], "lk": [["NPTEL 115105046 (IIT Kharagpur)", "https://archive.nptel.ac.in/courses/115/105/115105046"], ["OpenStax 17.1", "https://openstax.org/books/astronomy/pages/17-1-the-brightness-of-stars"], ["OpenStax Ch. 17 problems", "https://openstax.org/books/astronomy-2e/pages/17-figuring-for-yourself"], ["UW ASTR 480: photometry", "https://uw-astro-480.github.io/lecture_notes/photometry/photometry.html"], ["Siril: Quick photometry", "https://siril.readthedocs.io/en/stable/photometry/quickphotometry.html"]]}, {"id": "AC9", "t": "Astronomy 9 · Binary stars, masses and the H–R diagram", "steps": [["Watch (25 min)", "NPTEL Lecture 15, the rest (the H–R diagram), or Srinivasan Lecture 1 “What are the Stars?”."], ["Read (10 min)", "OpenStax 18.2 “Measuring Stellar Masses” and 18.4 “The H–R Diagram”, and the 8.282J note “Visual Binaries”."], ["Solve (15 min)", "INAO 2025 Q5 (H–R diagram), with solutions. 8.282J PS6 #3 “The Visual and Spectroscopic Binary Sirius A and B”."], ["Do (10 min)", "Stellarium Web mini H–R diagram: for Sirius, Canopus, Rigel, Betelgeuse, Aldebaran, Procyon, Capella and Pollux, record apparent magnitude, distance and spectral type. Work out M = m − 5 log₁₀(d / 10 pc) and sketch M against spectral type."], ["Write", "2026-12-23_C09_binaries-hr-diagram.md"], ["Check", "For a visual binary, which measurements give the total mass through Kepler’s third law, and what extra measurement splits it into the two masses?"]], "lk": [["NPTEL 115105046 (IIT Kharagpur)", "https://archive.nptel.ac.in/courses/115/105/115105046"], ["Srinivasan L1: What are the Stars?", "https://www.astron-soc.in/srini-ana/lecture1"], ["OpenStax 18.2", "https://openstax.org/books/astronomy-2e/pages/18-2-measuring-stellar-masses"], ["OpenStax 18.4", "https://openstax.org/books/astronomy-2e/pages/18-4-the-h-r-diagram"], ["INAO 2025 solutions", "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2025/02/INAO2025-Solution-20250219.pdf"], ["8.282J PS6", "https://ocw.mit.edu/courses/8-282j-introduction-to-astronomy-spring-2006/resources/ps6/"], ["Stellarium Web", "https://stellarium-web.org/"]]}, {"id": "AC10", "t": "Astronomy 10 · Inside stars and the Sun", "steps": [["Watch (25 min)", "NPTEL Lecture 14 “Virial Theorem and Its Application to Stars”, or Srinivasan Lecture 4 “Energy Generation in Stars”."], ["Read (10 min)", "8.282J notes “Stellar Structure Equations” and “Nuclear Binding Energies”, then OpenStax 16.1 and 16.3."], ["Solve (15 min)", "8.282J PS8 #5 “Fueling the Sun” and #6 “Main-Sequence Lifetimes”."], ["Do (10 min)", "Siril Lab 9: on a copy of the unstretched stack, measure corner and centre medians, then run Background Extraction (subsky 1, then degree 4, then subsky -rbf) and re-measure each time. Stretch (asinh or ght) and see the median and σ change non-linearly: that is why photometry comes before stretching."], ["Write", "2026-12-25_C10_stellar-structure-sun.md"], ["Check", "Using the virial theorem, explain why a contracting star that radiates energy away gets hotter, and why that makes fusion work like a thermostat for the Sun."]], "lk": [["NPTEL 115105046 (IIT Kharagpur)", "https://archive.nptel.ac.in/courses/115/105/115105046"], ["Srinivasan L4: Energy Generation in Stars", "https://www.astron-soc.in/srini-ana/lecture4"], ["8.282J note: Stellar Structure", "https://ocw.mit.edu/courses/8-282j-introduction-to-astronomy-spring-2006/resources/stellar_struct/"], ["OpenStax 16.1", "https://openstax.org/books/astronomy-2e/pages/16-1-sources-of-sunshine-thermal-and-gravitational-energy"], ["8.282J PS8", "https://ocw.mit.edu/courses/8-282j-introduction-to-astronomy-spring-2006/resources/ps8/"], ["Siril: Background extraction", "https://siril.readthedocs.io/en/stable/processing/background.html"]]}, {"id": "AC11", "t": "Astronomy 11 · How stars live and die", "steps": [["Watch (25 min)", "Srinivasan Lecture 11 “Life history of stars – Low mass stars”; if time, Lecture 13 “Massive stars”."], ["Read (10 min)", "OpenStax 22.1, 23.1 and 23.2."], ["Solve (15 min)", "INAO 2025 Q11 (white-dwarf density from an orbital period), with solutions. 8.282J PS9 #4 “Mean Density of Collapsed Stars”."], ["Do (10 min)", "Stellarium Web: for M42, the Rosette Nebula, the Pleiades and M1, record RA/Dec and when and how high each crosses the meridian tonight. Order them from birth to youth to death."], ["Write", "2026-12-29_C11_stellar-evolution-deaths.md"], ["Check", "Why does adding mass to a white dwarf make it smaller, and what upper mass limit follows?"]], "lk": [["Srinivasan L11: Low mass stars", "https://www.astron-soc.in/srini-ana/lecture11"], ["Srinivasan L13: Massive stars", "https://www.astron-soc.in/srini-ana/lecture13"], ["OpenStax 22.1", "https://openstax.org/books/astronomy-2e/pages/22-1-evolution-from-the-main-sequence-to-red-giants"], ["OpenStax 23.1", "https://openstax.org/books/astronomy-2e/pages/23-1-the-death-of-low-mass-stars"], ["INAO 2025 solutions", "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2025/02/INAO2025-Solution-20250219.pdf"], ["8.282J PS9", "https://ocw.mit.edu/courses/8-282j-introduction-to-astronomy-spring-2006/resources/ps9/"], ["Stellarium Web", "https://stellarium-web.org/"]]}, {"id": "AC12", "t": "Astronomy 12 · Galaxies, expansion and your final project", "steps": [["Watch (25 min)", "NPTEL Lecture 24 “Galaxies and the Expanding Universe”, or Yale Lecture 16 “Hubble’s Law and the Big Bang”."], ["Read (10 min)", "OpenStax 26.4 and 26.5, and the 8.282J note “Evolution of the Scale Factor and the Hubble Constant”."], ["Solve (15 min)", "8.282J PS12 #6 “A Simple Determination of the Hubble Law” and PS13 #5 “H0, τ0, and ρcrit”."], ["Do (10 min)", "Siril Lab 11, final project: measure the same five things on your earlier result and your new one: background noise (bgnoise), mean FWHM, how many stars findstar detects, whether plate solving works, and the leftover gradient (corner minus centre median). Then write a one-page lab report."], ["Write", "2026-12-31_C12_galaxies-expansion-capstone.md"], ["Check", "Show that 1/H₀ has units of time, and explain why it equals the age of the universe only if the expansion rate has been constant."]], "lk": [["NPTEL 115105046 (IIT Kharagpur)", "https://archive.nptel.ac.in/courses/115/105/115105046"], ["Yale ASTR 160 L16: Hubble’s Law and the Big Bang", "https://oyc.yale.edu/astronomy/astr-160/lecture-16"], ["OpenStax 26.5", "https://openstax.org/books/astronomy-2e/pages/26-5-the-expanding-universe"], ["8.282J note: Hubble constant", "https://ocw.mit.edu/courses/8-282j-introduction-to-astronomy-spring-2006/resources/hubble/"], ["8.282J PS12", "https://ocw.mit.edu/courses/8-282j-introduction-to-astronomy-spring-2006/resources/ps12/"], ["8.282J PS13", "https://ocw.mit.edu/courses/8-282j-introduction-to-astronomy-spring-2006/resources/ps13/"]]}];
+const GEMU={"id": "AC4", "t": "Astronomy 4 · Meteors and the Geminids", "steps": [["Read (20 min)", "The IMO 2026 meteor-shower calendar (the Geminids and Ursids entries, and the Moon phases) and OpenStax 14.1 “Meteors”."], ["Solve (25 min)", "Convert IMO’s peak (14 Dec, 14h UT) and its window of past peaks (13 Dec 21h – 14 Dec 18h UT) to IST. Find the radiant’s highest altitude from Bengaluru (φ = 13°N, δ = +33°) and its rising time from cos H₀ = −tan φ tan δ. Then the kinetic energy per gram of a meteoroid at 35 km/s. Answers: 19:30 IST; 02:30–23:30 IST; about 70° at about 02:15 IST; rises about 19:40 IST; about 6 × 10⁵ J/g."], ["Do (10 min)", "Stellarium Web: set Bengaluru, 02:30 IST on 14 Dec. Find Castor, near the radiant, note its altitude and check that the Moon is down. Then find Kochab, near the Ursid radiant, and note how high it ever gets (about 27°)."], ["Write", "2026-12-13_C04_meteors-geminids-count.md"], ["Check", "IMO gives a ZHR of 150, yet you will count far fewer. Give two reasons. Why is IMO’s peak time (19:30 IST) a poor time to watch from India?"]], "lk": [["IMO 2026 calendar", "https://www.imo.net/files/meteor-shower/cal2026.pdf"], ["OpenStax 14.1", "https://openstax.org/books/astronomy-2e/pages/14-1-meteors"], ["Stellarium Web", "https://stellarium-web.org/"]]};
+const OBSU={"id": "OBS", "t": "Geminids watch (02:30–03:15)", "mins": 45, "steps": [["Set up", "Somewhere dark, lie back and look about halfway up the sky. No phone screen: your eyes take about 20 minutes to adapt."], ["Count", "Three 15-minute blocks. Count Geminids (trails that trace back to Gemini) and other meteors separately, and note any cloud."], ["Write", "Add the counts to 2026-12-13_C04_meteors-geminids-count.md."], ["Backup", "Cloudy? The night of 14→15 Dec after about 22:00 IST is the next best."]], "lk": [["IMO: how to watch meteors", "https://imo.net/observations/methods/visual-observation/"]]};
+const ABON=[{"id": "AB1", "after": "AC1", "t": "Astronomy bonus 1 · Ancient distances (Problem Set 1)", "steps": [["Watch", "NPTEL Lecture 1 “Introduction” (from the course page)."], ["Read", "OpenStax 19.1 “Fundamental Units of Distance”."], ["Solve", "8.282J PS1 #1–#2 (Aristarchus’ methods for the Moon and the Sun) and #4 “Distances to the Four Closest Stars”."], ["Do", "Finish Lab 0 on every sequence: seqheader <sequence> EXPTIME GAIN CCD-TEMP XPIXSZ FOCALLEN -out=headers.csv. Decide which labs your frames allow."], ["Write", "2026-12-08_B01_ancient-distances-ps1.md"], ["Check", "Aristarchus measured the Sun–Moon angle at quarter Moon. Why does a tiny error in an angle near 90° become a huge error in the Sun’s distance?"]], "lk": [["NPTEL 115105046 (IIT Kharagpur)", "https://archive.nptel.ac.in/courses/115/105/115105046"], ["OpenStax 19.1", "https://openstax.org/books/astronomy-2e/pages/19-1-fundamental-units-of-distance"], ["8.282J PS1", "https://ocw.mit.edu/courses/8-282j-introduction-to-astronomy-spring-2006/resources/ps1/"]]}, {"id": "AB2", "after": "AC2", "t": "Astronomy bonus 2 · Kepler’s laws to weigh planets and stars", "steps": [["Watch", "Yale ASTR 160 Lecture 2 “Planetary Orbits”."], ["Read", "The 8.282J note “Kepler Problem” and Tatum Ch. 9 “The Two Body Problem in Two Dimensions”."], ["Solve", "8.282J PS2 #3 “Mass of Jupiter”, #4 “Black Hole at the Center of our Galaxy” and #5 “Geosynchronous Satellite”; INAO 2025 Q4, with solutions. Read Computational Set 1’s solution as a worked Kepler problem."], ["Do", "Stellarium Web: step the Moon at 21:00 IST from 9 to 24 Dec. Log its phase, and its setting times on 13 and 14 Dec, to confirm it is down during the Geminid watch."], ["Write", "2026-12-10_B02_kepler-masses.md"], ["Check", "Why does timing a moon’s orbit around Jupiter give Jupiter’s mass but almost nothing about the moon’s?"]], "lk": [["Yale ASTR 160 L2: Planetary Orbits", "https://oyc.yale.edu/astronomy/astr-160/lecture-2"], ["8.282J note: Kepler Problem", "https://ocw.mit.edu/courses/8-282j-introduction-to-astronomy-spring-2006/resources/kepler_prob/"], ["8.282J PS2", "https://ocw.mit.edu/courses/8-282j-introduction-to-astronomy-spring-2006/resources/ps2/"], ["INAO 2025 solutions", "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2025/02/INAO2025-Solution-20250219.pdf"], ["Stellarium Web", "https://stellarium-web.org/"]]}, {"id": "AB3", "after": "AC3", "t": "Astronomy bonus 3 · Seeing, sampling and frame selection", "steps": [["Read", "Siril’s Dynamic PSF page (FWHM = 2σ√(2 ln 2)) and the Las Cumbres Observatory seeing activity."], ["Solve", "8.282J PS4 #2 “Three-Slit Diffraction Problem” and #6 “Short Optics Problems”."], ["Do", "Dynamic PSF (Ctrl+F6), then findstar: get the mean FWHM in arcsec and check the sampling. Run binxy 2 and measure again. In the sequence Plot tab, plot FWHM and roundness against frame number and deselect the worst frames."], ["Write", "2026-12-12_B03_seeing-sampling.md"], ["Check", "After binxy 2 the FWHM in pixels halves, but in arcseconds it stays the same. Why, and when does binning make sense?"]], "lk": [["Siril: Dynamic PSF", "https://siril.readthedocs.io/en/latest/Dynamic-PSF.html"], ["LCO: astronomical seeing", "https://lco.global/education/activities/astronomical-seeing-how-good-are-the-observing-conditions/"], ["8.282J PS4", "https://ocw.mit.edu/courses/8-282j-introduction-to-astronomy-spring-2006/resources/ps4/"]]}, {"id": "AB4", "after": "AC5", "t": "Astronomy bonus 4 · Your camera’s read noise and dark current", "steps": [["Read", "Caltech Ay 105 “CCD Characteristics II”."], ["Solve", "Show that Var(A − B) = 2σ² for two independent frames, so read noise = σ_diff/√2."], ["Do", "Lab 1: subtract one bias from another (isub, in 32-bit so negative values aren’t clipped) and run stat on a central box: read noise = σ/√2 in ADU. Lab 3: (mean of master dark − mean of master bias) ÷ exposure = dark current in ADU/s/px. Count hot pixels with find_hot."], ["Write", "2026-12-16_B04_read-noise-dark-current.md"], ["Check", "Why measure read noise on the difference of two biases instead of on one bias frame?"]], "lk": [["Caltech Ay 105: CCD Characteristics II", "https://sites.astro.caltech.edu/~lah/ay105/pdf/expt_ccd2.pdf"], ["Siril commands", "https://siril.readthedocs.io/en/stable/Commands.html"]]}, {"id": "AB5", "after": "AC6", "t": "Astronomy bonus 5 · Gain: from pixel counts to electrons", "steps": [["Read", "The gain section of the Caltech lab, and Sheffield “The CCD Equation”."], ["Solve", "Derive g = s/(σ²_s − r²) from Poisson statistics in electrons."], ["Do", "Lab 2: take two bias-subtracted flats with the same exposure. s = mean of a central box; σ²_s = σ(flat1 − flat2)²/2; g = s/(σ²_s − r²). Compare with the header’s GAIN or EGAIN, then compare one frame’s sky electrons per pixel with r²."], ["Write", "2026-12-18_B05_gain-noise-regime.md"], ["Check", "What inequality between sky electrons per pixel and read noise makes a frame sky-limited, and what does that mean for shorter exposures?"]], "lk": [["Caltech Ay 105: CCD Characteristics II", "https://sites.astro.caltech.edu/~lah/ay105/pdf/expt_ccd2.pdf"], ["Sheffield: The CCD Equation", "https://vikdhillon.staff.shef.ac.uk/teaching/phy217/detectors/phy217_det_ccdeqn.html"]]}, {"id": "AB6", "after": "AC7", "t": "Astronomy bonus 6 · Spectral lines and the Doppler effect", "steps": [["Watch", "MIT 8.286 Lecture 3 “The Doppler Effect and Special Relativity”, the first 30 minutes."], ["Read", "OpenStax 5.6 “The Doppler Effect” and the 8.282J note “Spectroscopic Notation”."], ["Solve", "INAO 2025 Q6 (Doppler shifts), with solutions. 8.282J PS3 #2 “Doppler Effect” and #3 “Determination of the AU from Doppler Shifts”."], ["Do", "Run SPCC again with the white reference G2V, then pcc. Compare both sets of coefficients with session 7’s."], ["Write", "2026-12-20_B06_spectra-doppler.md"], ["Check", "A planet makes its star’s radial velocity swing by ±K. Why does the Doppler method give only a minimum planet mass?"]], "lk": [["MIT 8.286 L3: Doppler effect", "https://ocw.mit.edu/courses/8-286-the-early-universe-fall-2013/resources/lecture-3-the-doppler-effect-and-special-relativity/"], ["OpenStax 5.6", "https://openstax.org/books/astronomy-2e/pages/5-6-the-doppler-effect"], ["INAO 2025 solutions", "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2025/02/INAO2025-Solution-20250219.pdf"], ["8.282J PS3", "https://ocw.mit.edu/courses/8-282j-introduction-to-astronomy-spring-2006/resources/ps3/"]]}, {"id": "AB7", "after": "AC8", "t": "Astronomy bonus 7 · Precision photometry and transiting planets", "steps": [["Watch", "Yale ASTR 160 Lecture 5 “Planetary Transits”."], ["Read", "Siril’s Photometry tutorial (a WASP-152 transit) and its Light curves page."], ["Solve", "OpenStax Ch. 17 “Figuring for Yourself” Ex. 35, 36 and 38; 8.282J PS5 #2 “Short Answer Questions on Magnitudes”."], ["Do", "Full Lab 7: measure 10–20 unsaturated stars and plot m_inst against m_cat (slope about 1; offset = zero point; scatter = precision). If your data is one long run on one field, plot a constant star with light_curve."], ["Write", "2026-12-22_B07_precision-photometry.md"], ["Check", "If a planet dims its star by 1%, how many detected photons give a 10σ detection if photon noise is the only noise?"]], "lk": [["Yale ASTR 160 L5: Planetary Transits", "https://oyc.yale.edu/astronomy/astr-160/lecture-5"], ["Siril: Photometry tutorial", "https://siril.org/tutorials/photometry/"], ["Siril: Light curves", "https://siril.readthedocs.io/en/stable/photometry/lightcurves.html"], ["OpenStax Ch. 17 problems", "https://openstax.org/books/astronomy-2e/pages/17-figuring-for-yourself"], ["8.282J PS5", "https://ocw.mit.edu/courses/8-282j-introduction-to-astronomy-spring-2006/resources/ps5/"]]}, {"id": "AB8", "after": "AC10", "t": "Astronomy bonus 8 · Timed self-test 1 (MIT Quiz 1)", "steps": [["Solve (45 min)", "MIT 8.282J Quiz 1 (2005) under exam conditions, closed book, on the questions whose topics you have studied. Then mark it with the official solutions."], ["Do (5 min)", "In Stellarium Web, find when M42 crosses the meridian on 26 Dec and how high it is then. Check against 90° − (φ − δ), about 72°."], ["Write", "2026-12-26_B08_quiz1-selftest.md"], ["Check", "Sort every lost mark into concept, algebra or units, and name the session each one sends you back to."]], "lk": [["8.282J Quiz 1 (2005)", "https://ocw.mit.edu/courses/8-282j-introduction-to-astronomy-spring-2006/resources/q1_05/"], ["Quiz 1 solutions", "https://ocw.mit.edu/courses/8-282j-introduction-to-astronomy-spring-2006/resources/q1_05_soln/"], ["Stellarium Web", "https://stellarium-web.org/"]]}, {"id": "AB9", "after": "AC10", "t": "Astronomy bonus 9 · The Milky Way: rotation and dark matter", "steps": [["Watch", "Srinivasan Lecture 8 “Rotation of the Milky Way Galaxy”."], ["Read", "OpenStax 25.1 “The Architecture of the Galaxy” and 25.3 “The Mass of the Galaxy”."], ["Solve", "8.282J PS7 #4 “Model Galactic Rotation Curve” and #6 “Rotation Curve”; PS8 #2 “Oort Constants”."], ["Do", "Stellarium Web: for your dataset’s target, record RA/Dec, when and how high it crosses the meridian on 28 Dec, and its airmass then (about sec of the zenith angle). Compare with Orion."], ["Write", "2026-12-28_B09_milky-way-rotation.md"], ["Check", "From v²/r = GM(r)/r², show that a flat rotation curve means M(r) ∝ r, and explain why that points to dark matter."]], "lk": [["Srinivasan L8: Rotation of the Milky Way", "https://www.astron-soc.in/srini-ana/lecture8"], ["OpenStax 25.1", "https://openstax.org/books/astronomy-2e/pages/25-1-the-architecture-of-the-galaxy"], ["8.282J PS7", "https://ocw.mit.edu/courses/8-282j-introduction-to-astronomy-spring-2006/resources/ps7/"], ["8.282J PS8", "https://ocw.mit.edu/courses/8-282j-introduction-to-astronomy-spring-2006/resources/ps8/"], ["Stellarium Web", "https://stellarium-web.org/"]]}, {"id": "AB10", "after": "AC11", "t": "Astronomy bonus 10 · Timed self-test 2 (MIT Quiz 2)", "steps": [["Solve (50 min)", "MIT 8.282J Quiz 2 (2005) under exam conditions, then mark it with the official solutions."], ["Do (5 min)", "In Stellarium Web, switch the location to London and confirm Canopus never rises, then switch back."], ["Write", "2026-12-30_B10_quiz2-selftest.md"], ["Check", "Compare Quiz 1 and Quiz 2 by topic. Which block (instruments, stars, galaxies) gets your first hours after December?"]], "lk": [["8.282J Quiz 2 (2005)", "https://ocw.mit.edu/courses/8-282j-introduction-to-astronomy-spring-2006/resources/q2_05/"], ["Quiz 2 solutions", "https://ocw.mit.edu/courses/8-282j-introduction-to-astronomy-spring-2006/resources/q2_05_soln/"], ["Srinivasan L18: Supernovae and Neutron Stars", "https://www.astron-soc.in/srini-ana/lecture18"]]}];
+const ACONT=[["Finish MIT 8.282J", "All remaining problem sets (PS1–PS13) in lecture order, other years’ quizzes with solutions, then the 2002 final with solutions as your final exam.", [["2002 final with solutions", "https://ocw.mit.edu/courses/8-282j-introduction-to-astronomy-spring-2006/resources/final_02_soln/"], ["8.282J exams", "https://ocw.mit.edu/courses/8-282j-introduction-to-astronomy-spring-2006/pages/exams/"]]], ["Calculus-level video pass", "NPTEL 115105046 Lectures 1–25: celestial mechanics, fluids and radiation, stars, compact objects and galaxies.", [["NPTEL 115105046 (IIT Kharagpur)", "https://archive.nptel.ac.in/courses/115/105/115105046"]]], ["Interstellar medium, the Milky Way and galaxies", "8.282J lectures 29–35 through PS10–PS12, Srinivasan L5–L7 and L9, OpenStax Ch. 20 and 25–28.", [["Srinivasan series", "https://www.astron-soc.in/srini-ana/lecture-series"]]], ["Stars to compact objects", "Srinivasan L3, L10 and L12–L25: relativity, white dwarfs, supernovae, pulsars, black holes, neutron-star binaries.", [["Srinivasan series", "https://www.astron-soc.in/srini-ana/lecture-series"]]], ["Frontier topics", "Yale ASTR 160 L4–L15 with Midterm 1 (with solutions) and Midterm 2 solutions, then the gravitational-wave lectures.", [["Yale ASTR 160", "https://oyc.yale.edu/astronomy/astr-160"]]], ["Cosmology", "MIT 8.286 (Alan Guth) L1–L23 with its three solved quizzes; NPTEL L26–L40; Yale L16–L24.", [["MIT 8.286 lectures", "https://ocw.mit.edu/courses/8-286-the-early-universe-fall-2013/video_galleries/video-lectures/"]]], ["Remaining Siril labs", "Deconvolution (makepsf, rl), comparing rejection algorithms, the full dust and vignetting check, a light curve of a constant star.", [["Siril: deconvolution", "https://siril.readthedocs.io/en/latest/processing/deconvolution.html"]]], ["Observational theory in depth", "Astropy CCD Data Reduction Guide (read the text), UW ASTR 480 notes, MIT 12.409 handouts, Caltech Ay 105 CCD labs.", [["Astropy CCD guide", "https://www.astropy.org/ccd-reduction-and-photometry-guide/notebooks/00-00-Preface.html"]]], ["Harder problems", "Caltech Ay 20 problem sets and other years’ INAO papers with solutions.", [["Caltech Ay 20", "https://sites.astro.caltech.edu/~lah/ay20/index.html"]]], ["Textbook route (paid or library)", "Ryden & Peterson, Foundations of Astrophysics (best fit), or Zeilik & Gregory alongside 8.282J; Karttunen through an institutional login.", []], ["IISc pathway", "PH 217 Fundamentals of Astrophysics (Choudhuri), then the PH 3xx astrophysics electives.", [["IISc PH 217", "https://sites.google.com/view/skp-iisc/courses/ph-217"]]], ["Programmes", "NCRA’s Pulsar Observatory for Students; the Radio Astronomy Winter School once you’re in third year (or an exceptional second-year); IUCAA’s summer school.", [["NCRA students", "https://www.ncra.tifr.res.in/students/external-students"]]], ["After you learn some Python", "8.282J computational sets 1–3, Astropy notebooks, UW ASTR 480 assignments.", []]];
 const CF=[
- ['CF1','Recap','Reread where the story stands; write a one-page synopsis and a list of loose threads.'],
+ ['CF1','Where the story stands','Write a one-page synopsis of everything you’ve written so far, plus a list of loose threads to pick up.'],
  ['CF2','Outline','Outline the next arc in 5 to 8 beats and pick its central Stand battle.'],
  ['CF3','Stand sheets','Abilities, limits and A–E stat grades for this arc’s Stand users.'],
- ['CF4','Draft I','Draft the next chapter, part 1 (about 1,200 words).'],
- ['CF5','Draft II','Draft part 2 and end it on a hook.'],
- ['CF6','Battle logic','Every turn of the fight should follow from a rule set up earlier; fix the ones that do not.'],
- ['CF7','Revise and post','Revise, post the chapter and note ideas for the next one.']
+ ['CF4','Draft I','Write the next chapter, part 1 (about 1,200 words).'],
+ ['CF5','Draft II','Write part 2 and end it on a hook.'],
+ ['CF6','Battle logic','Every turn of the fight should follow from a rule set up earlier; rewrite the ones that don’t.'],
+ ['CF7','Revise','Revise the new chapter and jot down ideas for the next one.']
 ];
 const EVENTS={
- 6:[{t:'Day 1'}],
  7:[{t:'Survey',at:690,s:'Set an alarm for 10:30.'},{t:'Night travel',at:1260,s:'Download the bonus read below before you leave.'}],
- 13:[{t:'Geminids',s:'Geminids peak tonight (13→14 Dec). The crescent moon sets early, and the best hours are after midnight.'}],
- 21:[{t:'Ursids',s:'Ursids peak tonight; a bright moon will hide most of them.'}],
- 24:[{t:'Full moon',s:'Full moon: a poor night for faint targets.'}],
+ 13:[{t:'Geminids',s:'Geminids tonight. From India the best window is 02:30–03:15 IST on Monday 14 Dec, with the radiant high and no Moon. If it’s cloudy, try the night of 14→15 Dec after about 22:00.'}],
+ 22:[{t:'Ursids',s:'Ursids peak at 03:30 IST on 23 Dec, but under a 96%-lit Moon and low in India’s sky: not worth staying up for.'}],
+ 24:[{t:'Full moon',s:'Full moon (a supermoon) at 06:58 IST: a poor night for faint targets.'}],
  25:[{t:'Christmas'}],
  31:[{t:'Last day',s:'Last day of the plan. New Year’s Eve.'}]
 };
 const NOTES={
- 6:['Start the film by 15:00 so Monday’s 11:30 survey stays easy. The film ends where The Two Towers begins, so tonight’s chapter follows straight on.'],
  7:['Short pieces only. Download something to read on the journey before you leave.']
 };
 
 /* ---------------- units ---------------- */
-const U={},IT={},L={watch:[],film:[],doc:[],dnote:[],read:[],manga:[],write:[],code:[],astro:[],gem:[],obs:[]};
+const U={},IT={},L={watch:[],film:[],doc:[],dnote:[],read:[],manga:[],write:[],code:[],astro:[],gem:[],obs:[],abonus:[]};
 const ENT=new Set(['watch','film','read','manga','write']);
 function add(lane,it,u){u.lane=lane;u.item=it.id;U[u.id]=u;L[lane].push(u);(it.units||(it.units=[])).push(u)}
 WATCH.forEach(it=>{IT[it.id]=it;it.kind='series';let k=0;it.parts.forEach(([p,n,m])=>{const named=Array.isArray(n),arr=named?n:Array(n).fill(m);arr.forEach((mins,j)=>add('watch',it,{id:it.id+'.'+k++,mins,part:p,ep:j+1,named,multi:arr.length>1}))})});
@@ -508,10 +526,9 @@ DOCS.forEach(it=>{IT[it.id]=it;it.kind='doc';add('doc',it,{id:it.id,mins:it.m});
 NOVELS.forEach(it=>{IT[it.id]=it;if(it.ch){it.kind='tt';it.ch.forEach((c,j)=>add('read',it,{id:it.id+'.'+j,words:it.w/it.ch.length,mins:30,ch:c}))}else{it.kind='pct';for(let j=0;j<20;j++)add('read',it,{id:it.id+'.'+j,words:it.w/20,mins:30,p0:j*5,p1:j*5+5})}});
 MANGA.forEach(it=>{IT[it.id]=it;if(it.blocks){it.kind='blocks';for(let j=0;j<it.blocks;j++)add('manga',it,{id:it.id+'.'+j,mins:it.m,ep:j+1})}else{it.kind='ch';for(let j=0;j<it.n;j++)add('manga',it,{id:it.id+'.'+j,mins:it.m,ch:it.from+j})}});
 function sess(lane,rows,mk){rows.forEach(r=>{const it=mk(r);it.kind='session';IT[it.id]=it;add(lane,it,{id:it.id,mins:(typeof r[r.length-1]==='number'?r[r.length-1]:60)})})}
-sess('code',CODE,([id,lang,ti,d])=>({id,t:lang+' '+id.slice(1)+' · '+ti,d,cs:lang}));
-sess('astro',ASTRO,([id,c,d])=>({id,t:c,d,cs:'Astro notes'}));
-sess('gem',[GEMU],([id,c,d])=>({id,t:c,d,cs:'Astro notes'}));
-sess('obs',[OBSU],([id,c,d])=>({id,t:c,d,cs:'Geminids'}));
+sess('code',CODE,([id,lang,ti,d,at])=>({id,t:lang+' '+id.replace(/^\D+/,'')+' · '+ti,d,cs:lang,at}));
+function sessO(lane,rows,cs){rows.forEach(r=>{const it=Object.assign({kind:'session',cs},r);IT[it.id]=it;add(lane,it,{id:it.id,mins:r.mins||60})})}
+sessO('astro',ASTRO,'Astronomy');sessO('gem',[GEMU],'Astronomy');sessO('obs',[OBSU],'Geminids');sessO('abonus',ABON,'Astronomy bonus');
 sess('write',CF,([id,c,d])=>({id,t:'Chrono Fate · '+c,d,cs:'Chrono Fate'}));
 const sum=us=>us.reduce((s,u)=>s+u.mins,0);
 function split(us){let e=0,s=0;us.forEach(u=>{if(ENT.has(u.lane))e+=u.mins;else s+=u.mins});return[e,s]}
@@ -525,31 +542,34 @@ function plan(done,off,park,RD){
  for(const id in done){const u=U[id],x=dd(id);if(u&&x>=FIRST&&x<T)P.days[x].log.push(u)}
  const Q={};for(const ln in L)Q[ln]=L[ln].filter(u=>{const x=dd(u.id);if(!x&&park[u.item])return false;return !x||x>=T});
  if(T>GEM){Q.astro=Q.gem.concat(Q.astro);Q.gem=[];Q.obs=[]}
- const placed=new Set(),isTo=u=>dd(u.id)>=T,free=ln=>Q[ln].filter(u=>!placed.has(u.id));
+ const placed=new Set(),pday={},isTo=u=>dd(u.id)>=T,free=ln=>Q[ln].filter(u=>!placed.has(u.id));
+ const preOK=(u,d)=>!u.after||!!done[u.after]||(pday[u.after]!=null&&pday[u.after]<d);
  function take(ln,cap,o){o=o||{};if(cap<=0)return[];const out=[],tol=Math.max(8,cap*.1);let used=0;
   for(const u of Q[ln]){if(placed.has(u.id))continue;
    if(!out.length&&u.mins>cap+tol){if(!o.strict)out.push(u);break}
    if(used+u.mins<=cap+tol){out.push(u);used+=u.mins}else break}
   if(!o.peek)out.forEach(u=>placed.add(u.id));return out}
  const B=(slot,units,x)=>Object.assign({slot,units},x||{});
- for(let d=T;d<=LAST;d++){const D=P.days[d];if(D.off)continue;const bl=[];let eLane='',eb=null;
+ for(let d=T;d<=LAST;d++){const D=P.days[d];if(D.off)continue;const bl=[];let eLane='',eb=null,wday=false;
   if(d===LIGHT)bl.push(B('watch',take('watch',72,{strict:true})));
   else if(MOVIE.includes(d)&&free('film').length){D.type='movie';const f=free('film')[0];placed.add(f.id);bl.push(B('film',[f]))}
   else bl.push(B('watch',take('watch',120)));
   if(D.type==='movie')bl.push(B('read',take('read',30)));
-  else if(D.type==='std'){if((D.w===1||D.w===4)&&free('write').length)bl.push(B('write',take('write',60)));else bl.push(B('read',take('read',60)))}
+  else if(D.type==='std'){bl.push(B('read',take('read',60)));if((D.w===1||D.w===4)&&free('write').length){bl.push(B('write',take('write',60)));wday=true}}
   if(D.type==='light')bl.push(B('edu',take('astro',30,{strict:true})));
   else if(DOCDAY.includes(d)&&free('doc').length){const x=free('doc')[0];placed.add(x.id);bl.push(B('doc',[x]));const n=U[x.id+'.n'];if(Q.dnote.includes(n)&&!placed.has(n.id)){placed.add(n.id);eb=B('edu',[n],{bonus:true})}}
   else if(d===GEM&&free('gem').length){bl.push(B('edu',take('gem',60)));eLane='gem'}
   else{const p=d%2?'astro':'code',o=d%2?'code':'astro';let e=take(p,60);eLane=p;if(!e.length){e=take(o,60);eLane=e.length?o:''}bl.push(B('edu',e))}
-  if(D.type==='std')bl.push(B('watch',take('watch',60,{peek:true}),{bonus:true,ahead:true}));
+  if(D.type==='std'&&!wday)bl.push(B('watch',take('watch',60,{peek:true}),{bonus:true,ahead:true}));
   const mg=take('manga',60);
   if(mg.length)bl.push(B('read',mg,{bonus:true,manga:true}));
   else if(D.type!=='light')bl.push(B('read',take('read',60,{peek:true}),{bonus:true,ahead:true}));
   if(eLane==='gem')bl.push(B('edu',take('obs',45),{bonus:true,obs:true}));
   else if(eb)bl.push(eb);
-  else if(eLane==='code'||eLane==='astro')bl.push(B('edu',take(eLane==='code'?'astro':'code',60,{peek:true}),{bonus:true,ahead:true}));
+  else if(eLane==='code'){const nb=free('abonus')[0];if(nb&&preOK(IT[nb.item],d)){placed.add(nb.id);bl.push(B('edu',[nb],{bonus:true}))}else bl.push(B('edu',take('astro',60,{peek:true}),{bonus:true,ahead:true}))}
+  else if(eLane==='astro')bl.push(B('edu',take('code',60,{peek:true}),{bonus:true,ahead:true}));
   D.blocks=bl.filter(b=>b.units.length);
+  D.blocks.forEach(b=>{if(!b.ahead)b.units.forEach(u=>{if(pday[u.id]==null)pday[u.id]=d})});
   if(d===T){D.blocks.forEach(b=>{if(b.ahead)b.units.forEach(u=>{if(isTo(u))placed.add(u.id)})});
    const ex=[];for(const ln in Q)for(const u of Q[ln])if(!placed.has(u.id)&&isTo(u)){ex.push(u);placed.add(u.id)}
    if(ex.length)D.blocks.push(B('extra',ex,{bonus:true}))}
@@ -580,14 +600,16 @@ function subLabel(it,us){const a=us[0],z=us[us.length-1];switch(it.kind){
 function resume(it,u){switch(it.kind){case'series':return u.named?(u.multi?u.part+' '+u.ep:u.part):(u.part?u.part+' ':'')+'E'+u.ep;case'tt':return u.ch;case'pct':return u.p0+'%';case'ch':return 'ch. '+u.ch;case'blocks':return 'part '+u.ep;default:return''}}
 const pipLbl=u=>u.ch!=null?(typeof u.ch==='string'?u.ch.split(' ')[0]:u.ch):u.p1!=null?u.p1+'%':u.ep||'·';
 const PARKABLE=new Set(['series','film','doc','tt','pct','ch','blocks']);
-const LANE={watch:'Watch',film:'Film night',read:'Read',write:'Write',edu:'Study',doc:'Documentary',extra:'Logged extra'};
+const LANE={watch:'Watch',film:'Film night',read:'Read',write:'Writing',edu:'Study',doc:'Documentary',extra:'Logged extra'};
 
 /* ---------------- state ---------------- */
 const LSK='hol1226-state-v1',DRX=/^2026-12-(0[6-9]|[12]\d|3[01])$/;
-function norm(x){const o={v:2,done:{},off:{},wake:{},park:{},wpm:600,pal:'plum',ts:0};if(!x||typeof x!=='object')return o;
- if(x.done&&typeof x.done==='object')for(const id in x.done){const v=x.done[id];if(U[id]&&typeof v==='string'&&DRX.test(v))o.done[id]=v}
- if(x.off&&typeof x.off==='object')for(const k in x.off){const v=x.off[k];if(DRX.test(k)&&(v==='hangout'||v==='off'))o.off[k]=v}
- if(x.wake&&typeof x.wake==='object')for(const k in x.wake){const v=+x.wake[k];if(DRX.test(k)&&v>=9&&v<=13)o.wake[k]=v}
+const WAKES=[9,10,11,12,13];
+function norm(x){const o={v:2,done:{},off:{},wake:{},park:{},wpm:600,pal:'plum',wakeDef:10,ts:0};if(!x||typeof x!=='object')return o;
+ if(x.done&&typeof x.done==='object')for(const id in x.done){const v=x.done[id];if(U[id]&&typeof v==='string'&&DRX.test(v))o.done[id]=+v.slice(8,10)<FIRST?K(FIRST):v}
+ if(x.off&&typeof x.off==='object')for(const k in x.off){const v=x.off[k];if(DRX.test(k)&&+k.slice(8,10)>=FIRST&&(v==='hangout'||v==='off'))o.off[k]=v}
+ if(x.wake&&typeof x.wake==='object')for(const k in x.wake){const v=+x.wake[k];if(DRX.test(k)&&+k.slice(8,10)>=FIRST&&WAKES.includes(v))o.wake[k]=v}
+ if(WAKES.includes(+x.wakeDef))o.wakeDef=+x.wakeDef;
  if(x.park&&typeof x.park==='object')for(const k in x.park)if(IT[k]&&x.park[k])o.park[k]=1;
  if(WPMS.includes(+x.wpm))o.wpm=+x.wpm;
  if(PALS.includes(x.pal))o.pal=x.pal;
@@ -604,34 +626,34 @@ const SHORT={saving:['Saving…',''],fbsynced:['Synced',''],fbconn:['Connecting�
 /* ---------------- render ---------------- */
 const ln=(c,g,t)=>'<span class="ln '+c+'"><i>'+g+'</i>'+t+'</span>';
 const nwj=s=>s.split(' · ').map(x=>'<span class="nw">'+esc(x)+'</span>').join(' · ');
-function cellLines(D){let h='';const has={w:0,r:0,e:0};
+function cellLines(D){let h='';const has={w:0,r:0,x:0,e:0};
  D.blocks.filter(b=>!b.bonus).forEach(b=>{const g=groups(b.units),it=IT[g[0].item];
   if(b.slot==='film'){h+=ln('w','★',esc(it.s).replace(/ (\S+ \S+)$/,' <span class="nw">$1</span>'));has.w=1}
   else if(b.slot==='watch'){h+=ln('w','▶',esc(it.s)+' '+nwj(epLabel(g[0].us))+(g.length>1?' +':''));has.w=1}
   else if(b.slot==='read'){h+=ln('r','■',esc(it.s));has.r=1}
-  else if(b.slot==='write'){h+=ln('r','✎','Chrono Fate');has.r=1}
+  else if(b.slot==='write'){h+=ln('x','✎','Chrono Fate');has.x=1}
   else{h+=ln('e','◆',esc(b.slot==='doc'?'Doc: '+it.s:it.cs||it.s||it.t));has.e=1}});
  return[h,has]}
 function renderCal(P){
  let h=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].map(w=>'<span class="wd">'+w+'</span>').join('');
  h+='<span class="day out" aria-hidden="true"></span>';
  for(let d=1;d<FIRST;d++)h+='<span class="day pre" aria-hidden="true"><span class="top"><span class="dn">'+d+'</span>'+(d===P.RD?'<span class="now">Today</span>':'')+'</span></span>';
- for(let d=FIRST;d<=LAST;d++){const D=P.days[d],st=stat(D,P),[tn,tc]=typeOf(D,P),ev=(EVENTS[d]||[])[0];let body='',has={w:0,r:0,e:0},aria=WDN[D.w]+' '+d+' December, '+tn;
+ for(let d=FIRST;d<=LAST;d++){const D=P.days[d],st=stat(D,P),[tn,tc]=typeOf(D,P),ev=(EVENTS[d]||[])[0];let body='',has={w:0,r:0,x:0,e:0},aria=WDN[D.w]+' '+d+' December, '+tn;
   if(D.off==='hangout'){body='<span class="blk">HANGOUT</span>'}
   else if(D.off){body='<span class="blk">DAY OFF</span>'}
-  else if(d<P.T){const[e,s]=split(D.log);if(D.log.length){body=ln('w','▶',esc(dur(e)+' logged'))+ln('e','◆',esc(dur(s)+' study'));has={w:e>0,r:0,e:s>0}}else body='<span class="xp">Nothing ticked</span>'}
+  else if(d<P.T){const[e,s]=split(D.log);if(D.log.length){body=ln('w','▶',esc(dur(e)+' logged'))+ln('e','◆',esc(dur(s)+' study'));has={w:D.log.some(u=>u.lane==='watch'||u.lane==='film'),r:D.log.some(u=>u.lane==='read'||u.lane==='manga'),x:D.log.some(u=>u.lane==='write'),e:s>0}}else body='<span class="xp">Nothing ticked</span>'}
   else{[body,has]=cellLines(D);aria+=', '+D.blocks.filter(b=>!b.bonus).map(b=>IT[b.units[0].item].t).join(', ')}
   const stp=st==='ok'?'<span class="stp">Done</span>':st==='part'?'<span class="stp part">Partial</span>':st==='exp'?'<span class="stp miss">Missed</span>':'';
-  h+='<button type="button" class="day c-'+tc+(stp&&d!==P.RD?' stamped':'')+(d===P.RD?' isnow':'')+'" data-d="'+d+'" aria-pressed="'+(d===SEL)+'" aria-label="'+esc(aria)+'"><span class="top"><span class="dn">'+d+'</span>'+(d===P.RD?'<span class="now">Today</span>':'')+(tc!=='reg'&&!D.off?'<span class="cls">'+(tc==='film'?'Film':'Light')+'</span>':'')+'</span>'+body+(ev?'<span class="ev">✦ '+esc(ev.t+(ev.at!=null?' '+hm(ev.at):''))+'</span>':'')+'<span class="ticks"><b class="'+(has.w?'w':'')+'"></b><b class="'+(has.r?'r':'')+'"></b><b class="'+(has.e?'e':'')+'"></b></span>'+stp+'</button>'}
+  h+='<button type="button" class="day c-'+tc+(stp&&d!==P.RD?' stamped':'')+(d===P.RD?' isnow':'')+'" data-d="'+d+'" aria-pressed="'+(d===SEL)+'" aria-label="'+esc(aria)+'"><span class="top"><span class="dn">'+d+'</span>'+(d===P.RD?'<span class="now">Today</span>':'')+(tc!=='reg'&&!D.off?'<span class="cls">'+(tc==='film'?'Film':'Light')+'</span>':'')+'</span>'+body+(ev?'<span class="ev">✦ '+esc(ev.t+(ev.at!=null?' '+hm(ev.at):''))+'</span>':'')+'<span class="ticks"><b class="'+(has.w?'w':'')+'"></b><b class="'+(has.r?'r':'')+'"></b><b class="'+(has.x?'x':'')+'"></b><b class="'+(has.e?'e':'')+'"></b></span>'+stp+'</button>'}
  h+='<span class="day out" aria-hidden="true"></span>'.repeat(3);
  $('#grid').innerHTML=h}
-function slotTimes(D,W){if(D.type==='light')return{watch:840,edu:990};
- if(D.type==='movie')return D.d===6?{edu:W+60,film:W+300,read:W+660}:{edu:W+60,read:W+300,film:Math.max(1170,W+540)};
- return{edu:W+60,doc:W+60,read:W+300,write:W+300,watch:Math.max(1200,W+570)}}
-function entries(D){const W=(S.wake[D.k]||10)*60,tm=slotTimes(D,W),end={},E=[];
+function slotTimes(D,W){if(D.type==='light')return{watch:Math.max(840,W+120),edu:Math.max(990,W+270)};
+ if(D.type==='movie')return{edu:W+60,read:W+300,film:Math.max(1170,W+540)};
+ return{edu:W+60,doc:W+60,write:W+210,read:W+300,watch:Math.max(1200,W+570)}}
+function entries(D){const W=(S.wake[D.k]||S.wakeDef)*60,tm=slotTimes(D,W),end={},E=[];
  D.blocks.forEach(b=>{if(b.bonus)return;const t=tm[b.slot]??W+60,m=sum(b.units);end[b.slot]=t+m;E.push({t,b,m})});
  D.blocks.forEach(b=>{if(!b.bonus)return;const m=sum(b.units);let t=null;
-  if(b.slot==='extra')t=null;else if(b.obs)t=1410;else if(D.type==='light'&&b.slot==='read')t=1290;
+  if(b.slot==='extra')t=null;else if(b.obs)t=1590;else if(D.type==='light'&&b.slot==='read')t=1290;
   else if(b.slot==='read')t=end.read??end.write??end.film??W+360;
   else if(b.slot==='watch')t=end.watch??end.film??1260;
   else t=end.edu??end.doc??W+120;
@@ -645,14 +667,14 @@ function entryHTML(x){
  const canPark=!x.log&&b.slot!=='extra';
  const body=groups(b.units).map(g=>{const it=IT[g.item],sub=subLabel(it,g.us);
   const pips=g.us.length>1&&g.us.length<=24?'<span class="pips">'+g.us.map(u=>'<button type="button" class="pip" data-p="'+u.id+'" aria-pressed="'+!!S.done[u.id]+'" aria-label="'+esc(it.t+' '+pipLbl(u))+'">'+esc(pipLbl(u))+'</button>').join('')+'</span>':'';
-  return '<span class="what">'+esc(it.t)+'</span>'+(sub?'<span class="sub">'+esc(sub)+'</span>':'')+pips+(canPark&&PARKABLE.has(it.kind)?'<button type="button" class="later" data-park="'+g.item+'" aria-label="'+esc('Move '+it.t+' to For later')+'">Later</button>':'')}).join('');
+  return '<span class="what">'+esc(it.t)+'</span>'+(sub?'<span class="sub">'+esc(sub)+'</span>':'')+(it.at?'<a class="vid" href="'+VID+'&t='+secs(it.at)+'s" target="_blank" rel="noopener">Open the video at '+it.at+' \u2197</a>':'')+(it.steps?'<ul class="steps">'+it.steps.map(([k,v])=>'<li><b>'+esc(k)+'</b> '+esc(v)+'</li>').join('')+'</ul>':'')+(it.lk?it.lk.map(([k,u])=>'<a class="vid" href="'+u+'" target="_blank" rel="noopener">'+esc(k)+' \u2197</a>').join(''):'')+pips+(canPark&&PARKABLE.has(it.kind)?'<button type="button" class="later" data-park="'+g.item+'" aria-label="'+esc('Move '+it.t+' to For later')+'">Later</button>':'')}).join('');
  const t=x.t==null?'<span class="tm">—</span>':'<span class="tm">'+hm(x.t)+(x.t>=1440?'<small>after midnight</small>':'')+'</span>';
  return '<li class="'+(b.bonus?'bonus':'')+(st==='true'?' done':'')+'">'+t+'<span><span class="ln1"><span class="lane">'+head+'</span><span class="dur">'+dur(x.m)+'</span>'+(b.ahead?'<span class="dur">· gets ahead</span>':'')+'</span>'+body+'</span><button type="button" class="chk" role="checkbox" aria-checked="'+st+'" data-u="'+ids.join(',')+'" aria-label="'+esc('Done: '+head)+'"><i></i></button></li>'}
 const STAT={ok:['Done','ok'],part:['Partly done','part'],exp:['Missed · nothing ticked','no'],open:['Not started','no'],sched:['Planned','sched'],hangout:['Hangout','off'],off:['Day off','off']};
 function renderDos(P){const D=P.days[SEL],[tn]=typeOf(D,P),st=stat(D,P),past=D.d<P.T;
- let h='<div class="dos-hd"><span class="code">DAY '+pad(D.d-5)+' OF 26</span><span class="tag">'+tn+'</span><h3>'+WDN[D.w]+' '+D.d+' December</h3></div>';
+ let h='<div class="dos-hd"><span class="code">DAY '+pad(D.d-FIRST+1)+' OF '+ND()+'</span><span class="tag">'+tn+'</span><h3>'+WDN[D.w]+' '+D.d+' December</h3></div>';
  h+='<div class="dos-meta"><span>Status: <b class="stat '+STAT[st][1]+'">'+STAT[st][0]+'</b></span>';
- if(!past&&!D.off&&D.type!=='light')h+='<span class="wake">Woke at <span class="seg" role="group" aria-label="Wake-up hour">'+[9,10,11,12,13].map(w=>'<button type="button" data-w="'+w+'" aria-pressed="'+((S.wake[D.k]||10)===w)+'">'+w+'</button>').join('')+'</span></span>';
+ if(!past&&!D.off)h+='<span class="wake">Woke at <span class="seg" role="group" aria-label="Wake-up hour for this day">'+WAKES.map(w=>'<button type="button" data-w="'+w+'" aria-pressed="'+((S.wake[D.k]||S.wakeDef)===w)+'">'+w+'</button>').join('')+'</span></span>';
  h+='</div>';
  const notes=(EVENTS[D.d]||[]).filter(e=>e.at==null&&e.s).map(e=>e.s).concat(!past&&!D.off?NOTES[D.d]||[]:[]);
  notes.forEach(t=>h+='<p class="note">'+esc(t)+'</p>');
@@ -682,35 +704,43 @@ function renderReg(P,B0){const C=coverage(P);
  $('#reg-watch').innerHTML='<table class="stack"><thead><tr><th>Title</th><th class="n">Rating</th><th class="n">Length</th><th class="n">Time</th><th>In this plan</th></tr></thead><tbody>'+W.map(it=>'<tr>'+tcell(it)+td('Rating',it.r?it.r+'/10':'—','n')+td('Length',it.kind==='film'||it.film?'Film':it.kind==='doc'?'Documentary':it.units.length+' eps','n')+td('Time',hrs(sum(it.units)),'n')+pcell(it)+'</tr>').join('')+'</tbody></table>';
  const R=[...NOVELS.slice(0,7),...MANGA,...NOVELS.slice(7)];
  $('#reg-read').innerHTML='<table class="stack"><thead><tr><th>Title</th><th class="n">Length</th><th class="n">Time at '+S.wpm+' wpm</th><th>In this plan</th></tr></thead><tbody>'+R.map(it=>'<tr>'+tcell(it)+td('Length',esc(it.w?'≈ '+Math.round(it.w/1000)+'k words':it.len),'n')+td('Time',hrs(sum(it.units)),'n')+pcell(it)+'</tr>').join('')+'</tbody></table>';
- const TR=[['Coding · Python, then Rust',['code'],'Even dates. Eight Python sessions from zero, then four Rust sessions that rebuild small pieces of Hyper Viewer.'],['Astronomy and astrophotography notes',['astro','gem'],'Odd dates, one Markdown file per session; the Geminids note is pinned to 13 Dec.'],['Documentaries',['doc'],'Sundays 20 and 27 Dec.'],['Chrono Fate',['write'],'Mondays and Thursdays, in place of the reading hour.']];
+ const TR=[['Coding · Python, then Rust',['code'],'Even dates. Two sessions revise lists, sets, tuples and dictionaries, six carry on with your course video up to hangman, then four Rust sessions rebuild small pieces of Hyper Viewer. The rest of the course waits under For later.'],['Astronomy · MIT 8.282J level',['astro','gem'],'Odd dates. Lectures (NPTEL, Srinivasan, Yale), readings, problems and Siril labs on your dataset, with a Markdown note and a check question each time. 13 Dec adds the Geminid watch.'],['Astronomy bonus hours',['abonus'],'Coding days, after the matching session: problem sets, the full detector labs and two timed MIT quizzes.'],['Documentaries',['doc'],'Sundays 20 and 27 Dec.'],['Chrono Fate (your fanfiction)',['write'],'Writing sessions on Mondays and Thursdays, in their own hour; reading carries on as usual.']];
  $('#reg-learn').innerHTML='<table class="stack"><thead><tr><th>Track</th><th class="n">Sessions</th><th class="n">Time</th><th>In this plan</th></tr></thead><tbody>'+TR.map(([t,lanes,nt])=>{const us=lanes.flatMap(l=>L[l]);let f=99,l=0,n=0;us.forEach(u=>{const c=C[u.item];if(c){n+=c.n;f=Math.min(f,c.f);l=Math.max(l,c.l)}});
   const txt=n?(f===l?f+' Dec':f+'–'+l+' Dec')+' · '+(n>=us.length?'all '+us.length:n+' of '+us.length):'Not reached by 31 Dec';
   return '<tr>'+td('Track','<span class="t">'+esc(t)+'</span><span class="nt">'+esc(nt)+'</span>','first')+td('Sessions',us.length,'n')+td('Time',hrs(sum(us)),'n')+td('In this plan','<span class="plan '+(n>=us.length?'full':n?'part':'none')+'">'+esc(txt)+'</span>')+'</tr>'}).join('')+'</tbody></table>';
  let cw=0,cr=0;for(let d=FIRST;d<=LAST;d++)B0.days[d].blocks.forEach(b=>{if(b.bonus)return;if(b.slot==='watch'||b.slot==='film')cw+=sum(b.units);if(b.slot==='read')cr+=sum(b.units)});
  $('#d-wl').textContent=Math.round(sum([...L.watch,...L.film,...L.doc])/60);$('#d-rl').textContent=Math.round(sum([...L.read,...L.manga])/60);
  $('#d-cw').textContent=Math.round(cw/60);$('#d-cr').textContent=Math.round(cr/60)}
-function renderLater(P){
- const ORDER=[...FILMS,...WATCH,...DOCS,...NOVELS,...MANGA].map(i=>i.id).concat(L.code.map(u=>u.item),L.gem.map(u=>u.item),L.astro.map(u=>u.item),L.write.map(u=>u.item));
+function renderCont(){const el=$('#acont');if(!el||el.childElementCount)return;el.innerHTML=ACONT.map(([t,d,lk])=>'<li><b>'+esc(t)+'.</b> '+esc(d)+(lk.length?' '+lk.map(([k,u])=>'<a class="vid" href="'+u+'" target="_blank" rel="noopener">'+esc(k)+' \u2197</a>').join(''):'')+'</li>').join('')}
+function renderLater(P){renderCont();
+ const ORDER=[...FILMS,...WATCH,...DOCS,...NOVELS,...MANGA].map(i=>i.id).concat(L.code.map(u=>u.item),L.gem.map(u=>u.item),L.astro.map(u=>u.item),L.abonus.map(u=>u.item),L.write.map(u=>u.item));
  const left={};P.left.forEach(u=>{if(u.lane==='obs'||u.lane==='dnote')return;(left[u.item]||(left[u.item]=[])).push(u)});
  Object.keys(S.park).forEach(id=>{if(IT[id])left[id]=IT[id].units.filter(u=>!S.done[u.id])});
- const rows=ORDER.filter(id=>left[id]&&left[id].length).map(id=>{const it=IT[id],us=left[id],started=it.units.some(u=>S.done[u.id]||!us.includes(u)),pk=!!S.park[id];
-  const from=it.kind==='session'?'Not reached':it.kind==='film'||it.kind==='doc'?'Not started':started?'From '+resume(it,us[0]):'Not started';
-  return '<tr>'+td('Item','<span class="t">'+esc(it.t)+'</span>','first')+td('Pick up',esc(from))+td('Time left',hrs(sum(us)),'n')+td('Why',pk?'<span class="plan park">Parked</span> <button type="button" class="btn ghost" data-unpark="'+id+'" aria-label="'+esc('Bring '+it.t+' back into the plan')+'">Bring back</button>':'<span class="plan none">Doesn\u2019t fit in December</span>')+'</tr>'});
+ const GRP={Python:'Python course',Rust:'Rust through Hyper Viewer',Astronomy:'Astronomy course','Astronomy bonus':'Astronomy bonus hours','Chrono Fate':'Chrono Fate'};
+ const row=(id,title,from,mins,pk)=>'<tr>'+td('Item','<span class="t">'+esc(title)+'</span>','first')+td('Pick up',esc(from))+td('Time left',hrs(mins),'n')+td('Why',pk?'<span class="plan park">Parked</span> <button type="button" class="btn ghost" data-unpark="'+id+'" aria-label="'+esc('Bring '+title+' back into the plan')+'">Bring back</button>':'<span class="plan none">Doesn\u2019t fit in December</span>')+'</tr>';
+ const rows=[],seen=new Set();
+ ORDER.forEach(id=>{const it=IT[id],us=left[id];if(!us||!us.length)return;
+  if(it.kind==='session'){if(seen.has(it.cs))return;seen.add(it.cs);
+   const ids=ORDER.filter(x=>IT[x].kind==='session'&&IT[x].cs===it.cs&&left[x]&&left[x].length);
+   rows.push(row(id,GRP[it.cs]||it.cs,'From '+it.t,sum(ids.flatMap(x=>left[x])),false));return}
+  const started=it.units.some(u=>S.done[u.id]||!us.includes(u)),pk=!!S.park[id];
+  rows.push(row(id,it.t,it.kind==='film'||it.kind==='doc'?'Not started':started?'From '+resume(it,us[0]):'Not started',sum(us),pk))});
  $('#later-tbl').innerHTML=rows.length?'<table class="stack"><thead><tr><th>Item</th><th>Pick up</th><th class="n">Time left</th><th>Why</th></tr></thead><tbody>'+rows.join('')+'</tbody></table>':'<p class="memo">Nothing left over: everything fits in December.</p>';
  const miss=[];for(let d=FIRST;d<=LAST;d++)if(stat(P.days[d],P)==='exp')miss.push(d);
  $('#missed').textContent=miss.length?'Days with nothing ticked: '+miss.map(d=>d+' Dec').join(', ')+'.':''}
 function renderTop(P,B0){let ok=0,e=0,s=0;for(let d=FIRST;d<=LAST;d++)if(stat(P.days[d],P)==='ok')ok++;
  for(const id in S.done){const u=U[id];if(!u)continue;if(ENT.has(u.lane))e+=u.mins;else s+=u.mins}
  let pe=0,ps=0;for(let d=FIRST;d<=LAST;d++){const m=dayMins(B0.days[d]);pe+=m.ce;ps+=m.cs}
- const RD=P.RD;$('#rate').textContent=ok+' / 26';
- $('#cstat').textContent=RD<FIRST?'Starts '+(RD===5?'tomorrow':'on 6 December'):RD>LAST?'Finished · '+ok+' of 26 days done':'Day '+(RD-5)+' of 26';
- $('#statusline').textContent=RD<FIRST?'STARTS '+(RD===5?'TOMORROW':'6 DEC')+' · 26 DAYS · 3–5 H WATCH AND READ · 1–2 H STUDY':RD>LAST?'DECEMBER IS DONE · SEE FOR LATER':'DAY '+(RD-5)+' OF 26 · '+(LAST-RD+1)+' DAYS LEFT';
+ const RD=P.RD,N=ND();$('#rate').textContent=ok+' / '+N;
+ $('#cstat').textContent=RD<FIRST?'Starts '+(RD===FIRST-1?'tomorrow':'on '+FIRST+' December'):RD>LAST?'Finished · '+ok+' of '+N+' days done':'Day '+(RD-FIRST+1)+' of '+N;
+ $('#statusline').textContent=RD<FIRST?'STARTS '+(RD===FIRST-1?'TOMORROW':FIRST+' DEC')+' · '+N+' DAYS · 3–5 H WATCH AND READ · 1–2 H STUDY':RD>LAST?'DECEMBER IS DONE · SEE FOR LATER':'DAY '+(RD-FIRST+1)+' OF '+N+' · '+(LAST-RD+1)+' DAYS LEFT';
  $('#pace-txt').textContent=S.wpm+' words a minute, about '+Math.round(S.wpm/5)+' pages an hour';
- $('#m-days').style.width=ok/26*100+'%';$('#m-days-v').textContent=ok+' / 26';
+ $('#m-days').style.width=ok/N*100+'%';$('#m-days-v').textContent=ok+' / '+N;
  $('#m-ent').style.width=Math.min(100,e/(pe||1)*100)+'%';$('#m-ent-v').textContent=dur(e);$('#m-ent-s').textContent='of about '+Math.round(pe/60)+' h planned at the minimum';
  $('#m-edu').style.width=Math.min(100,s/(ps||1)*100)+'%';$('#m-edu-v').textContent=dur(s);$('#m-edu-s').textContent='of about '+Math.round(ps/60)+' h planned at the minimum';
  document.querySelectorAll('button[data-pal]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.pal===S.pal));
- document.querySelectorAll('button[data-wpm]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.wpm===S.wpm))}
+ document.querySelectorAll('button[data-wpm]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.wpm===S.wpm));
+ document.querySelectorAll('button[data-wd]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.wd===S.wakeDef))}
 function render(){applyPace(S.wpm);document.documentElement.dataset.pal=S.pal;P=plan(S.done,S.off,S.park,realDay());if(!SEL)SEL=P.T;const B0=plan({},S.off,S.park,0);renderCal(P);renderDos(P);renderReg(P,B0);renderLater(P);renderTop(P,B0)}
 
 /* ---------------- actions ---------------- */
@@ -730,7 +760,8 @@ document.addEventListener('click',e=>{const el=e.target.closest('button,[data-d]
  if(el.matches('[data-unpark]')){const id=el.dataset.unpark;delete S.park[id];changed();toast('“'+IT[id].t+'” is back in the plan.');return}
  if(el.matches('[data-pal]')){S.pal=el.dataset.pal;changed();return}
  if(el.matches('[data-wpm]')){S.wpm=+el.dataset.wpm;changed();toast('Reading pace set to '+S.wpm+' words a minute. Book times and the plan updated.');return}
- if(el.matches('[data-w]')){const k=K(SEL),w=+el.dataset.w;if(w===10)delete S.wake[k];else S.wake[k]=w;changed();return}
+ if(el.matches('[data-w]')){const k=K(SEL),w=+el.dataset.w;if(w===S.wakeDef)delete S.wake[k];else S.wake[k]=w;changed();return}
+ if(el.matches('[data-wd]')){S.wakeDef=+el.dataset.wd;changed();toast('Usual wake-up set to '+(S.wakeDef<12?S.wakeDef+' am':S.wakeDef===12?'12 noon':(S.wakeDef-12)+' pm')+'. Days you changed by hand keep their own time.');return}
  if(el.matches('[data-nav]')){SEL=Math.min(LAST,Math.max(FIRST,SEL+ +el.dataset.nav));render();return}
  if(el.id==='b-hang'){setOff('hangout');return}
  if(el.id==='b-off'){setOff('off');return}
