@@ -138,6 +138,9 @@ main{max-width:1320px;margin:0 auto;padding:16px max(16px,env(safe-area-inset-ri
 .dos-hd h1 small{font:700 11px/1 var(--f-ui);letter-spacing:.1em;vertical-align:middle;margin-left:8px;padding:3px 6px;background:var(--band-ink);color:var(--band-acc)}
 .dos-meta{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;padding:9px 16px 10px;font:500 12.5px var(--f-ui);color:var(--ink-2)}
 .dos-meta .grp{display:inline-flex;flex-wrap:wrap;align-items:center;gap:8px}
+.logto select{box-sizing:border-box;min-height:32px;margin-left:4px;padding:3px 8px;border:1.4px solid var(--line);border-radius:0;background:var(--paper);color:var(--ink-2);font:700 11px var(--f-ui);letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
+.logto select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.logto.on select{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
 .dos-meta .seg button{min-width:36px;height:32px}
 .stat{font-weight:700}.stat.ok{color:var(--ok)}.stat.part{color:var(--part)}.stat.no{color:var(--miss)}.stat.off{color:var(--ev)}.stat.sched{color:var(--ink-strong)}
 .note{margin:12px 16px 0;padding:8px 12px;background:var(--paper-2);box-shadow:inset 3px 0 0 var(--ev);font-size:13.5px;line-height:1.45}
@@ -476,7 +479,7 @@ button.day.trip:hover{background:color-mix(in srgb,var(--trip) 13%,var(--paper))
   <ul class="proc">
    <li><b>Daily load.</b> Each day has a minimum of 3 h entertainment and 1 h study. Bonus blocks raise it to the ceiling of 5 h and 2 h. Anything past that is free time.</li>
    <li><b>Times follow your wake-up.</b> Set your usual time in <a href="#settings">Settings</a> (9 to 13; 12 is noon), and change any single day on its own page. Study starts about an hour after waking, writing after lunch on Mondays and Thursdays, reading in the afternoon, watching after dinner. Swap blocks freely: only the totals matter.</li>
-   <li><b>Tick what you finish.</b> Unticked work moves to the next free slot, because episodes and chapters have to stay in order. Work done early pulls the plan forward. Bonus blocks marked <i>gets ahead</i> are tomorrow’s work taken early.</li>
+   <li><b>Tick what you finish.</b> Unticked work moves to the next free slot, because episodes and chapters have to stay in order. Work done early pulls the plan forward. Bonus blocks marked <i>gets ahead</i> are tomorrow’s work taken early. Forgot to tick something on the day you did it? Set <i>Log ticks to</i> at the top of today’s page to that day, then tick it; the setting goes back to today when you reload.</li>
    <li><b>Not in the mood for something?</b> Press <i>Later</i> on it. It leaves the plan, the next thing moves up, and it waits under <a href="#later">For later</a> until you bring it back.</li>
    <li><b>Chennai, 8–21 December,</b> runs on unlimited 5G, so every day gets the full plan. If 5G drops out, mark that day <i>Stuck on 4G</i>: it then stays within your daily data (set in Settings), video you’ve downloaded costs nothing, and anything that doesn’t fit waits for the next day that can take it, its watch time becoming reading. Nothing is deleted. Downloads and the day-by-day view are on the <a href="#chennai">Chennai</a> page.</li>
    <li><b>Film nights</b> are 12 and 19 December. If a film night’s data can’t cover the film and it isn’t downloaded, it moves to 22 or 26 December, at home. <b>Documentaries</b> run on Sundays 20 and 27 December (30 December if one slips) and count as study.</li>
@@ -975,6 +978,8 @@ function renderDay(P){const D=P.days[SEL],[tn]=typeOf(D,P),st=stat(D,P),past=D.d
  let h='<div class="dos-hd"><span class="code">DAY '+pad(D.d-FIRST+1)+' OF '+ND()+'</span><span class="tags">'+(D.trip?'<span class="tag trip">Chennai</span>':'')+'<span class="tag">'+tn+'</span></span><h1 id="day-h">'+WDN[D.w]+' '+D.d+' December'+(isNow?'<small>Today</small>':'')+'</h1></div>';
  h+='<div class="dos-meta"><span>Status: <b class="stat '+STAT[st][1]+'">'+STAT[st][0]+'</b></span>';
  if(!past&&!D.off)h+='<span class="grp">Woke at <span class="seg" role="group" aria-label="Wake-up hour for this day">'+WAKES.map(w=>'<button type="button" data-w="'+w+'" aria-pressed="'+((S.wake[D.k]||S.wakeDef)===w)+'">'+w+'</button>').join('')+'</span></span>';
+ if(!past&&P.T>FIRST){const T=P.T,L=logDay();let o='';for(let d=T;d>=Math.max(FIRST,T-13);d--)o+='<option value="'+(d===T?0:d)+'"'+(d===L?' selected':'')+'>'+(d===T?'Today, '+d+' Dec':d===T-1?'Yesterday, '+d+' Dec':d+' Dec')+'</option>';
+  h+='<span class="grp logto'+(L!==T?' on':'')+'"><label>Log ticks to <select data-logto aria-label="Day your ticks are logged to">'+o+'</select></label></span>'}
  if(D.trip)h+='<span class="grp"><button type="button" class="tg" data-wifi="'+D.d+'" aria-pressed="'+netOn(D.d)+'">'+(S.g5?'Stuck on 4G ':'WiFi ')+(isNow?'today':'this day')+'</button></span>';
  $('#d-head').innerHTML=h+'</div>';
  let m='';
@@ -1143,12 +1148,16 @@ const motionOK=()=>!matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* ---------------- actions ---------------- */
 let tt=0;function toast(m){const t=$('#toast');t.textContent=m;t.hidden=false;clearTimeout(tt);tt=setTimeout(()=>{t.hidden=true},3600)}
-function toggle(ids){const T=P.T,all=ids.every(i=>S.done[i]);ids.forEach(i=>{if(all)delete S.done[i];else if(!S.done[i])S.done[i]=K(T)});
- changed();if(!all&&SEL!==T)toast('Logged to '+T+' December'+(P.RD<FIRST?' (day 1)':'')+'. The plan adjusts around it.')}
+/* which day new ticks are logged to: today, or an earlier day picked in the day header (this browser session only) */
+let LOGD=0;
+const logDay=()=>LOGD&&LOGD<P.T&&LOGD>=FIRST?LOGD:P.T;
+function toggle(ids){const L=logDay(),all=ids.every(i=>S.done[i]);ids.forEach(i=>{if(all)delete S.done[i];else if(!S.done[i])S.done[i]=K(L)});
+ changed();if(!all&&SEL!==L)toast('Logged to '+L+' December'+(P.RD<FIRST?' (day 1)':'')+'. The plan adjusts around it.')}
 function setOff(kind){const k=K(SEL);
  if(S.off[k]===kind){delete S.off[k];toast(kind==='hangout'?'Hangout cancelled. The plan closes the gap.':'Day restored.')}
  else{if(kind==='hangout')for(const x in S.off)if(S.off[x]==='hangout')delete S.off[x];S.off[k]=kind;toast((kind==='hangout'?'Hangout set for ':'Day off set for ')+SEL+' December. Every later block moved back one slot.')}
  changed()}
+document.addEventListener('change',e=>{const el=e.target;if(el&&el.matches&&el.matches('select[data-logto]')){LOGD=+el.value||0;render();toast(LOGD?'Ticks now go to '+LOGD+' December, until you switch back or reload the page.':'Ticks go to today again.')}});
 document.addEventListener('click',e=>{const el=e.target.closest('button');if(!el)return;
  if(el.matches('[data-go]')){goDay(+el.dataset.go);return}
  if(el.matches('[data-nav]')){goDay(SEL+ +el.dataset.nav);return}
